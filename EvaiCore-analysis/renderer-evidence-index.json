@@ -1,0 +1,23 @@
+{
+  "scope": "Static renderer analysis; no launch, attach, debugging or live requests",
+  "root": "C:\\Program Files\\EvaiCore\\resources\\react\\dist",
+  "root_digest": "238df4b9d2a0334ab4bbb256925e320a45c5772b0e7466f86e23b62df83b3674",
+  "evidence": [
+    {"label":"renderer inventory parent","id":"ev_b48cd02b07157e4ed185eb85c3fca4df8ad1f06127a20f49c0a097fd53276471"},
+    {"label":"renderer inventory summary","id":"ev_214c88bf8f3bbdbaa973b9009109478c7881eed5978118beb97097f0f25e5fdf"},
+    {"label":"renderer inventory","id":"ev_402a789b574d91cb83d18e3e3b7715b2dcfef95af5d15bd4c5e596daca342c59"},
+    {"label":"selected inventory page","id":"ev_b4230bb15b06109af55b937cc144f6df11d708ba0db85b2193fa2d0a3642c806"},
+    {"label":"selected small renderer structure analysis","id":"ev_7092f269249a80b297066fd08df6355992c33498ce355047c5d892af3fb528cd"},
+    {"label":"selected small renderer summary","id":"ev_1cd7f859e2d70ca1adff1e32f6607bf1271381e99bdced04f49131aec986a67e"},
+    {"label":"selected small renderer facts page","id":"ev_d04f5fd43bf497877bb49e40c3dd8c80435fcca269aa7a4a1e2578bb6be3f182"},
+    {"label":"main renderer partial structure analysis","id":"ev_b0646dc85e6bfabbbc0cc6109cb2af671d1620788caf9b9cc179d2de938c21b1"},
+    {"label":"main renderer partial summary","id":"ev_04f88acfbe59d279a0e095eb8b2a1cb2a7a219aa480b0a06d68684ca4fe5752a"},
+    {"label":"main renderer empty routes view; does not establish absence","id":"ev_6f78d296f8ff9bde8623a01e1c935341cfca9ae8780ea749d46c4d870a494413"}
+  ],
+  "limitations": [
+    "Main 3.84 MB bundle member-mutation alias analysis exceeded 524288 states; retained analysis is partial.",
+    "A later selected semantic request did not produce usable retained output; no successful semantic pass is claimed.",
+    "Manual excerpts are supplementary source evidence, not new REA graph facts. Source offsets are zero-based UTF-16 character offsets.",
+    "Shared REA retained bundle is exported by the parent investigation; this index identifies renderer evidence within it."
+  ]
+}

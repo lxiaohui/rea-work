@@ -1,0 +1,2886 @@
+{
+  "coverage": "Selected extracted own-code only; object handler candidates may include unrelated object keys. Constants, spreads and dynamic registration require manual resolution.",
+  "references": [
+    "ev_faa8b81949c1c788b142e6ef42b3f2515dea80b8a5f37a9b5f650854e4337133",
+    "ev_f70bbb7006ff4e3e0d7cd66f86a496a555b7844892ee245c0cc639fe462cf70b"
+  ],
+  "items": [
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 128,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "task-progress"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 140,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "comfyui-model-migration-progress"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 147,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "comfyui-workflow-event"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 71,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-list"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 72,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-current"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 73,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-overview"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 79,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-disk-space"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 83,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-install"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 84,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-update"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 85,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-task-get"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 86,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-task-cancel"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 87,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-verify"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 88,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-activate"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 89,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-delete"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 90,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-get-paths"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 91,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-model-migration-progress"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 92,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-set-paths"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 93,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-environment-runtime-action"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 101,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-list"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 106,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-get"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 107,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-analyze-models"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 108,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-check"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 109,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-install-models"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 110,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-uninstall"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 115,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-uninstall-task"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 116,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-parameter-options"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 117,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-run"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 118,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-history"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 119,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-output"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 120,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-queue"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 121,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-cancel"
+    },
+    {
+      "file": "electron/comfyui/ipc.js",
+      "line": 122,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-workflow-interrupt"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 64,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "computer-use-event"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 155,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "comfyui-process-log"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 428,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-write-begin"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 429,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-write-append"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 430,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-write-commit"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 431,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-write-abort"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 432,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-read-begin"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 433,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-read-chunk"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 434,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-read-end"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 435,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-list"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 436,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-legacy-migration-status"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 437,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "materials-directory-get"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 438,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "materials-directory-set"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 439,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "materials-directory-status"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 440,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-create"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 442,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-read"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 444,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-save"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 446,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-rename"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 448,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-project-delete"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 450,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-media-request-write"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 452,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-media-request-read"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 454,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-media-request-delete"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 456,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-run-start"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 458,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-run-update"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 460,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-run-list"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 462,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-list"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 463,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-catalog-list"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 464,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-catalog-save"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 465,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-catalog-delete"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 466,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-import-file"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 470,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-import-begin"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 471,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-import-append"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 472,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-import-commit"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 473,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-import-abort"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 475,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-upload-copy"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 476,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-write"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 478,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-write-and-catalog"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 480,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-write-batch-and-catalog"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 482,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-read"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 484,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-url"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 488,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-metadata"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 489,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-archive-download"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 490,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-agent-reference"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 499,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-delete"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 501,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-cleanup"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 502,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-setting-read"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 503,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-setting-save"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 504,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "get-device-id"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 510,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "open-browser-url"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 519,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "open-local-folder"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 568,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "get-desktop-sources"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 585,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "window-minimize"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 594,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "window-hide-to-tray"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 605,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "window-toggle-maximize"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 617,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "window-is-maximized"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 621,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "window-close"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 630,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "app-update-get-state"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 653,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "app-update-check"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 664,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "app-update-download"
+    },
+    {
+      "file": "electron/ipcHandlers.js",
+      "line": 675,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "app-update-quit-and-install"
+    },
+    {
+      "file": "electron/main.js",
+      "line": 552,
+      "kind": "main-registration",
+      "operation": "handle",
+      "channel": "pick-image"
+    },
+    {
+      "file": "electron/main.js",
+      "line": 564,
+      "kind": "main-registration",
+      "operation": "handle",
+      "channel": "read-image-attachment"
+    },
+    {
+      "file": "electron/main.js",
+      "line": 569,
+      "kind": "main-registration",
+      "operation": "handle",
+      "channel": "save-pasted-image"
+    },
+    {
+      "file": "electron/main.js",
+      "line": 574,
+      "kind": "main-registration",
+      "operation": "handle",
+      "channel": "pick-video"
+    },
+    {
+      "file": "electron/main.js",
+      "line": 586,
+      "kind": "main-registration",
+      "operation": "handle",
+      "channel": "pick-folder"
+    },
+    {
+      "file": "electron/main.js",
+      "line": 713,
+      "kind": "main-registration",
+      "operation": "handle",
+      "channel": "read-clipboard-file-system-entries"
+    },
+    {
+      "file": "electron/main.js",
+      "line": 715,
+      "kind": "main-registration",
+      "operation": "handle",
+      "channel": "pick-file-system-entries"
+    },
+    {
+      "file": "electron/main.js",
+      "line": 732,
+      "kind": "main-registration",
+      "operation": "handle",
+      "channel": "pick-comfyui-model-files"
+    },
+    {
+      "file": "electron/main.js",
+      "line": 743,
+      "kind": "main-registration",
+      "operation": "handle",
+      "channel": "get-local-api-base-url"
+    },
+    {
+      "file": "electron/main.js",
+      "line": 748,
+      "kind": "main-registration",
+      "operation": "handle",
+      "channel": "check-for-updates"
+    },
+    {
+      "file": "electron/main.js",
+      "line": 771,
+      "kind": "main-registration",
+      "operation": "handle",
+      "channel": "restart-and-install"
+    },
+    {
+      "file": "electron/main.js",
+      "line": 977,
+      "kind": "main-registration",
+      "operation": "handle",
+      "channel": "reveal-in-explorer"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 97,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "modelscope-progress"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 98,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "task-progress"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 38,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-pick-model-file"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 44,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-images-pick-archive"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 62,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-images-load"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 63,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-images-save"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 64,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-images-delete-archive"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 65,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "comfyui-images-upload-archive"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 66,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-get-config"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 67,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-login"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 68,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-set-token"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 69,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-clear-token"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 70,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-repo-info"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 71,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-repo-files"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 72,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-resolve-model-url"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 73,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-repo-revisions"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 74,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-create-repo"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 75,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-delete-repo"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 76,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-create-tag"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 77,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-create-commit"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 78,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-validate-blobs"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 79,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-get-download-url"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 80,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-read-file"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 81,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-download-file"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 82,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-download-archive"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 83,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-download-folder"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 84,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-upload-file"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 85,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-upload-content"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 86,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-upload-folder"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 87,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-delete-file"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 88,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-get-job"
+    },
+    {
+      "file": "electron/modelscope/ipc.js",
+      "line": 89,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "modelscope-cancel-job"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 18,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-get-config"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 19,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-images-load"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 20,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-images-pick-archive"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 21,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-images-save"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 22,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-images-delete-archive"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 23,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-images-upload-archive"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 24,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-login"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 25,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-set-token"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 26,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-clear-token"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 27,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-repo-info"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 28,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-repo-files"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 29,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-resolve-model-url"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 30,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-repo-revisions"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 31,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-create-repo"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 32,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-delete-repo"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 33,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-create-tag"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 34,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-create-commit"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 35,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-validate-blobs"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 36,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-get-download-url"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 37,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-read-file"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 38,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-download-file"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 39,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-download-archive"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 40,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-download-folder"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 41,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-upload-file"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 42,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-pick-model-file"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 43,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-upload-content"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 44,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-upload-folder"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 45,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-delete-file"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 46,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-get-job"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 47,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "modelscope-cancel-job"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 48,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "system-diagnostics"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 49,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "system-disk-space"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 50,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "system-network-check"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 51,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "system-gpu-info"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 52,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "system-writable-check"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 53,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "system-platform-info"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 54,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "system-memory-info"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 55,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "system-performance"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 61,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-list"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 62,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-current"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 63,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-install"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 64,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-update"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 65,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-verify"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 66,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-activate"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 67,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-delete"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 68,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-get-paths"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 69,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-set-paths"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 70,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-model-migration-progress"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 76,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-runtime-action"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 77,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-overview"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 78,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-disk-space"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 79,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-model-install-task"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 80,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-task-get"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 81,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-environment-task-cancel"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 82,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-list"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 83,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-get"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 84,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-analyze-models"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 85,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-check"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 86,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-install-models"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 87,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-uninstall"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 88,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-uninstall-task"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 89,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-parameter-options"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 90,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-run"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 91,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-history"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 92,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-output"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 93,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-queue"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 94,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-cancel"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 95,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "comfyui-workflow-interrupt"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 106,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-write-begin"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 107,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-write-append"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 108,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-write-commit"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 109,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-write-abort"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 110,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-read-begin"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 111,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-read-chunk"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 112,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-read-end"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 113,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-list"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 114,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-legacy-migration-status"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 115,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "materials-directory-get"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 116,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "materials-directory-set"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 117,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "materials-directory-status"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 118,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-create"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 119,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-read"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 120,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-save"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 121,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-rename"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 122,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-project-delete"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 123,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-media-request-write"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 124,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-media-request-read"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 125,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-media-request-delete"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 126,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-agent-response"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 127,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-agent-prepare"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 128,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-agent-reference"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 139,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-run-start"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 140,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-run-update"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 141,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-run-list"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 142,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-list"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 143,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-catalog-list"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 144,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-catalog-save"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 145,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-catalog-delete"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 146,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-import-file"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 147,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-import-begin"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 148,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-import-append"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 149,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-import-commit"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 150,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-import-abort"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 151,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-catalog-import-begin"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 152,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-catalog-import-append"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 153,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-catalog-import-commit"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 154,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-catalog-import-abort"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 155,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-upload-copy"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 156,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-write"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 157,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-write-and-catalog"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 158,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-write-batch-and-catalog"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 159,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-read"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 160,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-url"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 161,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-metadata"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 162,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-archive-download"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 163,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-delete"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 164,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-asset-cleanup"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 165,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-setting-read"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 166,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "canvas-setting-save"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 168,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "evai-official-llm-config-set"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 169,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "open-browser-url"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 170,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "open-local-folder"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 171,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-status"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 172,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-status"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 173,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-start"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 174,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-stop"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 175,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-cancel"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 176,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-list-apps"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 177,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-list-windows"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 178,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-get-window"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 179,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-get-window-state"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 180,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-launch-app"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 181,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-activate-window"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 182,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-click"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 183,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-press-key"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 184,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-type-text"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 185,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-scroll"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 186,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-set-value"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 187,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-drag"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 188,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-secondary-action"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 189,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-list-app-approvals"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 190,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-set-app-approval"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 191,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-remove-app-approval"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 192,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "computer-use-resolve-approval"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 198,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-list-projects"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 200,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-open-project"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 202,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-remove-project"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 203,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-start-thread"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 205,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-resume-thread"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 206,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-list-thread-turns"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 207,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-list-thread-items"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 209,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-compact-thread"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 210,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-send-turn"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 211,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-retry-failed-turn"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 212,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-steer-turn"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 213,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-submit-follow-up"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 215,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-list-follow-ups"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 216,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-update-follow-up"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 217,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-remove-follow-up"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 218,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-reorder-follow-ups"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 219,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-steer-follow-up"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 221,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-resume-follow-ups"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 223,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-set-follow-up-mode"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 225,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-interrupt-turn"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 230,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-respond-server-request"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 232,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-rename-thread"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 234,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-set-thread-pinned"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 236,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-archive-thread"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 238,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-delete-thread"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 239,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-export-diagnostics"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 240,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-report-traffic"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 242,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-refresh-settings"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 243,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-test-config"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 244,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-list-catalog"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 245,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-search-files"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 247,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-open-path"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 249,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-show-path-context-menu"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 251,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-list-capabilities"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 253,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-save-mcp-server"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 255,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-delete-mcp-server"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 257,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-set-mcp-server-enabled"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 259,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-update-mcp-disabled-tools"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 261,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-set-skill-enabled"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 263,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-image-model-settings"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 265,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-set-image-model-preference"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 267,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-resolve-image-model-selection"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 269,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-update-image-model-selection"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 271,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-cancel-image-model-selection"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 273,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-video-model-settings"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 275,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-set-video-model-preference"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 277,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-resolve-video-model-selection"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 279,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-update-video-model-selection"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 281,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-cancel-video-model-selection"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 282,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-import-skill"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 283,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-read-skill"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 284,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-read-user-text"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 285,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-open-skill"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 286,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-uninstall-skill"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 287,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-open-skills-directory"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 288,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-open-mcp-resource"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 289,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-download-mcp-resource"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 290,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-agent-login-mcp-server"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 298,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "codex-workflow-preprocessing-response"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 318,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "publishPost"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 322,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "pick-image"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 323,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "read-image-attachment"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 324,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "save-pasted-image"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 325,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "pick-video"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 326,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "pick-folder"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 327,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "pick-file-system-entries"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 330,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "read-clipboard-file-system-entries"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 331,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "pick-comfyui-model-files"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 342,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "check-for-updates"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 343,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "restart-and-install"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 346,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "window-minimize"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 347,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "window-hide-to-tray"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 348,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "window-toggle-maximize"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 349,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "window-close"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 353,
+      "kind": "renderer-transmission",
+      "operation": "send",
+      "channel": "canvas-close-ready"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 354,
+      "kind": "renderer-transmission",
+      "operation": "send",
+      "channel": "canvas-close-ready"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 356,
+      "kind": "renderer-transmission",
+      "operation": "send",
+      "channel": "canvas-close-confirm"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 362,
+      "kind": "renderer-transmission",
+      "operation": "send",
+      "channel": "canvas-drain-confirm"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 368,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "window-is-maximized"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 379,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "app-version-policy-check"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 381,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "content-update-check"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 384,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "app-update-get-state"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 385,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "app-update-check"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 386,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "app-update-download"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 387,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "app-update-quit-and-install"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 401,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "get-desktop-sources"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 402,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "get-device-id"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 403,
+      "kind": "renderer-transmission",
+      "operation": "invoke",
+      "channel": "get-local-api-base-url"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 58,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "modelscope-progress"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 73,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "comfyui-model-migration-progress"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 98,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "comfyui-workflow-event"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 103,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "task-progress"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 131,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "canvas-agent-request"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 136,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "canvas-agent-cancel"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 195,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "computer-use-event"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 293,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "codex-agent-event"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 301,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "codex-workflow-preprocessing-request"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 306,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "codex-workflow-preprocessing-cancel"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 311,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "codex-agent-path-context-menu-result"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 335,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "comfyui-process-log"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 352,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "canvas-close-request"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 359,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "canvas-drain-request"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 365,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "canvas-drain-release"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 372,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "update-downloaded"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 389,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "app-update-progress"
+    },
+    {
+      "file": "electron/preload.js",
+      "line": 395,
+      "kind": "renderer-listener",
+      "operation": "on",
+      "channel": "app-update-state"
+    },
+    {
+      "file": "electron/services/appUpdateService.js",
+      "line": 116,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "agent-toolchain"
+    },
+    {
+      "file": "electron/services/appUpdateService.js",
+      "line": 117,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "cua-node"
+    },
+    {
+      "file": "electron/services/canvasAssetCatalogImportIpc.js",
+      "line": 31,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-catalog-import-begin"
+    },
+    {
+      "file": "electron/services/canvasAssetCatalogImportIpc.js",
+      "line": 43,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-catalog-import-append"
+    },
+    {
+      "file": "electron/services/canvasAssetCatalogImportIpc.js",
+      "line": 49,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-catalog-import-commit"
+    },
+    {
+      "file": "electron/services/canvasAssetCatalogImportIpc.js",
+      "line": 58,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-asset-catalog-import-abort"
+    },
+    {
+      "file": "electron/services/canvasWindowClose.js",
+      "line": 46,
+      "kind": "main-registration",
+      "operation": "on",
+      "channel": "canvas-close-ready"
+    },
+    {
+      "file": "electron/services/canvasWindowClose.js",
+      "line": 47,
+      "kind": "main-registration",
+      "operation": "on",
+      "channel": "canvas-close-confirm"
+    },
+    {
+      "file": "electron/services/canvasWindowClose.js",
+      "line": 48,
+      "kind": "main-registration",
+      "operation": "on",
+      "channel": "canvas-drain-confirm"
+    },
+    {
+      "file": "electron/services/codexAgent/ipc.js",
+      "line": 41,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "codex-workflow-preprocessing-cancel"
+    },
+    {
+      "file": "electron/services/codexAgent/ipc.js",
+      "line": 44,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "codex-workflow-preprocessing-cancel"
+    },
+    {
+      "file": "electron/services/codexAgent/ipc.js",
+      "line": 48,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "codex-workflow-preprocessing-request"
+    },
+    {
+      "file": "electron/services/codexAgent/ipc.js",
+      "line": 78,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "canvas-agent-cancel"
+    },
+    {
+      "file": "electron/services/codexAgent/ipc.js",
+      "line": 89,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "canvas-agent-request"
+    },
+    {
+      "file": "electron/services/codexAgent/ipc.js",
+      "line": 159,
+      "kind": "main-event",
+      "operation": "send",
+      "channel": "codex-agent-event"
+    },
+    {
+      "file": "electron/services/codexAgent/ipc.js",
+      "line": 210,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-agent-response"
+    },
+    {
+      "file": "electron/services/codexAgent/ipc.js",
+      "line": 211,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "canvas-agent-prepare"
+    },
+    {
+      "file": "electron/system/ipc.js",
+      "line": 13,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "system-performance"
+    },
+    {
+      "file": "electron/system/ipc.js",
+      "line": 14,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "system-diagnostics"
+    },
+    {
+      "file": "electron/system/ipc.js",
+      "line": 15,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "system-disk-space"
+    },
+    {
+      "file": "electron/system/ipc.js",
+      "line": 16,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "system-network-check"
+    },
+    {
+      "file": "electron/system/ipc.js",
+      "line": 17,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "system-gpu-info"
+    },
+    {
+      "file": "electron/system/ipc.js",
+      "line": 18,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "system-writable-check"
+    },
+    {
+      "file": "electron/system/ipc.js",
+      "line": 19,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "system-platform-info"
+    },
+    {
+      "file": "electron/system/ipc.js",
+      "line": 20,
+      "kind": "object-handler-candidate",
+      "operation": "object-key",
+      "channel": "system-memory-info"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+[2026-10-26 16:11:04] [info]  registerPinCommands mounted
+[2026-10-26 16:18:27] [info]  registerPinCommands mounted
+[2026-10-27 00:00:48] [info]  registerPinCommands mounted
+[2026-10-27 00:11:13] [info]  registerPinCommands mounted
+[2026-10-27 00:45:34] [info]  registerPinCommands mounted
+[2026-10-27 00:54:18] [info]  registerPinCommands mounted
+[2026-10-27 11:18:22] [info]  registerPinCommands mounted
+[2026-10-27 18:59:24] [info]  registerPinCommands mounted
+[2026-10-27 23:07:17] [info]  registerPinCommands mounted
+[2026-10-28 00:19:10] [info]  registerPinCommands mounted
+[2026-10-28 12:32:38] [info]  registerPinCommands mounted
+[2026-10-28 14:00:30] [info]  registerPinCommands mounted
+[2026-10-28 14:19:27] [info]  registerPinCommands mounted
+[2026-10-28 14:20:41] [info]  registerPinCommands mounted
+[2026-10-28 14:22:56] [info]  registerPinCommands mounted
+[2026-10-28 14:26:53] [info]  registerPinCommands mounted
+[2026-10-28 14:32:10] [info]  registerPinCommands mounted
+[2026-10-28 14:34:39] [info]  registerPinCommands mounted
+[2026-10-28 14:36:35] [info]  registerPinCommands mounted
+[2026-10-28 14:46:50] [info]  registerPinCommands mounted
+[2026-10-28 14:53:45] [info]  registerPinCommands mounted
+[2026-10-28 15:00:07] [info]  registerPinCommands mounted
+[2026-10-28 15:05:09] [info]  registerPinCommands mounted
+[2026-10-28 16:15:16] [info]  registerPinCommands mounted
+[2026-10-28 17:09:14] [info]  registerPinCommands mounted
+[2026-10-28 17:12:47] [info]  registerPinCommands mounted
+[2026-10-28 17:57:17] [info]  registerPinCommands mounted
+[2026-10-29 10:38:58] [info]  registerPinCommands mounted
+[2026-10-29 14:22:11] [info]  registerPinCommands mounted
+[2026-10-29 15:18:34] [info]  registerPinCommands mounted
+[2026-10-29 18:00:21] [info]  registerPinCommands mounted
+[2026-10-29 18:33:16] [info]  registerPinCommands mounted
+[2026-10-29 19:40:45] [info]  registerPinCommands mounted
+[2026-10-29 21:40:08] [info]  registerPinCommands mounted
+[2026-10-29 21:49:36] [info]  registerPinCommands mounted
+[2026-10-30 15:56:22] [info]  registerPinCommands mounted
+[2026-10-30 19:48:47] [info]  registerPinCommands mounted
+[2026-10-31 00:15:28] [info]  registerPinCommands mounted
+[2026-10-31 11:55:18] [info]  registerPinCommands mounted
+[2026-10-31 13:41:57] [info]  registerPinCommands mounted
+[2026-10-31 13:51:13] [info]  registerPinCommands mounted
+[2026-10-31 14:39:39] [info]  registerPinCommands mounted
+[2026-10-31 15:14:27] [info]  registerPinCommands mounted
+[2026-10-31 21:11:49] [info]  registerPinCommands mounted
+[2026-11-01 14:56:25] [info]  registerPinCommands mounted
+[2026-11-01 15:23:39] [info]  registerPinCommands mounted
+[2026-11-01 17:01:17] [info]  registerPinCommands mounted
+[2026-11-01 17:24:18] [info]  registerPinCommands mounted
+[2026-11-01 17:58:01] [info]  registerPinCommands mounted
+[2026-11-02 10:37:23] [info]  registerPinCommands mounted
+[2026-11-02 11:42:47] [info]  registerPinCommands mounted
+[2026-11-02 12:37:36] [info]  registerPinCommands mounted
+[2026-11-02 13:32:36] [info]  registerPinCommands mounted
+[2026-11-03 13:49:45] [info]  registerPinCommands mounted
+[2026-11-03 14:09:49] [info]  Pin home images: page=1, pageSize=18
+[2026-11-03 14:09:49] [info]  Pin home images: page=1, pageSize=18
+[2026-11-03 14:09:49] [info]  Pin home images: page=1, pageSize=18
+[2026-11-03 14:09:49] [info]  Pin home images: page=1, pageSize=18
+[2026-11-03 14:09:50] [info]  Pin home images request: {
+  deviceId: '8baa4a77-73c8-42cc-a8e9-e7b6620415d4',
+  page: 1,
+  pageSize: 18,
+  spm: '灵感$##$首页$##$图片标签推荐$##$',
+  careerTag: '',
+  homeTag: '全部',
+  userIdentifier: -1
+}
+[2026-11-03 14:09:50] [info]  Pin home images request: {
+  deviceId: '8baa4a77-73c8-42cc-a8e9-e7b6620415d4',
+  page: 1,
+  pageSize: 18,
+  spm: '灵感$##$首页$##$图片标签推荐$##$',
+  careerTag: '',
+  homeTag: '全部',
+  userIdentifier: -1
+}
+[2026-11-03 14:09:50] [info]  Pin home images request: {
+  deviceId: '8baa4a77-73c8-42cc-a8e9-e7b6620415d4',
+  page: 1,
+  pageSize: 18,
+  spm: '灵感$##$首页$##$图片标签推荐$##$',
+  careerTag: '',
+  homeTag: '全部',
+  userIdentifier: -1
+}
+[2026-11-03 14:09:50] [info]  Pin home images request: {
+  deviceId: '8baa4a77-73c8-42cc-a8e9-e7b6620415d4',
+  page: 1,
+  pageSize: 18,
+  spm: '灵感$##$首页$##$图片标签推荐$##$',
+  careerTag: '',
+  homeTag: '全部',
+  userIdentifier: -1
+}
+[2026-11-03 14:09:54] [info]  Pin search images: keyword=沙发, page=1, pageSize=30
+[2026-11-03 14:09:54] [info]  Pin recommend words: keyword=沙发
+[2026-11-03 14:09:54] [info]  Pin search images: keyword=沙发, page=1, pageSize=30
+[2026-11-03 14:09:54] [info]  Pin recommend words: keyword=沙发
+[2026-11-03 14:10:02] [info]  Pin search images: keyword=沙发, page=2, pageSize=30
+[2026-11-03 14:10:06] [info]  Pin search images: keyword=沙发, page=3, pageSize=30
+[2026-11-03 14:10:13] [info]  Pin search images: keyword=沙发, page=4, pageSize=30
+[2026-11-03 14:13:58] [info]  registerPinCommands mounted
+[2026-11-04 11:01:17] [info]  registerPinCommands mounted
+[2026-11-04 11:23:18] [info]  Pin home images: page=1, pageSize=18
+[2026-11-04 11:23:18] [info]  Pin home images: page=1, pageSize=18
+[2026-11-04 11:23:19] [info]  Pin home images request: {
+  deviceId: '8baa4a77-73c8-42cc-a8e9-e7b6620415d4',
+  page: 1,
+  pageSize: 18,
+  spm: '灵感$##$首页$##$图片标签推荐$##$',
+  careerTag: '',
+  homeTag: '全部',
+  userIdentifier: -1
+}
+[2026-11-04 11:23:19] [info]  Pin home images request: {
+  deviceId: '8baa4a77-73c8-42cc-a8e9-e7b6620415d4',
+  page: 1,
+  pageSize: 18,
+  spm: '灵感$##$首页$##$图片标签推荐$##$',
+  careerTag: '',
+  homeTag: '全部',
+  userIdentifier: -1
+}
+[2026-11-04 11:23:21] [info]  Pin search images: keyword=沙发, page=1, pageSize=30
+[2026-11-04 11:23:21] [info]  Pin recommend words: keyword=沙发
+[2026-11-04 11:23:21] [info]  Pin search images: keyword=沙发, page=1, pageSize=30
+[2026-11-04 11:23:21] [info]  Pin recommend words: keyword=沙发
+[2026-11-04 13:08:21] [info]  registerPinCommands mounted
+[2026-11-05 07:28:42] [info]  registerPinCommands mounted
+[2026-11-12 17:01:28] [info]  registerPinCommands mounted
+[2026-11-13 22:03:04] [info]  registerPinCommands mounted
+[2026-11-14 11:28:28] [info]  registerPinCommands mounted
+[2026-11-14 11:29:45] [info]  registerPinCommands mounted
+[2026-11-14 12:19:31] [info]  registerPinCommands mounted
+[2026-11-14 15:07:40] [info]  registerPinCommands mounted
+[2026-11-14 16:34:09] [info]  registerPinCommands mounted
+[2026-11-15 17:45:23] [info]  registerPinCommands mounted
+[2026-11-16 19:09:55] [info]  registerPinCommands mounted
+[2026-11-16 21:48:32] [info]  registerPinCommands mounted
+[2026-11-16 22:06:16] [info]  registerPinCommands mounted
+[2026-11-16 22:18:48] [info]  registerPinCommands mounted

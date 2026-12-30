@@ -1,0 +1,118 @@
+{
+  "scope": "Final top-level analysis deliverables. Extracted source hashes are in static-index.json; bytecode hashes are in backend-evidence-index.json.",
+  "evidenceBundle": {
+    "file": "rea-evidence.json",
+    "records": 208,
+    "directLinks": 144,
+    "missingDirectLinks": 0,
+    "unknownRevisions": 0,
+    "source": "REA final export and reset checkpoint; static analysis only"
+  },
+  "artifacts": [
+    {
+      "file": "agent-storage-evidence.json",
+      "bytes": 175056924,
+      "sha256": "0d2bde280b7e977c6f451fcfa1a17046b7811ba6478f79a5f780631df837fee2"
+    },
+    {
+      "file": "agent-storage-notes.md",
+      "bytes": 15948,
+      "sha256": "ccf4433157b2c1f49286de9ca022612903f9389e3a5bbb7130ad1f65e33fdb3d"
+    },
+    {
+      "file": "analysis.md",
+      "bytes": 61998,
+      "sha256": "f4bb8a88ee2837e3c29400a71a28102a3cac30257e96ed210963c33dac5bb33f"
+    },
+    {
+      "file": "architecture.mmd",
+      "bytes": 1594,
+      "sha256": "368995eb69008e18cc9a7fea26f4ad97874ee86a808bdd211e9182d99baeaeea"
+    },
+    {
+      "file": "artifact-observations.json",
+      "bytes": 3205,
+      "sha256": "1c2e032e10b41baa181664a44f963644460195d257c7bc6d5f138eee146d8ec1"
+    },
+    {
+      "file": "backend-evidence-index.json",
+      "bytes": 252592,
+      "sha256": "210269fe4487e7dd7add98776382b3a3625b619516baf880509a7acbccacfa68"
+    },
+    {
+      "file": "backend-notes.md",
+      "bytes": 20092,
+      "sha256": "f10c5c14995177f1b6bd939ef26ac1b335ebcd850ef660568c731a50fb44e205"
+    },
+    {
+      "file": "build-artifact-manifest.cjs",
+      "bytes": 1395,
+      "sha256": "9a86971aa7b023bd3f1a8db6a10a59a9182606fc18739e347b19abf89dd9afa1"
+    },
+    {
+      "file": "build-renderer-excerpts.cjs",
+      "bytes": 2633,
+      "sha256": "5e623b3b547dc0a5fb46d07d48197d0631a3a9dfa741e8f4eb41e82f1a365ee9"
+    },
+    {
+      "file": "build-static-index.cjs",
+      "bytes": 3468,
+      "sha256": "eb03b54595de7fde0a5fb98fefe9203146f3584f8c4cc50d93db6b4a27579a51"
+    },
+    {
+      "file": "evidence-index.json",
+      "bytes": 84809,
+      "sha256": "d50ffa84ac58e41491e888c4b8e8f26a37bf5eea0106b148038b344a82ead4d0"
+    },
+    {
+      "file": "evidence-reuse.md",
+      "bytes": 1469,
+      "sha256": "68b601f434e22279c9d5ccf2598bccdf0cdcde758974b2f518c301f6a21192f8"
+    },
+    {
+      "file": "ipc-literal-index.json",
+      "bytes": 75973,
+      "sha256": "78bc2b77f6fd57a1c52a78700d42e01f976e6c654f6f04c427ee13688a25ab8a"
+    },
+    {
+      "file": "rea-evidence.json",
+      "bytes": 179015135,
+      "sha256": "4ce53d3f921bd37313f0089833267eb03482c39b3ea451b38fed2f336c540474"
+    },
+    {
+      "file": "renderer-evidence-index.json",
+      "bytes": 2037,
+      "sha256": "5255e8d134e306cc1dec03aa5adea50ff85d9de8676294e0345bbbb1d1f42a7a"
+    },
+    {
+      "file": "renderer-notes.md",
+      "bytes": 21283,
+      "sha256": "879e5517e08ea4555b44b169a5cfbdaae42cc99c515169e6b2ee641fa6858a77"
+    },
+    {
+      "file": "renderer-scan.cjs",
+      "bytes": 761,
+      "sha256": "6d5e66d65dcc61324845df1cbdc9647921ee8acdc5dcbeaeddb28548d5df5d17"
+    },
+    {
+      "file": "renderer-source-excerpts.json",
+      "bytes": 62996,
+      "sha256": "86fb81d7c26fa48506b48002cc0b643a904ca1915de0858604d7b0a7f54f9140"
+    },
+    {
+      "file": "report-validation.json",
+      "bytes": 869,
+      "sha256": "03b8904432fcba7c4641942137dabb35250142a431377fc9aeef981862ed3d8d"
+    },
+    {
+      "file": "static-index.json",
+      "bytes": 40987,
+      "sha256": "5a47be2322c755e46da5101866b616ce453b7738cda80aecccb56c5eb197d5f5"
+    },
+    {
+      "file": "validate-report.cjs",
+      "bytes": 4674,
+      "sha256": "4ba68cd372346c6dd27c070b555d330bf9742f63d216dbeabf3f476a0e370f2f"
+    }
+  ]
+}

@@ -1,0 +1,1221 @@
+{
+  "method": "Inert filesystem/text inspection; literal IPC regex candidates are navigational, not a complete call graph.",
+  "target": "C:\\Program Files\\EvaiCore",
+  "asarSha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+  "extractionEvidence": "ev_f70bbb7006ff4e3e0d7cd66f86a496a555b7844892ee245c0cc639fe462cf70b",
+  "top": [
+    {
+      "name": "chrome_100_percent.pak",
+      "kind": "file",
+      "bytes": 147743
+    },
+    {
+      "name": "chrome_200_percent.pak",
+      "kind": "file",
+      "bytes": 220631
+    },
+    {
+      "name": "d3dcompiler_47.dll",
+      "kind": "file",
+      "bytes": 4916728
+    },
+    {
+      "name": "Evai.exe",
+      "kind": "file",
+      "bytes": 529256
+    },
+    {
+      "name": "EvaiCore.exe",
+      "kind": "file",
+      "bytes": 201245280
+    },
+    {
+      "name": "ffmpeg.dll",
+      "kind": "file",
+      "bytes": 3001344
+    },
+    {
+      "name": "icudtl.dat",
+      "kind": "file",
+      "bytes": 10466624
+    },
+    {
+      "name": "libEGL.dll",
+      "kind": "file",
+      "bytes": 493056
+    },
+    {
+      "name": "libGLESv2.dll",
+      "kind": "file",
+      "bytes": 8019968
+    },
+    {
+      "name": "LICENSE.electron.txt",
+      "kind": "file",
+      "bytes": 1096
+    },
+    {
+      "name": "LICENSES.chromium.html",
+      "kind": "file",
+      "bytes": 12278238
+    },
+    {
+      "name": "locales",
+      "kind": "directory",
+      "bytes": null
+    },
+    {
+      "name": "resources",
+      "kind": "directory",
+      "bytes": null
+    },
+    {
+      "name": "resources.pak",
+      "kind": "file",
+      "bytes": 5926839
+    },
+    {
+      "name": "snapshot_blob.bin",
+      "kind": "file",
+      "bytes": 331874
+    },
+    {
+      "name": "Uninstall EvaiCore.exe",
+      "kind": "file",
+      "bytes": 211792
+    },
+    {
+      "name": "v8_context_snapshot.bin",
+      "kind": "file",
+      "bytes": 702157
+    },
+    {
+      "name": "vk_swiftshader.dll",
+      "kind": "file",
+      "bytes": 5577728
+    },
+    {
+      "name": "vk_swiftshader_icd.json",
+      "kind": "file",
+      "bytes": 106
+    },
+    {
+      "name": "vulkan-1.dll",
+      "kind": "file",
+      "bytes": 903680
+    }
+  ],
+  "packageSummary": {
+    "name": "evai",
+    "version": "3.2.6",
+    "main": "electron/main.js",
+    "description": "AI design agent local desktop app",
+    "dependencies": {
+      "@iarna/toml": "2.2.5",
+      "@noble/hashes": "1.8.0",
+      "@streamparser/json": "0.0.26",
+      "7zip-min": "^2.1.0",
+      "cos-js-sdk-v5": "^1.10.1",
+      "electron-is-dev": "^3.0.1",
+      "electron-log": "^5.4.1",
+      "electron-store": "^10.0.0",
+      "electron-updater": "^6.6.2",
+      "got": "11.8.6",
+      "node-machine-id": "^1.1.12",
+      "os-proxy-config": "^1.1.2",
+      "playwright": "^1.52.0",
+      "playwright-extra": "^4.3.6",
+      "playwright-extra-plugin-stealth": "^0.0.1",
+      "proxy-agent": "6.5.0",
+      "react-compare-slider": "^3.1.0",
+      "react-zoom-pan-pinch": "^3.7.0",
+      "sharp": "^0.34.5",
+      "uuid": "^11.1.0",
+      "yauzl": "^2.10.0"
+    }
+  },
+  "identityHeader": {
+    "hostname": "119.45.176.96",
+    "header": "X-Evai-Client",
+    "value": "[REDACTED]"
+  },
+  "sources": [
+    {
+      "path": "assets/icons/logo.ico",
+      "bytes": 36329,
+      "sha256": "34a6091c1bdff84a3ef86e3c50f1a648c67dabde84e1f0008d3284602fbc1144"
+    },
+    {
+      "path": "assets/icons/logo.png",
+      "bytes": 57203,
+      "sha256": "3f75bd2a5816f8de299020903cce124a038a08a1f547e6018b7e890e44924cf2"
+    },
+    {
+      "path": "assets/icons/logo.svg",
+      "bytes": 745,
+      "sha256": "a2be1152b3e07bc886b31a6d1dfed25a01d96339026281e154859e0c6a1b1f1a"
+    },
+    {
+      "path": "assets/icons/logo2.png",
+      "bytes": 25979,
+      "sha256": "528ce9c4356c010886f145da1db794191f63f11fb7008f01d9614bda88ccb696"
+    },
+    {
+      "path": "assets/icons/logo5.png",
+      "bytes": 16567,
+      "sha256": "6bc2396b0c0e15317ed326cf0f20509921c65024269309b4b78fa1dcc008b4ee"
+    },
+    {
+      "path": "common/canvasJsonStream.js",
+      "bytes": 9032,
+      "sha256": "2a61db9b372eb7a4140608aec5c76c9ea1aaa42e728afa72039b059bb3d5d3a1"
+    },
+    {
+      "path": "common/commands.js",
+      "bytes": 1343,
+      "sha256": "c524fd4a077b4a820b2c76986b3156e10c96aa206ae3f4dea08a61f2b4cefe2a"
+    },
+    {
+      "path": "common/evaiClientHeader.js",
+      "bytes": 717,
+      "sha256": "c00f5d959c75b9543350addec3801b0283fe6f10c510ecbcb373cf4f06933bbb"
+    },
+    {
+      "path": "common/evaiClientHeader.json",
+      "bytes": 82,
+      "sha256": "b030de0aa2e106a72b894a85d6f960551e0f69a4fed189634c14744434ea0ab3"
+    },
+    {
+      "path": "common/evaiImageModelCatalog.json",
+      "bytes": 2479,
+      "sha256": "3000c2d4680c91936b82084b3ad190d943f68cd09ef2083af0db63fe1f98788d"
+    },
+    {
+      "path": "common/evaiVideoModelCatalog.json",
+      "bytes": 8256,
+      "sha256": "54193c42fbd1a11cd96540b8e011075fe1105a6af2d1e139692d31b62cafe317"
+    },
+    {
+      "path": "common/imageDynamicSize.js",
+      "bytes": 1765,
+      "sha256": "884ba31534a2f1e5eba5eab9271963b36b8ecdc87e4b588346937f21f0ce29b2"
+    },
+    {
+      "path": "common/jsonProjection.js",
+      "bytes": 4029,
+      "sha256": "7a810a639f4cf9eefa9e5fefc07ea76c7347fa9eba24b0fe6755cf2ea57db63c"
+    },
+    {
+      "path": "common/pin-commands.js",
+      "bytes": 1009,
+      "sha256": "24be0fdab1ae8682bb50a4c210f9ef220cdeb9198f6971555a9c93c6f2e53723"
+    },
+    {
+      "path": "common/workflowAgentConfiguration.js",
+      "bytes": 4911,
+      "sha256": "c9000b5b557ae88e4905fae618d837c45ec76df44dc3259098d6cdc89cfb3de6"
+    },
+    {
+      "path": "common/workflowCatalogUi.js",
+      "bytes": 1809,
+      "sha256": "c7674c01eed271dd656e6d7eb136fd50f0896d411044f16b772d9b47975471be"
+    },
+    {
+      "path": "common/workflowImageToolbar.js",
+      "bytes": 2400,
+      "sha256": "06dfb13e3e5b93f07ccadfd403106509bb2d650847e001b86f291d78df61d4f1"
+    },
+    {
+      "path": "common/workflowInputRules.js",
+      "bytes": 3343,
+      "sha256": "574bcbfe6f3c140b70d2cb5e7896dd4e5a8e7308862aa34be27395c17676927c"
+    },
+    {
+      "path": "common/workflowMediaInput.js",
+      "bytes": 2323,
+      "sha256": "1dddc7121c8be720858fce9980b9429ad8e806fa045df8cd891cf460e43f4b1a"
+    },
+    {
+      "path": "common/workflowPromptDefaults.js",
+      "bytes": 1294,
+      "sha256": "6f198b597e9ed97cfd57793d6dbec14ffee87cf447ee68b26d3d63890521b044"
+    },
+    {
+      "path": "electron/appBranding.js",
+      "bytes": 681,
+      "sha256": "183587dcd4f75064ec4a2201281f0d214bfe84db3537080ed230161c976fd6c9"
+    },
+    {
+      "path": "electron/bundled_content.json",
+      "bytes": 132,
+      "sha256": "9dd3b9ac982fbbb5f22d4aec5fdac91890062411aecdfd53323c7bf8cf940d75"
+    },
+    {
+      "path": "electron/comfyui/archiveInspection.js",
+      "bytes": 4553,
+      "sha256": "0e5bd02658b451751399a61270e723fbb2a3270f3a587798f75cde5a193c7473"
+    },
+    {
+      "path": "electron/comfyui/catalogGeneration.js",
+      "bytes": 4898,
+      "sha256": "f13782356d5c3960d042bc9c8e740f149ca01899ee5433fe2b976ed8a637ec4c"
+    },
+    {
+      "path": "electron/comfyui/catalogPublisher.js",
+      "bytes": 11149,
+      "sha256": "99d22e4cb6ba6a66a57286ed6d216560e344d137b915d0e613a1ce8535ef8afe"
+    },
+    {
+      "path": "electron/comfyui/catalogRepository.js",
+      "bytes": 12004,
+      "sha256": "203d0039dbd68194987ddf4425300acde0b5234f8927f667769aad4a8aa47f22"
+    },
+    {
+      "path": "electron/comfyui/comfyResponseProjection.js",
+      "bytes": 2483,
+      "sha256": "a5b5b79091d1eba0723f858651e60354c1bdc6944640b48460cf624da1dd5618"
+    },
+    {
+      "path": "electron/comfyui/comfyUIBatEnvironment.js",
+      "bytes": 3025,
+      "sha256": "51c50a8623621582a9b73868ea85d027d269f9292c38e56a72be9349132620d4"
+    },
+    {
+      "path": "electron/comfyui/comfyUICommandQueue.js",
+      "bytes": 1026,
+      "sha256": "04753e40875a05a112bfdc7a98ae3aac68da9731d04596a78fbd6f8edb324b95"
+    },
+    {
+      "path": "electron/comfyui/comfyUIControlPrimitives.js",
+      "bytes": 2745,
+      "sha256": "852052043218bd931789251249f49db78bfd798fc904e9c79aaf9542f1b8c81a"
+    },
+    {
+      "path": "electron/comfyui/comfyUIDomainRoutingProxy.js",
+      "bytes": 12608,
+      "sha256": "0aec77d57759f5034804f94c2ac6b5938fbd87c365bf7b390cb2eab43f8610f0"
+    },
+    {
+      "path": "electron/comfyui/comfyUIEnvironmentManager.js",
+      "bytes": 95925,
+      "sha256": "d6c46893d7bb6939de121fb0fafb8ccb5fa560e479470a2565a50a1867e0717a"
+    },
+    {
+      "path": "electron/comfyui/comfyUIHealthPrimitives.js",
+      "bytes": 2378,
+      "sha256": "27a898281f533d38f0c5e6a15c7301fb70ef7024c121e703cac01cb418261fcd"
+    },
+    {
+      "path": "electron/comfyui/comfyUIManagedRecoveryPrimitives.js",
+      "bytes": 4893,
+      "sha256": "1966f53200cf1748df4b5eecce751f782d42c7a1ebbfa52ffe0c50631e35f38f"
+    },
+    {
+      "path": "electron/comfyui/comfyUIManager.js",
+      "bytes": 111190,
+      "sha256": "167edc90cc144f3ab54b6a8fd7a99ae29e5c5557a4b5560ef234539d28c324fa"
+    },
+    {
+      "path": "electron/comfyui/comfyUIModelRepository.js",
+      "bytes": 6849,
+      "sha256": "8065505be7c1f1a327d83a2ad54483b2137823de1aa998225eda94e1629696c1"
+    },
+    {
+      "path": "electron/comfyui/comfyUIRuntimeResolver.js",
+      "bytes": 4888,
+      "sha256": "3d904a7814a6248157bf79a822a0c37a28ceec754e6ba23edba50a08b2ec887c"
+    },
+    {
+      "path": "electron/comfyui/comfyUIRuntimeSnapshot.js",
+      "bytes": 3929,
+      "sha256": "5bc3b4330aabfe07a03d6db30e5af251a5c2fd9f764ab2622080865876569bce"
+    },
+    {
+      "path": "electron/comfyui/comfyUIRuntimeSnapshotResolver.js",
+      "bytes": 2982,
+      "sha256": "b4ee7d1f59c40d3ba2a84b7cfc807c54cdcc251eef36b29984e63685c46077b3"
+    },
+    {
+      "path": "electron/comfyui/comfyUIStartupNetworkPrimitives.js",
+      "bytes": 4061,
+      "sha256": "66014826649f9547b9696d14dc1f2899bb5e04c8ade86c587a46622a2e0ad4f9"
+    },
+    {
+      "path": "electron/comfyui/comfyUISupervisor.js",
+      "bytes": 17684,
+      "sha256": "e9c11f5efb3c50befcf0595e58dc9b01af488f6c36ca012e6ebf605b06a64f42"
+    },
+    {
+      "path": "electron/comfyui/comfyUISupervisorPrimitives.js",
+      "bytes": 6657,
+      "sha256": "079d2dfe06211b9f21e9cc5dc8c4836a7ab388616b319359b714c876aae20852"
+    },
+    {
+      "path": "electron/comfyui/comfyUITunnelConfig.js",
+      "bytes": 6335,
+      "sha256": "7b85096b32392d1b4304b6687dd0ce7c23d043c481e6a7223a2c526a4fc34227"
+    },
+    {
+      "path": "electron/comfyui/comfyUIWorkflowService.js",
+      "bytes": 77520,
+      "sha256": "88e97f5c89f51ad6c4e99750367ef5d73ad4ee3d0c87d85a7385a1829ddf4745"
+    },
+    {
+      "path": "electron/comfyui/index.js",
+      "bytes": 536,
+      "sha256": "5092cb23cd2f3cd71d087859bdcc7afebb179372481774b3a3fc1ab76c014709"
+    },
+    {
+      "path": "electron/comfyui/inputImageUploadCopy.js",
+      "bytes": 4448,
+      "sha256": "3d52d7806f33ffb503a461a190627533b54b8c0b75a764f75552750b2dbfcf8e"
+    },
+    {
+      "path": "electron/comfyui/installDirectoryInspector.js",
+      "bytes": 2095,
+      "sha256": "27cd3a730c3cdf03caf4995480a9fcfb8a429826b009763f6baf9d58435de193"
+    },
+    {
+      "path": "electron/comfyui/ipc.js",
+      "bytes": 13327,
+      "sha256": "8240155fb0c1323b49977886c9e6f442ad4ccbe7294888e4c14485594ce4d293"
+    },
+    {
+      "path": "electron/comfyui/modelRootMigration.js",
+      "bytes": 9217,
+      "sha256": "a3281551f692fce415489f6a2ef699d509e7a0cf50756fe86c3a5af3d62cf433"
+    },
+    {
+      "path": "electron/comfyui/taskRepository.js",
+      "bytes": 3435,
+      "sha256": "86ddc6f4f9016dcbf99b568765aa968ad4570e348eca4ab848da4cb072f2d5c1"
+    },
+    {
+      "path": "electron/comfyui/tunnel.local.json",
+      "bytes": 190,
+      "sha256": "57d4336f39ee0189eafbdf524abde984870de2b78e77dbc4f33f5305440699eb"
+    },
+    {
+      "path": "electron/comfyui/workflow-detail.example.json",
+      "bytes": 2268,
+      "sha256": "19a9f27a65d191fe7349207fccc91cc979d8223a5428edf6128ee0152a1f3c0e"
+    },
+    {
+      "path": "electron/comfyui/workflow-detail.schema.json",
+      "bytes": 15525,
+      "sha256": "59642d4d2867f1b7a61101a9d78fb1e85ccf241cf597428757f988e3614d6e1e"
+    },
+    {
+      "path": "electron/comfyui/workflowCatalogRepository.js",
+      "bytes": 62356,
+      "sha256": "a9d5a8f4e8705f32350d897e38766ade3f7f20d61896f3c7abc882ef51e1ceba"
+    },
+    {
+      "path": "electron/comfyui/workflowLocalFiles.js",
+      "bytes": 3361,
+      "sha256": "f9712d27481320310f022387e37e14ab6c4b54989f3d8a063e8b4116cbaf1315"
+    },
+    {
+      "path": "electron/comfyui/workflowModelAnalyzer.js",
+      "bytes": 18189,
+      "sha256": "0c28df4677fc7be98efbbe7f9aad94a5abdd6f2ff9bd721598b90a423c79302f"
+    },
+    {
+      "path": "electron/comfyui/workflows.example.json",
+      "bytes": 898,
+      "sha256": "1f5761f93b759a04295c895abbda8da6ccac76197d982bc697a82548cc8e0957"
+    },
+    {
+      "path": "electron/comfyui/workflows.schema.json",
+      "bytes": 6809,
+      "sha256": "2a9d9b4398ce8778c69b1ecbbe1d807ee842fa2bdff7f300f713c609450493b7"
+    },
+    {
+      "path": "electron/config.js",
+      "bytes": 94,
+      "sha256": "7690cfeb1fab0d8d069b7529ba93ab75fe569ee75c4660fddccc6bf0bffe4804"
+    },
+    {
+      "path": "electron/dist/gemin_service.d.ts.map",
+      "bytes": 116,
+      "sha256": "11bb93358553caeef63467f5be615f352d9f7411fe9e7e1c821a6d226362b629"
+    },
+    {
+      "path": "electron/dist/gemin_service.js",
+      "bytes": 310,
+      "sha256": "96719392ba5b900b50d4f46f5ecf943d79167000ab4ae3a49dc1e6600252ac32"
+    },
+    {
+      "path": "electron/dist/gemin_service.js.map",
+      "bytes": 204,
+      "sha256": "564e9a352ad1b7fbfbeca3b63d36eae44c342a5fbe1b1708752347633eeec310"
+    },
+    {
+      "path": "electron/ipcHandlers.js",
+      "bytes": 39815,
+      "sha256": "c2828bd68053d08bff9db499058721259ae6ab8977ec14684ac7add2a9054636"
+    },
+    {
+      "path": "electron/main-window.js",
+      "bytes": 184,
+      "sha256": "684e1670bc2d344c8c41a167967d610655182b7ba818d6461037e294ad1c4df4"
+    },
+    {
+      "path": "electron/main.js",
+      "bytes": 36712,
+      "sha256": "7cbbb95795eed37d45f15ea49ca88a01255e9bcdf5a55fd53f2eeb0f7989463d"
+    },
+    {
+      "path": "electron/modelscope/index.js",
+      "bytes": 91,
+      "sha256": "f79165d18f89761df3742cb8a33f2334a3308c2982365935afa0c280d009cb38"
+    },
+    {
+      "path": "electron/modelscope/ipc.js",
+      "bytes": 9618,
+      "sha256": "e2d77619c427048af851ba0e5c811cd5f6e34de67bdbe64c1336ad11430370d6"
+    },
+    {
+      "path": "electron/modelscope/modelScopeClient.js",
+      "bytes": 91793,
+      "sha256": "02345eb90a2bf29ca48ca253b4983b06ef14d37a68441fd353d1a5ab91b2b006"
+    },
+    {
+      "path": "electron/pin/browserAutomation.js",
+      "bytes": 3215,
+      "sha256": "eda9b80a7b9554e96f35ea72169f5c84c4e2fa01cb35349ff1b30759e15fbbdd"
+    },
+    {
+      "path": "electron/pin/index.js",
+      "bytes": 110,
+      "sha256": "a332c3d4a3bf1fde55fc922cce8f4f1d03749089ca76790af9d84769748ea6a6"
+    },
+    {
+      "path": "electron/pin/log.js",
+      "bytes": 1422,
+      "sha256": "bf613c9e89a2e04dd4f46a50839d4e3e0aec2be208ffe24d4f2df3329aba99b4"
+    },
+    {
+      "path": "electron/pin/pinStore.js",
+      "bytes": 14489,
+      "sha256": "ac1d67ffa4a196f9bf039da29f0ec0e0117bed7b5f1e25855acefb38003fc08d"
+    },
+    {
+      "path": "electron/pin/registerPinCommands.js",
+      "bytes": 5947,
+      "sha256": "08b72bfe2a3c34ce5b8f01a444ec1f64f7adc15311d1aa68eb1306d16db745e4"
+    },
+    {
+      "path": "electron/preload.js",
+      "bytes": 28341,
+      "sha256": "7791f3ad02d38982891e3b7e735487aaa346daf40015ab1fff1caf7f50d55edb"
+    },
+    {
+      "path": "electron/resources/codex-mcp/autocad-live/preset.json",
+      "bytes": 616,
+      "sha256": "4eb8a9fd2d695bd3d73ddff2ee097e9ed0232da1929459a526b37f11ebcf718b"
+    },
+    {
+      "path": "electron/resources/codex-mcp/autocad-live/server.js",
+      "bytes": 25253,
+      "sha256": "22691908912191efd94b34eebc17acd4b118c07968056ec6290321728a595198"
+    },
+    {
+      "path": "electron/resources/codex-mcp/comfyui-workflows/preset.json",
+      "bytes": 4129,
+      "sha256": "d5cab99ca944ad6fe088145552b7fd06ec06487918331bdf973532ef0e929582"
+    },
+    {
+      "path": "electron/resources/codex-mcp/comfyui-workflows/server.js",
+      "bytes": 12746,
+      "sha256": "ff6cdfd0dfaab5cb7f9044bd29b070ac774c64e48c8ab6169e65253b44acbb9d"
+    },
+    {
+      "path": "electron/resources/codex-mcp/evai-imagegen/preset.json",
+      "bytes": 8750,
+      "sha256": "f4c8cd3984186a483118a1593333f8a848817f528535c49fa9dc01a691a8c8d8"
+    },
+    {
+      "path": "electron/resources/codex-mcp/evai-imagegen/server.js",
+      "bytes": 46316,
+      "sha256": "5fc3bd824858830b8c1d6d3dc5d69afeeed4a6c775af380319e0036a27aa0b4c"
+    },
+    {
+      "path": "electron/resources/codex-mcp/evai-test/preset.json",
+      "bytes": 500,
+      "sha256": "cc99bcb3de5a5078cbae0725ffc6ea7d05257a59f7c0082bc597405c4bc32ba7"
+    },
+    {
+      "path": "electron/resources/codex-mcp/evai-test/server.js",
+      "bytes": 4742,
+      "sha256": "72609ddf1655562e2a3930e478c2c01819adea40ef9b1335712859b56e886642"
+    },
+    {
+      "path": "electron/resources/codex-mcp/jianying/preset.json",
+      "bytes": 729,
+      "sha256": "013501238c647b670e5a952ceb763c256567dab2639ed97be5a3c4b271193a5b"
+    },
+    {
+      "path": "electron/resources/codex-mcp/jianying/server.js",
+      "bytes": 11469,
+      "sha256": "0cfb0450138ca0889ccb1bc2c8d4c72823a41af7653d7aac837821741bfc1d29"
+    },
+    {
+      "path": "electron/resources/codex-mcp/photoshop-live/preset.json",
+      "bytes": 615,
+      "sha256": "f123f09029d0b30456e2afc30199289b28e86f50badbf2e8d0bc93306e6f25e0"
+    },
+    {
+      "path": "electron/resources/codex-mcp/photoshop-live/server.js",
+      "bytes": 37818,
+      "sha256": "01e908be45699ceb18b07a620d5dc7ea6a06ccbf0f3e1fcbeecc369df424c4db"
+    },
+    {
+      "path": "electron/resources/codex-mcp/su/plugin/codex_sketchup_bridge/main.rb",
+      "bytes": 13048,
+      "sha256": "e31d6d51394b33bc09bf90b79383907dbfe5c8201184d992de298ab400a697ed"
+    },
+    {
+      "path": "electron/resources/codex-mcp/su/plugin/codex_sketchup_bridge.rb",
+      "bytes": 1202,
+      "sha256": "93a41ad5635b051240cae90e3fe0c9607ebc546eac1ee59af237e7670f192962"
+    },
+    {
+      "path": "electron/resources/codex-mcp/su/plugin/su_mcp.rbz",
+      "bytes": 4566,
+      "sha256": "2bedab23727efb8f705be070920c4a47e83c49413593c62c0f6ad871209973cc"
+    },
+    {
+      "path": "electron/resources/codex-mcp/su/preset.json",
+      "bytes": 1279,
+      "sha256": "20ac1cbbcda04cfb7bba7bdad4adc36adc08055234f1e74c2e62e2ad940cbf9a"
+    },
+    {
+      "path": "electron/resources/codex-mcp/su/README.md",
+      "bytes": 672,
+      "sha256": "f9429f36746928d094c4e3b596a61a8063321e6a7f82457f3175cf94f89806f2"
+    },
+    {
+      "path": "electron/resources/codex-mcp/su/server.js",
+      "bytes": 13093,
+      "sha256": "8b548283b1891bc316e306a393a35f1aacc2cef010d029064b7eeda178d09300"
+    },
+    {
+      "path": "electron/resources/logs/evai.log",
+      "bytes": 6914,
+      "sha256": "fdc2945997bb8d50c37f7dc07e1791e1237fd15e8bda0b39f3c6a33154cae246"
+    },
+    {
+      "path": "electron/resources/runtime-update-public.pem",
+      "bytes": 116,
+      "sha256": "3deb512fa05f5b4b85a1b6b65965ea497c7370c9c76708d0f8d0ad8c8d4a5102"
+    },
+    {
+      "path": "electron/services/appShutdownCoordinator.js",
+      "bytes": 2012,
+      "sha256": "a3a86543a936c5cc0f3848ff8f5da32771b374eaea2bbff0764d3e8b1e7e6542"
+    },
+    {
+      "path": "electron/services/appUpdateLifecycle.js",
+      "bytes": 1792,
+      "sha256": "87029cd985fc837eed7428641088c4cb41c0ee2b56a18fc2543f372cc80e816b"
+    },
+    {
+      "path": "electron/services/appUpdateService.js",
+      "bytes": 32588,
+      "sha256": "5247c60092af73cac03a8d034a800ae9ab1899c332121efbaada152d9c215c81"
+    },
+    {
+      "path": "electron/services/appVersionPolicy.js",
+      "bytes": 2330,
+      "sha256": "2d33c8ad998bb372effcf9b6f999c3bac504084f409da4d3ab93f00de6d2e026"
+    },
+    {
+      "path": "electron/services/availablePort.js",
+      "bytes": 853,
+      "sha256": "a7eaa3fc769d52ee72254cc589d158f0e5a8e06259a37e73971100629c726360"
+    },
+    {
+      "path": "electron/services/bundledRuntime.js",
+      "bytes": 386,
+      "sha256": "2bb98155dfda54469b885ff5c62be03351508e56ace58f59428618f17c70c0fc"
+    },
+    {
+      "path": "electron/services/canvasArchiveDownload.js",
+      "bytes": 2907,
+      "sha256": "1cc63c8ae3237e4fe604a935516e0232cf97940e5c455a9e9755e84debbf44c7"
+    },
+    {
+      "path": "electron/services/canvasAssetCatalogImportIpc.js",
+      "bytes": 3313,
+      "sha256": "3785f1b961c049dfa57f7e7c23556da99d1fb09a2a00bcdc30288905b7d24c79"
+    },
+    {
+      "path": "electron/services/canvasAssetCatalogImports.js",
+      "bytes": 4782,
+      "sha256": "b9910cbac9bf84c8ddcb397eb1b0182bba379bc1179811a1779aaffb6a5d4219"
+    },
+    {
+      "path": "electron/services/canvasAssetImports.js",
+      "bytes": 7291,
+      "sha256": "d9a992ad5f1817cfe061c694132b040f23458c5db3aa35afa54f5818ac5309cf"
+    },
+    {
+      "path": "electron/services/canvasAssetPreviewCache.js",
+      "bytes": 13938,
+      "sha256": "d788c0e3a0ef700f226ec78ab449d4892c2853117d79ba07c77f051bb0bd0992"
+    },
+    {
+      "path": "electron/services/canvasAssetProtocol.js",
+      "bytes": 5516,
+      "sha256": "422004da1ea37a90d12eeb49289b683600585642cf9f07371ae610e2ccdc73a0"
+    },
+    {
+      "path": "electron/services/canvasAssetUploadCopy.js",
+      "bytes": 3356,
+      "sha256": "53cb8a575a8129b4797bd99448914e729cec4c134024b3d84954be4b6fba984e"
+    },
+    {
+      "path": "electron/services/canvasJsonBudget.js",
+      "bytes": 6058,
+      "sha256": "23c03409d588e969808d24b708882b63d7791d7c4f1b3085575a08acaca0bbc1"
+    },
+    {
+      "path": "electron/services/canvasMediaRequestStore.js",
+      "bytes": 22922,
+      "sha256": "034fd849cd672d874ad491e4ac9363ee26462ef1d58dd5952c24169791ced44e"
+    },
+    {
+      "path": "electron/services/canvasMigrationDeadline.js",
+      "bytes": 2316,
+      "sha256": "01579378bf7cc4a268377006f6566f9c9986c519c7bc5acff05d80acbd17f158"
+    },
+    {
+      "path": "electron/services/canvasProjectDocumentStore.js",
+      "bytes": 22873,
+      "sha256": "9cd4b9c4c80661b52ac3550fc197afa2797f225a31e98d416944cbf06d3c45ab"
+    },
+    {
+      "path": "electron/services/canvasProjectRepository.js",
+      "bytes": 86435,
+      "sha256": "8cb397f5f34efb68fec0a31f6ff7735d77e38d0a93cf9d9b4e5ecfc926510406"
+    },
+    {
+      "path": "electron/services/canvasRepositoryWorker.js",
+      "bytes": 17354,
+      "sha256": "a8baba9c1ab7077fad83e47e392c875ff0f63638b85d7bf9006ed34ace93e0a0"
+    },
+    {
+      "path": "electron/services/canvasRepositoryWorkerClient.js",
+      "bytes": 10038,
+      "sha256": "73a48472ba13a11dc5ba52d98a9f7560577f1a743b1f16bd16b7fadc50773c79"
+    },
+    {
+      "path": "electron/services/canvasWindowClose.js",
+      "bytes": 3129,
+      "sha256": "b3e53ca73da4130874b2ed9f6570fc10e1dc0c18e7477bb90ce683cd0ccc2e09"
+    },
+    {
+      "path": "electron/services/canvasWorkerAdmission.js",
+      "bytes": 3555,
+      "sha256": "8ca4538a805cf42fee6f2e6a10538569adc8a94db45ead5a3da58d8c8aa7d41d"
+    },
+    {
+      "path": "electron/services/canvasWorkflowMedia.js",
+      "bytes": 6971,
+      "sha256": "499f77b79e3761032a4451828c7cc58979c2122714d5da1fdaa6406ce913eb93"
+    },
+    {
+      "path": "electron/services/chunkManifest.js",
+      "bytes": 3245,
+      "sha256": "80c8e5554b1e58af06aa80809a44dd4232739d72e09d705da5552a428e5dca9d"
+    },
+    {
+      "path": "electron/services/codexAgent/appServerClient.js",
+      "bytes": 24440,
+      "sha256": "224f891bacca83927b348829be5407f404d74dac2d36230f353d91c3e756bed2"
+    },
+    {
+      "path": "electron/services/codexAgent/attachments.js",
+      "bytes": 1462,
+      "sha256": "901ff3982add20e009559ea16c0dc857c0036416e5f3663aa22d45c28c3a786c"
+    },
+    {
+      "path": "electron/services/codexAgent/bundledMcp.js",
+      "bytes": 7513,
+      "sha256": "063c122a2b299ad4f0f44090a6489ee33bc4100676359f6c730cd15a41aa2c8d"
+    },
+    {
+      "path": "electron/services/codexAgent/bundledMediaTool.js",
+      "bytes": 2138,
+      "sha256": "5312d35c571c31c809b7fa4027648d4bb75e500c04248ec6f00efb3d95628419"
+    },
+    {
+      "path": "electron/services/codexAgent/bundledMediaWorker.js",
+      "bytes": 717,
+      "sha256": "02f365775ddab9fe27af6d8f1d7a311fa84f08412e6aba73c4834b6415432db3"
+    },
+    {
+      "path": "electron/services/codexAgent/canvasAssets.js",
+      "bytes": 5166,
+      "sha256": "e0fc1cb9001e47267e0f63797afc28127fe4fbbe2aae08dd379d7593166e48f4"
+    },
+    {
+      "path": "electron/services/codexAgent/canvasInstructions.js",
+      "bytes": 2406,
+      "sha256": "dd498139ac9831038cb536325ca7217a79150fd4dc02b077ad5fd8cbca23234b"
+    },
+    {
+      "path": "electron/services/codexAgent/canvasReference.js",
+      "bytes": 2341,
+      "sha256": "f71405670476acc5fb3c7cd2d6820f366a6ad761a338e6c1f7ed10586e26b878"
+    },
+    {
+      "path": "electron/services/codexAgent/canvasWorkspace.js",
+      "bytes": 1362,
+      "sha256": "727665f5e209a00572c1b26a698c0d3d9999bee52111212cfd6b68afe02dcc1d"
+    },
+    {
+      "path": "electron/services/codexAgent/capabilitiesStore.js",
+      "bytes": 6816,
+      "sha256": "b56e47d7dd1211e1d366f0457e14c949f4c4efd29646fa78940927f8e0907fc0"
+    },
+    {
+      "path": "electron/services/codexAgent/compactionRequest.js",
+      "bytes": 7244,
+      "sha256": "95856bbc103a84992719e1922309038c4d315fbfa5f7dec2468ad8f92c2ce682"
+    },
+    {
+      "path": "electron/services/codexAgent/configuredWorkflows.js",
+      "bytes": 35516,
+      "sha256": "13a3f0461fac52fee23bbfb3fe9fc103d4fd84371801c372876d8024747fe17d"
+    },
+    {
+      "path": "electron/services/codexAgent/configWriter.js",
+      "bytes": 7667,
+      "sha256": "7e26b63e7d8fe9fef4747c3584282912b8ec5252bab6598c64bf957b80d83662"
+    },
+    {
+      "path": "electron/services/codexAgent/contextFiles.js",
+      "bytes": 12793,
+      "sha256": "df1ff95648e4bda45508fa7a0f2036adc25c4f69416f416461dbb1e96e27d7aa"
+    },
+    {
+      "path": "electron/services/codexAgent/contextImage.js",
+      "bytes": 7291,
+      "sha256": "2883911849bd1358cb68663d5aa0501d13539f51221936af01469295fa959e20"
+    },
+    {
+      "path": "electron/services/codexAgent/contextPolicy.js",
+      "bytes": 917,
+      "sha256": "88affa0c9f59a04cbaf1dc4f97d360353acf26b1cbc60c89dc624d9310a7dc3b"
+    },
+    {
+      "path": "electron/services/codexAgent/diagnostics.js",
+      "bytes": 8269,
+      "sha256": "a0be4e7549b47bd1c25a3bcafee14bc2ec89eb230f268250c289b1771142027b"
+    },
+    {
+      "path": "electron/services/codexAgent/eventCoalescer.js",
+      "bytes": 4058,
+      "sha256": "5cf27a1bbe50fe51f2734e200323c813dbedd3aa877c555420c6b9d55dbfef3f"
+    },
+    {
+      "path": "electron/services/codexAgent/imageGenerationCatalog.js",
+      "bytes": 903,
+      "sha256": "6f15b3b998051f7258fc956f624fe573b442cc7c0c0625060b42f160692d088d"
+    },
+    {
+      "path": "electron/services/codexAgent/imageModelCatalog.js",
+      "bytes": 7352,
+      "sha256": "bbbad3e297826775f06bcb3f1cdf020aa627fa3fd58ca8300a1e0a065865929d"
+    },
+    {
+      "path": "electron/services/codexAgent/imageModelPreferences.js",
+      "bytes": 6514,
+      "sha256": "e198161fb1741073dacf57cb7a1e862dba539f004d4f9a2b4524c62062e9b6bf"
+    },
+    {
+      "path": "electron/services/codexAgent/indexStore.js",
+      "bytes": 13277,
+      "sha256": "f20effdc761892eb229adf5708c26e21dc36739e6181855b21c97e490eebfa9a"
+    },
+    {
+      "path": "electron/services/codexAgent/ipc.js",
+      "bytes": 19175,
+      "sha256": "3e0203fb438918ae288d5e72999fd6289432d1322667f9e62913afd5c10319c5"
+    },
+    {
+      "path": "electron/services/codexAgent/localPathContextMenu.js",
+      "bytes": 5763,
+      "sha256": "e75e82318ad0ed6b9db89e6dc12f98da3acff3d88766d8fd3862bb546df4466e"
+    },
+    {
+      "path": "electron/services/codexAgent/paths.js",
+      "bytes": 5618,
+      "sha256": "713594b6f1717f48dd9e8e05a01fa1f733eecae0b6527ec841759bb4047c024f"
+    },
+    {
+      "path": "electron/services/codexAgent/protocol.js",
+      "bytes": 5560,
+      "sha256": "c2d33579b735dcf6aeb6ffc05f09d879cd0e8d353e08bcd07842067a809e9cb6"
+    },
+    {
+      "path": "electron/services/codexAgent/providerConfig.js",
+      "bytes": 5704,
+      "sha256": "41b1aa81135601c3821fb476f1cf3590b06399d660e42cb32e852881fa5e7420"
+    },
+    {
+      "path": "electron/services/codexAgent/queuedFollowUps.js",
+      "bytes": 8242,
+      "sha256": "dd0f7e2b3a1ebcaa1bcb83df7e89aa454d932133a7eea0344d786c9b8fe607d5"
+    },
+    {
+      "path": "electron/services/codexAgent/reasoning.js",
+      "bytes": 477,
+      "sha256": "84cfa428db0ce0f0224cba5750acdcc5fd09fb60889ef0f997c189a3da5db5b5"
+    },
+    {
+      "path": "electron/services/codexAgent/requestBodyBudget.js",
+      "bytes": 20685,
+      "sha256": "b7a2001c6202d7e4a966ecbb1a79dbe0ec55e076731bbc050399c62a56bcc765"
+    },
+    {
+      "path": "electron/services/codexAgent/requestBodyIngress.js",
+      "bytes": 15010,
+      "sha256": "90b97bf7e7c69f3761892e784cebf8d5abd42c901439062822d9ddd6b7ba5ebd"
+    },
+    {
+      "path": "electron/services/codexAgent/requestBodyProxy.js",
+      "bytes": 3394,
+      "sha256": "956d3c04b800236c095c0c14be67c4cdda44f97249f935dbdc0ab8212af0cfb1"
+    },
+    {
+      "path": "electron/services/codexAgent/requestBodyProxyWorker.js",
+      "bytes": 16523,
+      "sha256": "4d1ac08a72fe1a05bab315d756cc93076bc343a14ccef63c673ee38bd6491599"
+    },
+    {
+      "path": "electron/services/codexAgent/resilience.js",
+      "bytes": 2233,
+      "sha256": "28dd0a3076864b1ffa294839180c66d052808c452609ba61fca2168da6f3322d"
+    },
+    {
+      "path": "electron/services/codexAgent/runtimeProviderRegistry.js",
+      "bytes": 2226,
+      "sha256": "5e37ca452f0bacea9ebc17dcac8ba0545301163df492742ba6d733c46e911ec5"
+    },
+    {
+      "path": "electron/services/codexAgent/runtimeResolver.js",
+      "bytes": 7899,
+      "sha256": "83babaaafcfeaf2c8d60c4ba94bec71d2d0b777c9949dfc09b5e6adc18b500a9"
+    },
+    {
+      "path": "electron/services/codexAgent/serverRequestResponse.js",
+      "bytes": 887,
+      "sha256": "b37abab8b2cdf78852bdbf3e4ee19d159351d9e7c5259b5e212e3bf3802eb6f9"
+    },
+    {
+      "path": "electron/services/codexAgent/service.js",
+      "bytes": 292636,
+      "sha256": "279826b00ee21c04caf6ae7b356de15b7c9a35ceb34ae238c0217be5e9abd3d6"
+    },
+    {
+      "path": "electron/services/codexAgent/sessionLines.js",
+      "bytes": 1285,
+      "sha256": "420d566caa5b8fe0ebfafa8f38cd1ecefb546e62a14197b00bdc7ae2f19daa61"
+    },
+    {
+      "path": "electron/services/codexAgent/threadTools.js",
+      "bytes": 4336,
+      "sha256": "6113c31314a39add161b3bd4450db1e4a04d09214078db388e283ab3a4042127"
+    },
+    {
+      "path": "electron/services/codexAgent/timelinePersistence.js",
+      "bytes": 1078,
+      "sha256": "8e8425772e6435719dd2f4f43b2d099e6ebb3cc589e54a192df98480981fd3de"
+    },
+    {
+      "path": "electron/services/codexAgent/toolchainResolver.js",
+      "bytes": 6218,
+      "sha256": "4549639e76ff8494871877e9715eeedf804e19ce4db0d84a5a683237f996fbc2"
+    },
+    {
+      "path": "electron/services/codexAgent/trafficDiagnostics.js",
+      "bytes": 5795,
+      "sha256": "59cf79c2bd1e9ceeecdd8c1cfcfe1c8f57890ecd6e5fd3c621937a157a259bab"
+    },
+    {
+      "path": "electron/services/codexAgent/transportDiagnostics.js",
+      "bytes": 4534,
+      "sha256": "16ba1ea12186c66b4ac4de0ecd6b689ea233781ef4d260291c4bdc9f7414f765"
+    },
+    {
+      "path": "electron/services/codexAgent/turnWatchdog.js",
+      "bytes": 6733,
+      "sha256": "a1c135892ba79eb0682a55e77bc031e99d959ae2ecfaea10ee1b580e8c806e40"
+    },
+    {
+      "path": "electron/services/codexAgent/videoModelCatalog.js",
+      "bytes": 15969,
+      "sha256": "c1aa51d6687f3e1231009e30334477d43b917a460908c059c4d642828962f8ab"
+    },
+    {
+      "path": "electron/services/codexAgent/videoModelPreferences.js",
+      "bytes": 6280,
+      "sha256": "fc8eba628a1191da2019abe7f3f3b5c708a621fabedd5f6b50700c47ef40479f"
+    },
+    {
+      "path": "electron/services/codexAgent/workflowDiscoveryContract.js",
+      "bytes": 4433,
+      "sha256": "127aa752bd3c8a1e23c444b59eb99aaa405fc8306bedcc552cc64436c1bf2f6f"
+    },
+    {
+      "path": "electron/services/computerUse/approvalsStore.js",
+      "bytes": 1591,
+      "sha256": "71f6d3ae494631e2f55bf45ce6ab363e033b4e973dd5b1705c41c5e31b4d19a3"
+    },
+    {
+      "path": "electron/services/computerUse/dynamicToolBridge.js",
+      "bytes": 4729,
+      "sha256": "bb605fcacb148e01f9de07e810d1e8a04a512b68e20fe3038a4afa291bf8ec7f"
+    },
+    {
+      "path": "electron/services/computerUse/nativePipeHost.js",
+      "bytes": 3531,
+      "sha256": "ae390a70f1d659fb939e4214515c81ebbb43a92f785cef714c585f0fe9323225"
+    },
+    {
+      "path": "electron/services/computerUse/orchestrator.js",
+      "bytes": 2449,
+      "sha256": "dfd7f5f900b27fac1c5eef407817f3d216ccc7132f0266191bba75ae1a95a734"
+    },
+    {
+      "path": "electron/services/computerUse/policy.js",
+      "bytes": 864,
+      "sha256": "5e8800d41e0858cf2fd23d63f2cc5fc7729722085175d7408f84df465f5997a5"
+    },
+    {
+      "path": "electron/services/computerUse/runtimeResolver.js",
+      "bytes": 8794,
+      "sha256": "183ac66d6c45e27838199a2460e5cc5f11b1088171b26ff1ab45473d0d60adee"
+    },
+    {
+      "path": "electron/services/computerUse/service.js",
+      "bytes": 11376,
+      "sha256": "83fb85dd6c7bdcbd2b562e677d01b03347ba30807a234b668b85f52f649e3470"
+    },
+    {
+      "path": "electron/services/computerUse/skyClient.js",
+      "bytes": 4668,
+      "sha256": "2950607f6a35d401fc91981bfa1fcff267b574131a9da43ba75145f8ab5df4af"
+    },
+    {
+      "path": "electron/services/computerUse/windowsHelperClient.js",
+      "bytes": 4484,
+      "sha256": "d8c2ef11c13e2c7e6bbf3cd51839e7973ee77b0d4e3cc0de0e878828f6c3b52b"
+    },
+    {
+      "path": "electron/services/contentPaths.js",
+      "bytes": 1119,
+      "sha256": "cf000571a1f1682cbfd0c30fcdb7ca0e48c82e8e09a77dee86bfe9f0e6dc3244"
+    },
+    {
+      "path": "electron/services/deviceId.js",
+      "bytes": 1742,
+      "sha256": "8cd99f3fb29828bb7b1df20f0c5dc0dc520376b3c51dad575e3eb54a0745ccca"
+    },
+    {
+      "path": "electron/services/diskReservationLedger.js",
+      "bytes": 11015,
+      "sha256": "02ec85ce7cae8cd9290b516078d539eb0e38af435f73361fc2243d7c48554f82"
+    },
+    {
+      "path": "electron/services/downloadManager.js",
+      "bytes": 20669,
+      "sha256": "735c100cc6a461166e487d3ab8edbf584444a5c0f6aaace175cba1d441e3352c"
+    },
+    {
+      "path": "electron/services/evaiOfficialLlmConfig.js",
+      "bytes": 3190,
+      "sha256": "3a3ac90eabcc0ee147d4e8e826894943e32cd9623742f328051b624076f32d44"
+    },
+    {
+      "path": "electron/services/extractionDiagnostics.js",
+      "bytes": 2442,
+      "sha256": "7378d86309c848feeff08de4c38853b537b55d6e6a65dd097a3c6609526559f9"
+    },
+    {
+      "path": "electron/services/fsUtils.js",
+      "bytes": 2002,
+      "sha256": "924aab9c75f5d74098f7298700ba6233c25e39b24debebfeb78e68bdd3eae691"
+    },
+    {
+      "path": "electron/services/imageAttachmentReader.js",
+      "bytes": 860,
+      "sha256": "eeca82640a6a2169bec98377317dc0c0885fbdfef866c0f1f7f7df94da0ed509"
+    },
+    {
+      "path": "electron/services/launcherHandoff.js",
+      "bytes": 1997,
+      "sha256": "31cd8e78bee5b4914747e2fdbf36ac4df63dcd512bbbd5c5a69fed4db5161661"
+    },
+    {
+      "path": "electron/services/legacyCanvasMigration.js",
+      "bytes": 14993,
+      "sha256": "d70528b6e3ea18c201c35060e0aa83ff8fefc96926d4dd4bb9b820c1f2f2e35a"
+    },
+    {
+      "path": "electron/services/managedRuntimeMigration.js",
+      "bytes": 3501,
+      "sha256": "8552ead86e6a3db05e181af055e1399e35b61f80eebc59eebbd3ccb4700767a9"
+    },
+    {
+      "path": "electron/services/managedRuntimeStore.js",
+      "bytes": 4872,
+      "sha256": "543b867ceb305a5af6c575b6a6d9ee207c96a8fc82d573d0e4039433e44ede58"
+    },
+    {
+      "path": "electron/services/managedRuntimeUpdater.js",
+      "bytes": 5260,
+      "sha256": "132ca42c68a6b54056c11258e563111da9642d056af988efb37b85e7f16a3ba6"
+    },
+    {
+      "path": "electron/services/managedRuntimeVersion.js",
+      "bytes": 1115,
+      "sha256": "91a04e2ee4333cf6942a2c9b4d1d82d54d82febf0af1124b89b97fbd81563259"
+    },
+    {
+      "path": "electron/services/materialsStorage.js",
+      "bytes": 23163,
+      "sha256": "228edf2cb0a49aca1076e3a834d7e9cbc079d35ce1f7dbed6cf9586afedb4fac"
+    },
+    {
+      "path": "electron/services/moduleErrorMessages.js",
+      "bytes": 12515,
+      "sha256": "bdeea6aa866c460a64926c5c92f3b0044c26ed2510247ea95afb2676d54bcd1f"
+    },
+    {
+      "path": "electron/services/officialRouteFallback.js",
+      "bytes": 2426,
+      "sha256": "5e16e0d14a85d443b9f1f152ac55938395ebf39dc13008a566b9c7498b9c47ce"
+    },
+    {
+      "path": "electron/services/pastedImageStore.js",
+      "bytes": 1651,
+      "sha256": "30532b471ab4c6877b8475049c731f1e86e09e62f718b0f9f693981188292df1"
+    },
+    {
+      "path": "electron/services/processTree.js",
+      "bytes": 5611,
+      "sha256": "3838d3614ffb8b713416e7a1352b5c6668031abb7915d1fe2bf377adfe47622e"
+    },
+    {
+      "path": "electron/services/rendererHealth.js",
+      "bytes": 4227,
+      "sha256": "1ec13edcab913a208860df8bb894468e6fb57bce95a6279fe47448749b6f4005"
+    },
+    {
+      "path": "electron/services/runtimeUpdateManifest.js",
+      "bytes": 1500,
+      "sha256": "69002b70550827f326bda179d8f14fd67673d8e925dad01acabcad7a7b9165af"
+    },
+    {
+      "path": "electron/services/sevenZip.js",
+      "bytes": 388,
+      "sha256": "459a6280b5e286dc8b79fe6ee72fcc4d7c5f8017794840096d7b90c8b5a498e9"
+    },
+    {
+      "path": "electron/services/sha256.js",
+      "bytes": 1317,
+      "sha256": "55f9c27fbef234008f9a1e402de6647376736edb037afec3a61defeb8dc78b23"
+    },
+    {
+      "path": "electron/services/startupReadiness.js",
+      "bytes": 569,
+      "sha256": "99bab901ec3451dbfce10e9aecfc8e2382635efc306130b1ecc44aa1c72736cf"
+    },
+    {
+      "path": "electron/services/taskProtocol.js",
+      "bytes": 2841,
+      "sha256": "3b72265e667a6a88ea05a2c41b3de53d593ba7b6084bb0fbca1d7435d88c59c8"
+    },
+    {
+      "path": "electron/services/updateChannel.js",
+      "bytes": 1125,
+      "sha256": "df63675b1bf695fb43686324716753f039f394755871219b7cff2c59ea503580"
+    },
+    {
+      "path": "electron/services/zipUtils.js",
+      "bytes": 10086,
+      "sha256": "4ec65cdedc1e7683462f2c817f6736c3bdad8616a6eb7fbc0cee78c9111f5b71"
+    },
+    {
+      "path": "electron/system/index.js",
+      "bytes": 97,
+      "sha256": "f02a4e8f2e863806095e90cb1da53b003eb7aa98d2cbe2143b08e9fcfcc17c2a"
+    },
+    {
+      "path": "electron/system/ipc.js",
+      "bytes": 1726,
+      "sha256": "9786be3e2576211705a713fbe6dea79cacf147f730e515fc566b96ddb0cfa63a"
+    },
+    {
+      "path": "electron/system/systemDiagnostics.js",
+      "bytes": 8948,
+      "sha256": "965f6b5cb2bc9aa38348f0d7f3b612fe5f3709037a45458d31c0f8662ce14842"
+    },
+    {
+      "path": "electron/system/systemPerformance.js",
+      "bytes": 5916,
+      "sha256": "103a848a358c02afd141fefa7d82cffacb2350fd8d05b053ab84688010645181"
+    },
+    {
+      "path": "electron/todo_list.md",
+      "bytes": 1253,
+      "sha256": "42aa46db065e781932631bde226641105a2b58cf99435224d5c9117a01001470"
+    },
+    {
+      "path": "electron/trayManager.js",
+      "bytes": 2198,
+      "sha256": "22c1bdbe9a74dfe876ecc6d540e98acc7057b3d09207786ebd85573334eea9d8"
+    },
+    {
+      "path": "electron/tsconfig.json",
+      "bytes": 652,
+      "sha256": "64b8350666e04a7fd11c3b5b82839b06b0fdbf824207868064eaf9116320b63d"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1048,
+      "sha256": "1357fbb3a7a2fce6f56dc653d18a171c2ca3e112598c3c00628edb20fec78b2b"
+    }
+  ],
+  "unpackedNativeBinaries": [
+    {
+      "path": "resources/app.asar.unpacked/node_modules/7zip-bin/win/ia32/7za.exe",
+      "bytes": 739840,
+      "sha256": "ea308c76a2f927b160a143d94072b0dce232e04b751f0c6432a94e05164e716d"
+    },
+    {
+      "path": "resources/app.asar.unpacked/node_modules/7zip-bin/win/x64/7za.exe",
+      "bytes": 1152000,
+      "sha256": "8117e40ee7f824f63373a4f5625bb62749f69159d0c449b3ce2f35aad3b83549"
+    },
+    {
+      "path": "resources/app.asar.unpacked/node_modules/@img/sharp-win32-x64/lib/libvips-42.dll",
+      "bytes": 19112960,
+      "sha256": "f8d356def73941668252347b825055310e99023ff77c7d3036e592d0771e1529"
+    },
+    {
+      "path": "resources/app.asar.unpacked/node_modules/@img/sharp-win32-x64/lib/libvips-cpp-8.17.3.dll",
+      "bytes": 327168,
+      "sha256": "f1b3c3eeea1b6a8292a69d78dd2cd1debacb9951cabdd9217a57e34137570cd1"
+    },
+    {
+      "path": "resources/app.asar.unpacked/node_modules/@img/sharp-win32-x64/lib/sharp-win32-x64.node",
+      "bytes": 433152,
+      "sha256": "afc813593f255968ddae8f1d66557e0f96484bb374606e4eb2267a7dbc7cb25a"
+    }
+  ]
+}

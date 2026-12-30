@@ -1,0 +1,16 @@
+{
+  "name": "evai-test",
+  "displayName": "Evai Test MCP",
+  "description": "Built-in MCP server for verifying Evai MCP enablement, startup, tool listing, and tool calls without external software.",
+  "hidden": true,
+  "transport": "stdio",
+  "enabledByDefault": false,
+  "command": "{electronExecPath}",
+  "args": ["{presetDir}/server.js"],
+  "cwd": "{presetDir}",
+  "requiredFiles": ["{presetDir}/server.js"],
+  "env": {
+    "ELECTRON_RUN_AS_NODE": "1"
+  },
+  "disabledTools": []
+}

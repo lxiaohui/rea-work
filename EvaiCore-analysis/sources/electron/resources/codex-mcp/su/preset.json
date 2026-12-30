@@ -1,0 +1,37 @@
+{
+  "name": "su",
+  "aliases": ["SU", "sketchup-live"],
+  "displayName": "SketchUp Live MCP",
+  "description": "Control the active SketchUp session through the local SketchUp Ruby bridge.",
+  "setupHint": "下载插件，在 SketchUp 扩展管理器中安装，然后重启 SketchUp。",
+  "transport": "stdio",
+  "enabledByDefault": false,
+  "command": "{electronExecPath}",
+  "args": ["{presetDir}/server.js"],
+  "cwd": "{presetDir}",
+  "requiredFiles": [
+    "{presetDir}/server.js",
+    "{presetDir}/plugin/codex_sketchup_bridge.rb",
+    "{presetDir}/plugin/codex_sketchup_bridge/main.rb",
+    "{presetDir}/plugin/su_mcp.rbz"
+  ],
+  "env": {
+    "ELECTRON_RUN_AS_NODE": "1",
+    "SKETCHUP_BRIDGE_MODE": "file",
+    "SKETCHUP_BRIDGE_TIMEOUT_MS": "30000",
+    "SKETCHUP_BRIDGE_URL": "http://127.0.0.1:8765",
+    "SKETCHUP_BRIDGE_TOKEN": "78112407225641429cc8f0125d8ab57e"
+  },
+  "disabledTools": [],
+  "plugin": {
+    "label": "Codex SketchUp Bridge",
+    "path": "{presetDir}/plugin/su_mcp.rbz",
+    "tutorialUrl": "",
+    "installHint": "在 SketchUp 扩展管理器中选择“安装扩展”，安装 su_mcp.rbz 后重启 SketchUp。",
+    "healthCheck": {
+      "type": "tcp",
+      "host": "127.0.0.1",
+      "port": 8765
+    }
+  }
+}

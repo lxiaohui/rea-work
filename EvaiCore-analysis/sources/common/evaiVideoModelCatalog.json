@@ -1,0 +1,173 @@
+[
+  {
+    "id": "seedance-2.0",
+    "displayName": "Seedance 2.0",
+    "description": "高质量多模态参考与首尾帧视频",
+    "capability": "video",
+    "protocol": "openai_video_chat",
+    "capabilities": ["text-to-video", "image-to-video", "start-end-frame", "multi-image-reference", "video-reference", "audio-reference", "audio-generation", "real-person-mode", "return-last-frame"],
+    "aspectRatios": ["16:9", "9:16", "1:1", "4:3", "3:4", "21:9"],
+    "resolutions": ["480p", "720p", "1080p", "2k", "4k", "native1080p", "native4k"],
+    "durationRules": { "default": { "min": 4, "max": 15, "step": 1 } },
+    "referenceModes": ["frame", "reference"],
+    "inputLimits": { "images": 9, "videos": 3, "audios": 3 },
+    "defaults": { "aspectRatio": "16:9", "resolution": "720p", "duration": 5 },
+    "pricing": {
+      "unit": "quota_per_second",
+      "byResolution": { "480p": 340000, "720p": 675000, "1080p": 810000, "2k": 880000, "4k": 980000, "native1080p": 1690000, "native4k": 3380000 }
+    }
+  },
+  {
+    "id": "seedance-2.0-mini",
+    "displayName": "Seedance 2.0 Mini",
+    "description": "均衡的多模态参考视频生成",
+    "capability": "video",
+    "protocol": "openai_video_chat",
+    "capabilities": ["text-to-video", "image-to-video", "start-end-frame", "multi-image-reference", "video-reference", "audio-reference", "audio-generation", "real-person-mode", "return-last-frame"],
+    "aspectRatios": ["16:9", "9:16", "1:1", "4:3", "3:4", "21:9"],
+    "resolutions": ["480p", "720p", "1080p", "2k", "4k"],
+    "durationRules": {
+      "default": { "min": 4, "max": 15, "step": 1 },
+      "byReferenceMode": { "reference": { "min": 6, "max": 15, "step": 1 } }
+    },
+    "referenceModes": ["frame", "reference"],
+    "inputLimits": { "images": 9, "videos": 3, "audios": 3 },
+    "defaults": { "aspectRatio": "16:9", "resolution": "720p", "duration": 5 },
+    "defaultsByReferenceMode": { "reference": { "duration": 6 } },
+    "pricing": {
+      "unit": "quota_per_second",
+      "byResolution": { "480p": 170000, "720p": 340000, "1080p": 475000, "2k": 540000, "4k": 645000 }
+    }
+  },
+  {
+    "id": "seedance-2.0-fast",
+    "displayName": "Seedance 2.0 Fast",
+    "description": "快速多模态参考视频生成",
+    "capability": "video",
+    "protocol": "openai_video_chat",
+    "capabilities": ["text-to-video", "image-to-video", "start-end-frame", "multi-image-reference", "video-reference", "audio-reference", "audio-generation", "real-person-mode", "return-last-frame"],
+    "aspectRatios": ["16:9", "9:16", "1:1", "4:3", "3:4", "21:9"],
+    "resolutions": ["480p", "720p", "1080p", "2k", "4k"],
+    "durationRules": { "default": { "min": 4, "max": 15, "step": 1 } },
+    "referenceModes": ["frame", "reference"],
+    "inputLimits": { "images": 9, "videos": 3, "audios": 3 },
+    "defaults": { "aspectRatio": "16:9", "resolution": "720p", "duration": 5 },
+    "pricing": {
+      "unit": "quota_per_second",
+      "byResolution": { "480p": 270000, "720p": 540000, "1080p": 675000, "2k": 745000, "4k": 845000 }
+    }
+  },
+  {
+    "id": "hailuo-h3",
+    "displayName": "海螺 H3",
+    "description": "2K 多模态参考与首尾帧视频",
+    "capability": "video",
+    "protocol": "openai_video_chat",
+    "capabilities": ["text-to-video", "image-to-video", "start-end-frame", "multi-image-reference", "video-reference", "audio-reference"],
+    "aspectRatios": ["16:9", "9:16", "1:1", "4:3", "3:4", "21:9"],
+    "resolutions": ["2k"],
+    "durationRules": { "default": { "min": 5, "max": 15, "step": 1 } },
+    "referenceModes": ["frame", "reference"],
+    "inputLimits": { "images": 9, "videos": 3, "audios": 3 },
+    "defaults": { "aspectRatio": "16:9", "resolution": "2k", "duration": 5 },
+    "pricing": { "unit": "quota_per_second", "byResolution": { "2k": 405000 } }
+  },
+  {
+    "id": "happyhorse-1.1",
+    "displayName": "HappyHorse 1.1",
+    "description": "单图动画与多图参考视频",
+    "capability": "video",
+    "protocol": "openai_video_chat",
+    "capabilities": ["image-to-video", "multi-image-reference"],
+    "aspectRatios": ["16:9", "9:16", "1:1", "4:3", "3:4", "4:5", "5:4", "9:21", "21:9"],
+    "resolutions": ["720p", "1080p"],
+    "durationRules": { "default": { "min": 3, "max": 15, "step": 1 } },
+    "referenceModes": ["frame", "reference"],
+    "inputLimits": { "images": 9, "videos": 0, "audios": 0 },
+    "defaults": { "aspectRatio": "16:9", "resolution": "720p", "duration": 5 },
+    "pricing": { "unit": "quota_per_second", "byResolution": { "720p": 405000, "1080p": 505000 } }
+  },
+  {
+    "id": "grok-video-1.5",
+    "displayName": "Grok Video 1.5",
+    "description": "长时段文本与图片参考视频",
+    "capability": "video",
+    "protocol": "openai_video_chat",
+    "capabilities": ["text-to-video", "image-to-video", "multi-image-reference"],
+    "aspectRatios": ["16:9", "9:16", "1:1", "2:3", "3:2"],
+    "resolutions": ["720p"],
+    "resolutionRules": { "withImages": ["720p"] },
+    "durationRules": { "default": { "min": 6, "max": 30, "step": 1 } },
+    "referenceModes": ["frame", "reference"],
+    "inputLimits": { "images": 7, "videos": 0, "audios": 0 },
+    "defaults": { "aspectRatio": "16:9", "resolution": "720p", "duration": 6 },
+    "pricing": { "unit": "quota_per_second", "byResolution": { "720p": 70000 } }
+  },
+  {
+    "id": "gemini-omni-flash",
+    "displayName": "Gemini Omni Flash",
+    "description": "多图参考与 4K 视频生成",
+    "capability": "video",
+    "protocol": "openai_video_chat",
+    "capabilities": ["image-to-video", "multi-image-reference"],
+    "aspectRatios": ["16:9", "9:16"],
+    "resolutions": ["720p", "1080p", "4k"],
+    "durationRules": { "default": { "values": [4, 6, 8, 10] } },
+    "referenceModes": ["frame", "reference"],
+    "inputLimits": { "images": 3, "videos": 0, "audios": 0 },
+    "defaults": { "aspectRatio": "16:9", "resolution": "720p", "duration": 8 },
+    "pricing": {
+      "unit": "quota_per_generation",
+      "tiers": [
+        { "resolutions": ["720p", "1080p"], "durations": [4, 6, 8], "quota": 945000 },
+        { "resolutions": ["720p", "1080p"], "durations": [10], "quota": 1015000 },
+        { "resolutions": ["4k"], "durations": [4], "quota": 1520000 },
+        { "resolutions": ["4k"], "durations": [6], "quota": 1725000 },
+        { "resolutions": ["4k"], "durations": [8], "quota": 1825000 },
+        { "resolutions": ["4k"], "durations": [10], "quota": 2030000 }
+      ]
+    }
+  },
+  {
+    "id": "veo31-pro",
+    "displayName": "Veo 3.1 Pro",
+    "description": "高质量文本与首尾帧视频",
+    "capability": "video",
+    "protocol": "openai_video_chat",
+    "capabilities": ["text-to-video", "image-to-video", "start-end-frame"],
+    "aspectRatios": ["16:9", "9:16"],
+    "resolutions": ["720p", "1080p", "4k"],
+    "durationRules": { "default": { "values": [8] } },
+    "referenceModes": ["frame"],
+    "inputLimits": { "images": 2, "videos": 0, "audios": 0 },
+    "defaults": { "aspectRatio": "16:9", "resolution": "720p", "duration": 8 },
+    "pricing": {
+      "unit": "quota_per_generation",
+      "tiers": [
+        { "resolutions": ["720p"], "durations": [8], "quota": 440000 },
+        { "resolutions": ["1080p"], "durations": [8], "quota": 575000 },
+        { "resolutions": ["4k"], "durations": [8], "quota": 780000 }
+      ]
+    }
+  },
+  {
+    "id": "veo31-fast",
+    "displayName": "Veo 3.1 Fast",
+    "description": "快速文本与首尾帧视频",
+    "capability": "video",
+    "protocol": "openai_video_chat",
+    "capabilities": ["text-to-video", "image-to-video", "start-end-frame"],
+    "aspectRatios": ["16:9", "9:16"],
+    "resolutions": ["720p", "1080p", "4k"],
+    "durationRules": { "default": { "values": [8] } },
+    "referenceModes": ["frame"],
+    "inputLimits": { "images": 2, "videos": 0, "audios": 0 },
+    "defaults": { "aspectRatio": "16:9", "resolution": "720p", "duration": 8 },
+    "pricing": {
+      "unit": "quota_per_generation",
+      "tiers": [
+        { "resolutions": ["720p", "1080p", "4k"], "durations": [8], "quota": 675000 }
+      ]
+    }
+  }
+]

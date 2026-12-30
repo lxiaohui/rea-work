@@ -1,0 +1,19 @@
+{
+  "name": "photoshop-live",
+  "displayName": "Photoshop Live Drawing MCP",
+  "description": "Adds local Photoshop COM/JSX tools for visible step-by-step drawing, polyline strokes, layered watercolor scene construction, custom JSX execution, and saving active documents.",
+  "transport": "stdio",
+  "enabledByDefault": false,
+  "command": "{electronExecPath}",
+  "args": [
+    "{mcpRoot}/photoshop-live/server.js"
+  ],
+  "cwd": "{mcpRoot}/photoshop-live",
+  "requiredFiles": [
+    "{mcpRoot}/photoshop-live/server.js"
+  ],
+  "env": {
+    "ELECTRON_RUN_AS_NODE": "1"
+  },
+  "disabledTools": []
+}

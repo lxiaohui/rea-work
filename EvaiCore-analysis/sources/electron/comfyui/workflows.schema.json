@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://evai.example/schemas/comfyui-workflows.schema.json",
+  "title": "Evai ComfyUI Workflow Index",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "catalogVersion", "updatedAt", "workflows"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "catalogVersion": { "type": "string", "minLength": 1 },
+    "updatedAt": { "type": "string", "format": "date-time" },
+    "workflows": { "type": "array", "items": { "$ref": "#/$defs/workflowIndex" } }
+  },
+  "$defs": {
+    "imageToolbar": {"type":"object","additionalProperties":false,"required":["enabled"],"properties":{"enabled":{"type":"boolean"},"label":{"type":"string","maxLength":20},"position":{"enum":["before:delete","after:delete","before:download","after:download","before:replace","after:replace","before:paint","after:paint","before:washWorkflow","after:washWorkflow","before:crop","after:crop","before:split","after:split","before:compare","after:compare","before:copyPrompt","after:copyPrompt","before:saveAsset","after:saveAsset","before:referenceToConversation","after:referenceToConversation"]},"imageParameterId":{"type":"string","pattern":"^(?!(?:__proto__|prototype|constructor)$)[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"}}},
+    "workflowDetail": { "$ref": "comfyui-workflow-detail.schema.json", "description": "Verified release payload, including frontend-only template parameters and image/prompt preprocessing mappings." },
+    "agent": {"type": "object", "additionalProperties": false, "required": ["enabled", "outputType", "capabilities", "parameterRoles"], "properties": {"enabled": {"type": "boolean"}, "outputType": {"enum": ["image", "video"]}, "capabilities": {"type": "array", "uniqueItems": true, "items": {"enum": ["text-to-image", "image-edit", "upscale", "cutout", "text-to-video", "image-to-video", "start-end-frame"]}}, "parameterRoles": {"type": "object", "propertyNames": {"pattern": "^(?!(?:__proto__|prototype|constructor)$)[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"}, "additionalProperties": {"enum": ["prompt", "negative_prompt", "reference_image", "first_frame", "last_frame", "mask", "width", "height", "duration", "seed", "aspect_ratio", "resolution", "reference_video", "reference_audio"]}}}, "allOf": [{"if": {"properties": {"enabled": {"const": true}}}, "then": {"properties": {"capabilities": {"minItems": 1}}}}, {"if": {"properties": {"outputType": {"const": "image"}}}, "then": {"properties": {"capabilities": {"items": {"enum": ["text-to-image", "image-edit", "upscale", "cutout"]}}}}, "else": {"properties": {"capabilities": {"items": {"enum": ["text-to-video", "image-to-video", "start-end-frame"]}}}}}]},
+    "cloudScheme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "modelId"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "computeCost"
+          ]
+        },
+        {
+          "required": [
+            "resolution"
+          ]
+        }
+      ],
+      "properties": {
+        "modelId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "\\S"
+        },
+        "computeCost": {
+          "type": "number",
+          "minimum": 0
+        },
+        "instanceType": {
+          "enum": [
+            "default",
+            "plus",
+            "ultra"
+          ]
+        },
+        "resolution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "parameterId",
+            "options"
+          ],
+          "properties": {
+            "parameterId": {
+              "$ref": "#/$defs/identifier"
+            },
+            "options": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "value",
+                  "resolution",
+                  "computeCost"
+                ],
+                "properties": {
+                  "value": {
+                    "type": [
+                      "string",
+                      "number"
+                    ]
+                  },
+                  "resolution": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "computeCost": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "identifier": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$" },
+    "sha256": { "type": "string", "pattern": "^(?:sha256:)?[A-Fa-f0-9]{64}$" },
+    "remote": {
+      "type": "object", "additionalProperties": false, "required": ["url", "sha256"],
+      "properties": { "url": { "type": "string", "format": "uri", "pattern": "^https?://" }, "sha256": { "$ref": "#/$defs/sha256" } }
+    },
+    "workflowIndex": {
+      "type": "object", "additionalProperties": false,
+      "required": ["workflowId", "version", "name", "description", "environmentId", "environmentVersion", "detail", "coverImage", "updatedAt"],
+      "dependentRequired": { "groupId": ["groupName", "variantName"], "groupName": ["groupId", "variantName"], "variantName": ["groupId", "groupName"], "recommendedVramGb": ["groupId", "groupName", "variantName"], "isDefaultVariant": ["groupId", "groupName", "variantName"] },
+      "properties": {
+        "agent": { "$ref": "#/$defs/agent" }, "imageToolbar": { "$ref": "#/$defs/imageToolbar" }, "quickAccess": { "type": "boolean" }, "displayOrder": { "type": "integer", "minimum": 1 },
+        "groupId": { "$ref": "#/$defs/identifier" }, "groupName": { "type": "string", "minLength": 1, "pattern": "\\S" }, "variantName": { "type": "string", "minLength": 1, "pattern": "\\S" }, "recommendedVramGb": { "type": "number", "exclusiveMinimum": 0 }, "isDefaultVariant": { "type": "boolean" }, "cloudScheme": { "$ref": "#/$defs/cloudScheme" },
+        "workflowId": { "$ref": "#/$defs/identifier" }, "version": { "$ref": "#/$defs/identifier" }, "name": { "type": "string", "minLength": 1 }, "description": { "type": "string", "minLength": 1 },
+        "environmentId": { "$ref": "#/$defs/identifier" }, "environmentVersion": { "$ref": "#/$defs/identifier" }, "detail": { "$ref": "#/$defs/remote" }, "published": { "type": "boolean" },
+        "manifest": { "$ref": "#/$defs/remote" },
+        "coverImage": { "type": "string", "format": "uri", "pattern": "^https?://" }, "updatedAt": { "type": "string", "format": "date-time" }
+      }
+    }
+  }
+}

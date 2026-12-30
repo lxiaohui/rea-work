@@ -1,0 +1,29 @@
+{
+  "method": "Artifact consistency checks only; not behavior tests",
+  "reportBytes": 61998,
+  "reportSha256": "f4bb8a88ee2837e3c29400a71a28102a3cac30257e96ed210963c33dac5bb33f",
+  "citedEvidenceIds": 28,
+  "retainedNarrativeEvidenceIds": 56,
+  "nonRetainedDiagnosticOnlyIds": [
+    "ev_848fa46fba9b885c82dadf9213c4bf8895e352775ab48ac4a1f90ccc8911a701"
+  ],
+  "missingEvidenceIds": [],
+  "missingNarrativeEvidenceIds": [],
+  "missingEvidenceAliases": [],
+  "placeholders": [],
+  "mermaidDiagrams": 1,
+  "missingFiles": [],
+  "knownShippedSecretMatches": 0,
+  "reviewedFiles": [
+    "agent-storage-notes.md",
+    "analysis.md",
+    "backend-notes.md",
+    "evidence-reuse.md",
+    "renderer-notes.md",
+    "renderer-source-excerpts.json",
+    "static-index.json",
+    "ipc-literal-index.json",
+    "backend-evidence-index.json",
+    "renderer-evidence-index.json"
+  ]
+}

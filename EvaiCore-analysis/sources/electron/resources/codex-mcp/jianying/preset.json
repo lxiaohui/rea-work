@@ -1,0 +1,22 @@
+{
+  "name": "jianying",
+  "displayName": "剪映 MCP",
+  "description": "Generate, inspect, and validate JianYing/CapCut project drafts from AI conversations.",
+  "transport": "stdio",
+  "enabledByDefault": false,
+  "command": "{electronExecPath}",
+  "args": ["{presetDir}/server.js"],
+  "cwd": "{presetDir}",
+  "requiredFiles": [
+    "{presetDir}/server.js",
+    "{presetDir}/vendor/capcut-cli/package.json",
+    "{presetDir}/vendor/capcut-cli/LICENSE",
+    "{presetDir}/vendor/capcut-cli/dist/index.js",
+    "{presetDir}/vendor/capcut-cli/dist/enums.json",
+    "{presetDir}/vendor/capcut-cli/templates/_init/draft_content.json"
+  ],
+  "env": {
+    "ELECTRON_RUN_AS_NODE": "1"
+  },
+  "disabledTools": []
+}

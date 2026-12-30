@@ -1,0 +1,474 @@
+{
+  "scope": "Supplementary manual static source reading, not REA graph output; zero-based UTF-16 offsets. Static signing secret redacted.",
+  "files": [
+    {
+      "path": "C:\\Program Files\\EvaiCore\\resources\\react\\dist\\index.html",
+      "bytes": 620,
+      "sha256": "e285b9e2d21c1f54808b2b6f70fc3e8ecb41ec886c1c7c0c2d88fe8b756b0f61",
+      "excerpts": [
+        {
+          "needle": "<title>",
+          "offset": 370,
+          "start": 190,
+          "end": 616,
+          "text": "h, initial-scale=1.0\" />\r\n    <script\r\n      defer\r\n      src=\"https://cloud.umami.is/script.js\"\r\n      data-website-id=\"5ab5a63b-de69-4714-8ba8-7bdf88c4aa94\"\r\n    ></script>\r\n    <title>Evai算界</title>\r\n    <script type=\"module\" crossorigin src=\"/assets/index-DQVIfDpa.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-D6-fOXmi.css\">\n  </head>\r\n  <body>\r\n    <div id=\"root\"></div>\r\r\n  </body>\r\n</html>\r\n"
+        },
+        {
+          "needle": "script",
+          "offset": 221,
+          "start": 41,
+          "end": 616,
+          "text": "d>\r\n    <meta charset=\"UTF-8\" />\r\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/logo.svg\" />\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\r\n    <script\r\n      defer\r\n      src=\"https://cloud.umami.is/script.js\"\r\n      data-website-id=\"5ab5a63b-de69-4714-8ba8-7bdf88c4aa94\"\r\n    ></script>\r\n    <title>Evai算界</title>\r\n    <script type=\"module\" crossorigin src=\"/assets/index-DQVIfDpa.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-D6-fOXmi.css\">\n  </head>\r\n  <body>\r\n    <div id=\"root\"></div>\r\r\n  </body>\r\n</html>\r\n"
+        },
+        {
+          "needle": "script",
+          "offset": 276,
+          "start": 96,
+          "end": 616,
+          "text": "type=\"image/svg+xml\" href=\"/logo.svg\" />\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\r\n    <script\r\n      defer\r\n      src=\"https://cloud.umami.is/script.js\"\r\n      data-website-id=\"5ab5a63b-de69-4714-8ba8-7bdf88c4aa94\"\r\n    ></script>\r\n    <title>Evai算界</title>\r\n    <script type=\"module\" crossorigin src=\"/assets/index-DQVIfDpa.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-D6-fOXmi.css\">\n  </head>\r\n  <body>\r\n    <div id=\"root\"></div>\r\r\n  </body>\r\n</html>\r\n"
+        },
+        {
+          "needle": "script",
+          "offset": 357,
+          "start": 177,
+          "end": 616,
+          "text": "h=device-width, initial-scale=1.0\" />\r\n    <script\r\n      defer\r\n      src=\"https://cloud.umami.is/script.js\"\r\n      data-website-id=\"5ab5a63b-de69-4714-8ba8-7bdf88c4aa94\"\r\n    ></script>\r\n    <title>Evai算界</title>\r\n    <script type=\"module\" crossorigin src=\"/assets/index-DQVIfDpa.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"/assets/index-D6-fOXmi.css\">\n  </head>\r\n  <body>\r\n    <div id=\"root\"></div>\r\r\n  </body>\r\n</html>\r\n"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Program Files\\EvaiCore\\resources\\react\\dist\\config.js",
+      "bytes": 288,
+      "sha256": "33c15a252c60b6103ad20c773e1ec662c1aaa636277aa24698274a7d2a743038",
+      "excerpts": [
+        {
+          "needle": "window.__RUNTIME_CONFIG__",
+          "offset": 226,
+          "start": 46,
+          "end": 288,
+          "text": "ronment variables by docker-entrypoint.sh at container startup.\r\n// Local development and deployments without the entrypoint use these empty defaults, leaving analytics disabled.\r\nwindow.__RUNTIME_CONFIG__ = window.__RUNTIME_CONFIG__ || {};\r\n"
+        },
+        {
+          "needle": "window.__RUNTIME_CONFIG__",
+          "offset": 254,
+          "start": 74,
+          "end": 288,
+          "text": "entrypoint.sh at container startup.\r\n// Local development and deployments without the entrypoint use these empty defaults, leaving analytics disabled.\r\nwindow.__RUNTIME_CONFIG__ = window.__RUNTIME_CONFIG__ || {};\r\n"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Program Files\\EvaiCore\\resources\\react\\dist\\assets\\index-DQVIfDpa.js",
+      "bytes": 3839957,
+      "sha256": "fc98ca14160ab27649f5405a4f937245555e61a845b10e18fe6a5463bbe2ec75",
+      "excerpts": [
+        {
+          "needle": "BASE_API_URL=",
+          "offset": 288055,
+          "start": 287875,
+          "end": 288788,
+          "text": "Error,CanceledError,isCancel,CancelToken,VERSION,all:all$1,Cancel,isAxiosError,spread,toFormData,AxiosHeaders,HttpStatusCode,formToJSON,getAdapter,mergeConfig:mergeConfig$1}=axios,BASE_API_URL=\"https://www.openevai.com/api\",LOGO_URL=\"/logo.svg\",LOGO_WHITE_URL=\"/logo-white.svg\";let cachedBaseUrl=null;const getApiBaseUrl=async()=>cachedBaseUrl||(cachedBaseUrl=BASE_API_URL,cachedBaseUrl||\"\");let authToken=null,machineId=null;const getAuthToken=()=>authToken,setAuthToken=xo=>{authToken=xo},getMachineId=async()=>{if(machineId)return machineId;const xo=window==null?void 0:window.electronAPI;return xo!=null&&xo.getDeviceId&&(machineId=await xo.getDeviceId()),machineId},evaiRequest=async()=>{const xo=await getApiBaseUrl(),Eo=axios.create({baseURL:xo,timeout:3e4,withCredentials:!0,headers:{\"Content-Type\":\"application/json\"}});return Eo.interceptors.request.use(async ko=>{authToken&&(ko.headers.satoken=authTok"
+        },
+        {
+          "needle": "CASE_API_BASE_URL=",
+          "offset": 299516,
+          "start": 299336,
+          "end": 300254,
+          "text": "),{response:{status:ma.status,data:xa}});return xa}finally{fa.abort(),ko==null||ko.removeEventListener(\"abort\",pa)}};return Io>1024*1024?withReferencePreparation($o,ko):$o()}const CASE_API_BASE_URL=\"https://case-api.openevai.com/api\",request=axios.create({baseURL:CASE_API_BASE_URL,timeout:3e4,withCredentials:!0,headers:{\"Content-Type\":\"application/json\"}});request.interceptors.request.use(async xo=>{const Eo=getAuthToken();xo.headers[\"X-Evai-Source\"]=\"client\",Eo&&(xo.headers.satoken=Eo);const ko=typeof window<\"u\"?window==null?void 0:window.electronAPI:null;if(ko!=null&&ko.getDeviceId){const Po=await ko.getDeviceId();Po&&(xo.headers[\"X-Evai-Machine-Id\"]=Po)}return xo});request.interceptors.response.use(async xo=>{var ko,Po,Io;const Eo=((Po=(ko=xo.data)==null?void 0:ko.data)==null?void 0:Po.token)??((Io=xo.data)==null?void 0:Io.token);return Eo&&setAuthToken(String(Eo)),xo.data},async xo=>{var Eo;return((Eo"
+        },
+        {
+          "needle": "TOKEN_STORAGE_KEY=",
+          "offset": 295452,
+          "start": 295272,
+          "end": 296190,
+          "text": " $o=Math.min(Io+16384,xo.length);$o<xo.length&&xo.charCodeAt($o-1)>=55296&&xo.charCodeAt($o-1)<=56319&&$o--,ko.write(Po.encode(xo.slice(Io,$o))),Io=$o}return ko.end()}const MANAGE_TOKEN_STORAGE_KEY=\"mangeUserInfo\",ensureTrailingSegments=(xo,Eo=\"\")=>{const ko=xo.replace(/\\/$/,\"\");return Eo?`${ko}${Eo}`:ko},getEvaiServerBaseUrl=()=>ensureTrailingSegments(\"https://www.openevai.com\",\"/evai-api\"),getEvaiClientBaseUrl=()=>\"/evai-api\",evaiRawBaseUrl=typeof window>\"u\"?getEvaiServerBaseUrl():getEvaiClientBaseUrl(),evaiNormalizedBaseUrl=evaiRawBaseUrl.replace(/\\/$/,\"\"),evaiInstance=axios.create({baseURL:evaiNormalizedBaseUrl||void 0,timeout:6e4,withCredentials:!0,headers:{\"Content-Type\":\"application/json\"}}),bytesToHex=xo=>[...new Uint8Array(xo)].map(Eo=>Eo.toString(16).padStart(2,\"0\")).join(\"\"),encodeUtf8=xo=>new TextEncoder().encode(xo),sha256Hex=async xo=>{const Eo=await crypto.subtle.digest(\"SHA-256\",xo);return"
+        },
+        {
+          "needle": "TOKEN_STORAGE_KEY=",
+          "offset": 333636,
+          "start": 333456,
+          "end": 334374,
+          "text": "ght=null,quotaRefreshInFlight=null,xo({config:null,account:null,status:\"idle\",error:null,creditedQuota:null}),ko===stateGeneration&&await syncRuntimeConfig(null).catch(()=>{})}})),TOKEN_STORAGE_KEY=\"evai_auth_token\",REFRESH_USER_DEDUP_MS=1200;let refreshUserInFlight=null,lastRefreshToken=null,lastRefreshAt=0;const loadToken=()=>typeof window>\"u\"?null:localStorage.getItem(TOKEN_STORAGE_KEY),persistToken=xo=>{typeof window>\"u\"||(xo?localStorage.setItem(TOKEN_STORAGE_KEY,xo):localStorage.removeItem(TOKEN_STORAGE_KEY))},initialToken=loadToken();initialToken&&setAuthToken(initialToken);const useAuthStore=create$2((xo,Eo)=>({token:initialToken,user:null,vipInfo:null,isHydrated:!1,setToken:ko=>{setAuthToken(ko),persistToken(ko),lastRefreshToken=null,lastRefreshAt=0,xo({token:ko})},setUser:ko=>{xo({user:ko})},clearAuth:()=>{setAuthToken(null),persistToken(null),useEvaiOfficialLlmStore.getState().clear(),lastRefre"
+        },
+        {
+          "needle": "EVAI_OFFICIAL_LLM_CONFIG_URL=",
+          "offset": 312094,
+          "start": 311914,
+          "end": 312843,
+          "text": "retId:ko(\"secretId\"),secretKey:ko(\"secretKey\"),keyPrefix:(ko(\"keyPrefix\")||\"evai-agent\").replace(/^\\/+|\\/+$/g,\"\"),...ko(\"sessionToken\")?{sessionToken:ko(\"sessionToken\")}:{}}}const EVAI_OFFICIAL_LLM_CONFIG_URL=\"https://eva-1313581156.cos.ap-nanjing.myqcloud.com/Eva%E7%9B%B8%E5%85%B3/js/evaiOfficialLlm_1.json\",trim$3=xo=>String(xo||\"\").trim(),normalizeOfficialApiKey=xo=>{const Eo=trim$3(xo);return!Eo||Eo.startsWith(\"sk-\")?Eo:`sk-${Eo}`},normalizeModels=xo=>Array.isArray(xo)?xo.filter(Eo=>!!(Eo&&typeof Eo==\"object\"&&trim$3(Eo.id))):[],trimStringArray=xo=>Array.isArray(xo)?xo.map(trim$3).filter(Boolean):[],normalizeImageModelPricing=(xo,Eo)=>{const ko=xo&&typeof xo==\"object\"?xo:{},Po={unit:\"quota_per_image\"};let Io=!1;for(const $o of[\"oneK\",\"twoK\",\"fourK\"]){const fa=Number(ko[$o]??(Eo==null?void 0:Eo[$o]));!Number.isFinite(fa)||fa<0||(Po[$o]=fa,Io=!0)}return Io?Po:void 0},normalizeImageModels=xo=>{const Eo=bundledImageM"
+        },
+        {
+          "needle": "normalizeOfficialLlmConfig=",
+          "offset": 317266,
+          "start": 317086,
+          "end": 318013,
+          "text": "Case(),resolution:trim$3(ba.resolution).toLowerCase(),duration:Number(ba.duration)||0},pricing:normalizeVideoPricing(fa.pricing,ma==null?void 0:ma.pricing)}),Io.add(pa)}return $o},normalizeOfficialLlmConfig=xo=>{if(!xo||typeof xo!=\"object\")throw new Error(\"Evai 官方模型配置格式不正确\");const Eo=xo,ko=trim$3(Eo.providerKey),Po=trim$3(Eo.displayName),Io=trim$3(Eo.baseUrl),$o=trim$3(Eo.imageBaseUrl),fa=trim$3(Eo.mediaBaseUrl),pa=trim$3(Eo.videoBaseUrl),ma=normalizeOfficialCosUpload(Eo.cosUpload),ga=Math.floor(Number(Eo.contextWindowTokens)),xa=normalizeModels(Eo.models);if(!ko||!Po||!Io||xa.length===0)throw new Error(\"Evai 官方模型配置缺少必要字段\");return{providerKey:ko,displayName:Po,baseUrl:Io,...Object.fromEntries([\"baseUrl-standby\",\"imageBaseUrl-standby\",\"mediaBaseUrl-standby\",\"videoBaseUrl-standby\"].map(ya=>[ya,trim$3(Eo[ya])]).filter(([,ya])=>ya)),...$o?{imageBaseUrl:$o}:{},...fa?{mediaBaseUrl:fa}:{},...pa?{videoBaseUrl:pa}:{},...ma"
+        },
+        {
+          "needle": "fetchOfficialLlmConfig=",
+          "offset": 318490,
+          "start": 318310,
+          "end": 319233,
+          "text": "ingEffort||Eo.defaultReasoning||DEFAULT_CODEX_AGENT_REASONING_EFFORT),models:xa,imageModels:normalizeImageModels(Eo.imageModels),videoModels:normalizeVideoModels(Eo.videoModels)}},fetchOfficialLlmConfig=async()=>{const xo=await fetch(EVAI_OFFICIAL_LLM_CONFIG_URL,{cache:\"no-store\"});if(!xo.ok)throw new Error(`Evai 官方模型配置请求失败（HTTP ${xo.status}）`);return normalizeOfficialLlmConfig(await xo.json())},syncOfficialLlmConfig=async xo=>{const Eo=await fetch(\"/api/config/evai-official\",{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify(xo)}),ko=await Eo.json().catch(()=>({}));if(!Eo.ok||ko.status!==\"success\")throw new Error(ko.message||`同步 Evai 官方模型配置失败（HTTP ${Eo.status}）`);return ko},getOfficialLlmModelOptions=xo=>((xo==null?void 0:xo.models)||[]).map(Eo=>({model:Eo.id,label:Eo.displayName||Eo.id,...trim$3(Eo.iconUrl)?{iconUrl:trim$3(Eo.iconUrl)}:{},disabled:Eo.enabled===!1,disabledReason:Eo"
+        },
+        {
+          "needle": "syncRuntimeConfigNow=",
+          "offset": 331443,
+          "start": 331263,
+          "end": 332184,
+          "text": "isFinite(Po)&&Po!==0&&useEvaiOfficialLlmStore.setState({creditedQuota:Po}),{apiKey:Eo.data.apiKey,account:{quota:Number(Eo.data.quota)||0,usedQuota:Number(Eo.data.usedQuota)||0}}},syncRuntimeConfigNow=async xo=>{var Po,Io;const Eo=typeof window<\"u\"?(Io=(Po=window.electronAPI)==null?void 0:Po.setEvaiOfficialLlmConfig)==null?void 0:Io.call(Po,xo):void 0,[,ko]=await Promise.all([syncOfficialLlmConfig(xo),Eo??Promise.resolve({ok:!0})]);if(!ko.ok){const $o=\"error\"in ko?String(ko.error||\"\"):\"\";throw new Error($o||\"同步 Evai Codex 官方配置失败\")}},syncRuntimeConfig=xo=>{const Eo=runtimeSyncQueue.catch(()=>{}).then(()=>syncRuntimeConfigNow(xo));return runtimeSyncQueue=Eo.then(()=>{},()=>{}),Eo},useEvaiOfficialLlmStore=create$2((xo,Eo)=>({config:null,account:null,status:\"idle\",error:null,creditedQuota:null,dismissCreditedQuota:()=>xo({creditedQuota:null}),load:async()=>{if(loadInFlight)return loadInFlight;const ko=++stateGen"
+        },
+        {
+          "needle": "function inferProviderType",
+          "offset": 536697,
+          "start": 536517,
+          "end": 537443,
+          "text": "DS.has(xo.trim().toLowerCase().replace(/_/g,\"-\"))&&!(Eo&&API_KEY_OPTIONAL_PROVIDER_TYPES.has(Eo)),getApiHost=xo=>{try{return new URL(xo.trim()).host.toLowerCase()}catch{return\"\"}};function inferProviderType(xo,Eo,ko=\"openai-compatible\"){const Po=xo.trim().toLowerCase().replace(/_/g,\"-\"),Io=getApiHost(Eo);return Po===\"ollama\"||Io.includes(\"localhost:11434\")||Io.includes(\"127.0.0.1:11434\")?\"ollama\":Io.includes(\"generativelanguage.googleapis.com\")?\"gemini\":Po===\"openai\"&&Io===\"api.openai.com\"?\"openai\":Io?\"openai-compatible\":Po===\"google\"||Po===\"gemini\"?\"gemini\":Po===\"openai\"?\"openai\":ko}const CANVAS_INTENT_PROVIDER_KEY=\"canvas_intent_llm\",CODEX_PROVIDER_KEY=\"codex_coding_llm\",BANANA_PROVIDER_KEY=\"banana\",GPT_IMAGE_PROVIDER_KEY=\"gpt_image_2\",CANVAS_SETTINGS_MODE_STORAGE_KEY=\"evai_canvas_settings_modes\",BANANA_DEFAULT_API_URL=\"https://generativelanguage.googleapis.com/v1beta\",BANANA_DEFAULT_MODEL=\"gemini-3-pro-image\","
+        },
+        {
+          "needle": "const CANVAS_INTENT_PROVIDER_KEY=",
+          "offset": 537108,
+          "start": 536928,
+          "end": 537861,
+          "text": "(\"generativelanguage.googleapis.com\")?\"gemini\":Po===\"openai\"&&Io===\"api.openai.com\"?\"openai\":Io?\"openai-compatible\":Po===\"google\"||Po===\"gemini\"?\"gemini\":Po===\"openai\"?\"openai\":ko}const CANVAS_INTENT_PROVIDER_KEY=\"canvas_intent_llm\",CODEX_PROVIDER_KEY=\"codex_coding_llm\",BANANA_PROVIDER_KEY=\"banana\",GPT_IMAGE_PROVIDER_KEY=\"gpt_image_2\",CANVAS_SETTINGS_MODE_STORAGE_KEY=\"evai_canvas_settings_modes\",BANANA_DEFAULT_API_URL=\"https://generativelanguage.googleapis.com/v1beta\",BANANA_DEFAULT_MODEL=\"gemini-3-pro-image\",GPT_IMAGE_DEFAULT_API_URL=\"https://api.openai.com/v1\",GPT_IMAGE_DEFAULT_MODEL=\"gpt-image-2\",isChannelMode=xo=>xo===\"official\"||xo===\"custom\",isFluxMode=xo=>xo===\"local\"||xo===\"cloud\",trim$2=xo=>String(xo||\"\").trim(),getStorage$1=()=>{if(!(typeof window>\"u\"))return window.localStorage};function readCanvasSettingsModes(xo=getStorage$1()){if(!xo)return null;try{const Eo=xo.getItem(CANVAS_SETTINGS_MODE_STORAGE_KEY);if("
+        },
+        {
+          "needle": "canvasProjectRepository=",
+          "offset": 115649,
+          "start": 115469,
+          "end": 116393,
+          "text": "null&&xo.canvasProjectList)||!xo.canvasProjectRead||!xo.canvasProjectSave)throw new CanvasRepositoryClientError(\"UNAVAILABLE\",\"DESKTOP_CANVAS_STORAGE_UNAVAILABLE\");return xo}const canvasProjectRepository={async writeMediaRequest(xo,Eo){var Po,Io;const ko=await((Io=(Po=bridge()).canvasMediaRequestWrite)==null?void 0:Io.call(Po,{taskId:xo,serializedRequest:Eo}));if(!(ko!=null&&ko.ok)||!ko.data)throw repositoryError(ko,\"CANVAS_MEDIA_REQUEST_WRITE_FAILED\");return ko.data},async readMediaRequest(xo){var ko,Po;const Eo=await((Po=(ko=bridge()).canvasMediaRequestRead)==null?void 0:Po.call(ko,xo));if(!(Eo!=null&&Eo.ok))throw repositoryError(Eo,\"CANVAS_MEDIA_REQUEST_READ_FAILED\");return Eo.data??null},async deleteMediaRequest(xo){var ko,Po;const Eo=await((Po=(ko=bridge()).canvasMediaRequestDelete)==null?void 0:Po.call(ko,xo));if(!(Eo!=null&&Eo.ok))throw repositoryError(Eo,\"CANVAS_MEDIA_REQUEST_DELETE_FAILED\")},async list"
+        },
+        {
+          "needle": "canvasProjectList()",
+          "offset": 117276,
+          "start": 117096,
+          "end": 118015,
+          "text": "talogDelete)==null?void 0:Po.call(ko,xo));if(!(Eo!=null&&Eo.ok))throw repositoryError(Eo,\"CANVAS_ASSET_CATALOG_DELETE_FAILED\");return Eo.data},async list(){const xo=await bridge().canvasProjectList();if(!xo.ok)throw repositoryError(xo,\"CANVAS_PROJECT_LIST_FAILED\");return(xo.data||xo.projects||[]).map(Eo=>({...Eo,id:Eo.id||Eo.projectId||\"\",title:Eo.title||Eo.name||\"\",createdAt:normalizeTimestamp(Eo.createdAt),updatedAt:normalizeTimestamp(Eo.updatedAt)}))},async create(xo){var ko,Po;if(hasStreamWrite(bridge()))return streamWrite(xo.document.id,xo.document,void 0,!0,xo.title);const Eo=await((Po=(ko=bridge()).canvasProjectCreate)==null?void 0:Po.call(ko,{projectId:xo.document.id,name:xo.title,document:prepareDocumentForStorage(xo.document)}));if(!(Eo!=null&&Eo.ok))throw repositoryError(Eo,\"CANVAS_PROJECT_CREATE_FAILED\");return normalizeDocument(Eo.data||Eo)},async read(xo){var Po;const Eo=bridge();if(Eo.canvas"
+        },
+        {
+          "needle": "canvasProjectRead(",
+          "offset": 118888,
+          "start": 118708,
+          "end": 119626,
+          "text": "Override&&(ya={...ya,title:fa.documentTitleOverride}),normalizeDocument({...pa,document:ya})}finally{await Eo.canvasProjectReadEnd({sessionId:$o}).catch(()=>{})}}const ko=await Eo.canvasProjectRead(xo);if(!ko.ok)throw repositoryError(ko,\"CANVAS_PROJECT_READ_FAILED\");return normalizeDocument(ko.data||ko)},async save(xo,Eo,ko){if(hasStreamWrite(bridge()))return streamWrite(xo,Eo,ko);const Po=await bridge().canvasProjectSave({projectId:xo,document:prepareDocumentForStorage(Eo),revision:ko});if(!Po.ok)throw repositoryError(Po,\"CANVAS_PROJECT_SAVE_FAILED\");return normalizeDocument(Po.data||Po)},async rename(xo,Eo){var Po,Io;const ko=await((Io=(Po=bridge()).canvasProjectRename)==null?void 0:Io.call(Po,{projectId:xo,name:Eo}));if(!(ko!=null&&ko.ok))throw repositoryError(ko,\"CANVAS_PROJECT_RENAME_FAILED\")},async remove(xo){var ko,Po;const Eo=await((Po=(ko=bridge()).canvasProjectDelete)==null?void 0:Po.call(ko,xo)"
+        },
+        {
+          "needle": "canvasProjectSave(",
+          "offset": 119116,
+          "start": 118936,
+          "end": 119854,
+          "text": "Error(ko,\"CANVAS_PROJECT_READ_FAILED\");return normalizeDocument(ko.data||ko)},async save(xo,Eo,ko){if(hasStreamWrite(bridge()))return streamWrite(xo,Eo,ko);const Po=await bridge().canvasProjectSave({projectId:xo,document:prepareDocumentForStorage(Eo),revision:ko});if(!Po.ok)throw repositoryError(Po,\"CANVAS_PROJECT_SAVE_FAILED\");return normalizeDocument(Po.data||Po)},async rename(xo,Eo){var Po,Io;const ko=await((Io=(Po=bridge()).canvasProjectRename)==null?void 0:Io.call(Po,{projectId:xo,name:Eo}));if(!(ko!=null&&ko.ok))throw repositoryError(ko,\"CANVAS_PROJECT_RENAME_FAILED\")},async remove(xo){var ko,Po;const Eo=await((Po=(ko=bridge()).canvasProjectDelete)==null?void 0:Po.call(ko,xo));if(!(Eo!=null&&Eo.ok))throw repositoryError(Eo,\"CANVAS_PROJECT_DELETE_FAILED\")},async startRun(xo){var ko,Po;const Eo=await((Po=(ko=bridge()).canvasRunStart)==null?void 0:Po.call(ko,xo));if(!(Eo!=null&&Eo.ok)||!Eo.data)throw r"
+        },
+        {
+          "needle": "function startCodexAgentThread",
+          "offset": 1686450,
+          "start": 1686270,
+          "end": 1687200,
+          "text": " Map;function takeCreatedCodexAgentThread(xo){const Eo=createdThreadSnapshots.get(xo);return createdThreadSnapshots.delete(xo),Eo&&Eo.expiresAt>Date.now()?Eo.response:void 0}async function startCodexAgentThread(xo,Eo){const ko=Eo?{...xo,submissionId:xo.submissionId||crypto.randomUUID()}:xo;let Po=!1;const Io=fa=>{Po||!Eo||(Po=!0,rememberThreadWorkspace(fa,submissionWorkspace(ko)),createdThreadSnapshots.size>=20&&createdThreadSnapshots.delete(createdThreadSnapshots.keys().next().value),createdThreadSnapshots.set(fa.id,{expiresAt:Date.now()+6e4,response:{ok:!0,thread:fa,rawThread:{turns:[]},historyComplete:!0}}),Eo.onThreadCreated(fa))},$o=Eo?onCodexAgentEvent(fa=>{var pa,ma,ga,xa;fa.method!==\"codex-agent/thread-created\"||((pa=fa.params)==null?void 0:pa.submissionId)!==ko.submissionId||((ma=fa.params)==null?void 0:ma.workspaceId)!==submissionWorkspace(ko)||!((xa=(ga=fa.params)==null?void 0:ga.thread)!=null&&xa.id)||Io("
+        },
+        {
+          "needle": "codexAgentStartThread",
+          "offset": 1687297,
+          "start": 1687117,
+          "end": 1688038,
+          "text": "ssionWorkspace(ko)||!((xa=(ga=fa.params)==null?void 0:ga.thread)!=null&&xa.id)||Io(fa.params.thread)}):void 0;try{const fa=assertOk(await submitWithLocalAttachments(ko,pa=>api$1().codexAgentStartThread(pa)));return rememberThreadWorkspace(fa.thread,submissionWorkspace(ko)),fa.thread&&Io(fa.thread),fa}finally{$o==null||$o()}}async function resumeCodexAgentThread(xo){const Eo=assertOk(await api$1().codexAgentResumeThread(xo));return rememberThreadWorkspace(Eo.thread),Eo}async function listCodexAgentThreadTurns(xo){return assertOk(await api$1().codexAgentListThreadTurns(xo))}async function listCodexAgentThreadItems(xo){return assertOk(await api$1().codexAgentListThreadItems(xo))}async function compactCodexAgentThread(xo){return assertOk(await api$1().codexAgentCompactThread(xo))}async function sendCodexAgentTurn(xo){return await submitWithLocalAttachments(xo,Eo=>api$1().codexAgentSendTurn(Eo))}async function re"
+        },
+        {
+          "needle": "onCodexAgentEvent",
+          "offset": 1686919,
+          "start": 1686739,
+          "end": 1687656,
+          "text": "keys().next().value),createdThreadSnapshots.set(fa.id,{expiresAt:Date.now()+6e4,response:{ok:!0,thread:fa,rawThread:{turns:[]},historyComplete:!0}}),Eo.onThreadCreated(fa))},$o=Eo?onCodexAgentEvent(fa=>{var pa,ma,ga,xa;fa.method!==\"codex-agent/thread-created\"||((pa=fa.params)==null?void 0:pa.submissionId)!==ko.submissionId||((ma=fa.params)==null?void 0:ma.workspaceId)!==submissionWorkspace(ko)||!((xa=(ga=fa.params)==null?void 0:ga.thread)!=null&&xa.id)||Io(fa.params.thread)}):void 0;try{const fa=assertOk(await submitWithLocalAttachments(ko,pa=>api$1().codexAgentStartThread(pa)));return rememberThreadWorkspace(fa.thread,submissionWorkspace(ko)),fa.thread&&Io(fa.thread),fa}finally{$o==null||$o()}}async function resumeCodexAgentThread(xo){const Eo=assertOk(await api$1().codexAgentResumeThread(xo));return rememberThreadWorkspace(Eo.thread),Eo}async function listCodexAgentThreadTurns(xo){return assertOk(await"
+        },
+        {
+          "needle": "onCodexAgentEvent",
+          "offset": 1692967,
+          "start": 1692787,
+          "end": 1693704,
+          "text": "cpServer(xo){return assertOk(await api$1().codexAgentLoginMcpServer(xo))}async function searchCodexAgentFiles(xo){return assertOk(await api$1().codexAgentSearchFiles(xo))}function onCodexAgentEvent(xo){var Eo;return typeof window>\"u\"||!((Eo=window.electronAPI)!=null&&Eo.onCodexAgentEvent)?()=>{}:window.electronAPI.onCodexAgentEvent(xo)||(()=>{})}const CODEX_SKILL_GROUPS=[{key:\"user\",label:\"个人\"},{key:\"repo\",label:\"项目\"},{key:\"system\",label:\"系统\"},{key:\"admin\",label:\"管理员\"},{key:\"other\",label:\"其他\"}];function codexSkillTitle(xo){var Eo;return((Eo=xo.interface)==null?void 0:Eo.displayName)||xo.displayName||xo.name||\"Unnamed Skill\"}function codexSkillDescription(xo){var Eo;return((Eo=xo.interface)==null?void 0:Eo.shortDescription)||xo.shortDescription||xo.description||\"\"}function stripCodexSkillFrontmatter(xo){const Eo=xo.replace(/^\\uFEFF/,\"\"),ko=Eo.match(/^---[ \\t]*\\r?\\n[\\s\\S]*?\\r?\\n---[ \\t]*(?:\\r?\\n|$)/);retur"
+        },
+        {
+          "needle": "onCodexAgentEvent",
+          "offset": 1693058,
+          "start": 1692878,
+          "end": 1693795,
+          "text": "rchCodexAgentFiles(xo){return assertOk(await api$1().codexAgentSearchFiles(xo))}function onCodexAgentEvent(xo){var Eo;return typeof window>\"u\"||!((Eo=window.electronAPI)!=null&&Eo.onCodexAgentEvent)?()=>{}:window.electronAPI.onCodexAgentEvent(xo)||(()=>{})}const CODEX_SKILL_GROUPS=[{key:\"user\",label:\"个人\"},{key:\"repo\",label:\"项目\"},{key:\"system\",label:\"系统\"},{key:\"admin\",label:\"管理员\"},{key:\"other\",label:\"其他\"}];function codexSkillTitle(xo){var Eo;return((Eo=xo.interface)==null?void 0:Eo.displayName)||xo.displayName||xo.name||\"Unnamed Skill\"}function codexSkillDescription(xo){var Eo;return((Eo=xo.interface)==null?void 0:Eo.shortDescription)||xo.shortDescription||xo.description||\"\"}function stripCodexSkillFrontmatter(xo){const Eo=xo.replace(/^\\uFEFF/,\"\"),ko=Eo.match(/^---[ \\t]*\\r?\\n[\\s\\S]*?\\r?\\n---[ \\t]*(?:\\r?\\n|$)/);return ko?Eo.slice(ko[0].length).trimStart():Eo}function codexSkillGroupKey(xo){return xo.scope="
+        },
+        {
+          "needle": "CodexEventBatchQueue",
+          "offset": 1710444,
+          "start": 1710264,
+          "end": 1711184,
+          "text": "dden\"?requestAnimationFrame(xo):setTimeout(xo,16),defaultCancel=xo=>{typeof cancelAnimationFrame==\"function\"&&typeof xo==\"number\"&&cancelAnimationFrame(xo),clearTimeout(xo)};class CodexEventBatchQueue{constructor({consume:Eo,maxEventsPerBatch:ko=64,timeBudgetMs:Po=8,schedule:Io=defaultSchedule,cancel:$o=defaultCancel,now:fa=()=>performance.now()}){Vl(this,\"consume\");Vl(this,\"maxEventsPerBatch\");Vl(this,\"timeBudgetMs\");Vl(this,\"schedule\");Vl(this,\"cancel\");Vl(this,\"now\");Vl(this,\"events\",[]);Vl(this,\"head\",0);Vl(this,\"scheduled\",null);Vl(this,\"draining\",!1);this.consume=Eo,this.maxEventsPerBatch=Math.max(1,Math.floor(ko)),this.timeBudgetMs=Math.max(1,Number(Po)||1),this.schedule=Io,this.cancel=$o,this.now=fa}get size(){return this.events.length-this.head}enqueue(Eo){this.events.push(Eo),this.ensureScheduled()}ensureScheduled(){this.scheduled!==null||this.draining||this.size===0||(this.scheduled=this.schedule"
+        },
+        {
+          "needle": "CodexEventBatchQueue",
+          "offset": 1734574,
+          "start": 1734394,
+          "end": 1735314,
+          "text": "d 0:pa.workspaceId)||\"\")).getState().ingestEvent($o),trafficMeter.recordIngest(performance.now()-fa)}catch(ma){throw trafficMeter.recordIngest(performance.now()-fa,!0),ma}},Eo=new CodexEventBatchQueue({consume:xo}),ko=onCodexAgentEvent($o=>{trafficMeter.recordReceived($o),Eo.enqueue($o)}),Po=()=>{var pa,ma;const $o=[useCodexRuntimeStore.getState(),useCanvasCodexRuntimeStore.getState()],fa=trafficMeter.snapshot({eventLogSize:$o.reduce((ga,xa)=>ga+xa.eventLog.length,0),threadEventCount:$o.flatMap(ga=>Object.values(ga.eventsByThread)).reduce((ga,xa)=>ga+xa.length,0)});(ma=(pa=window.electronAPI)==null?void 0:pa.codexAgentReportTraffic)==null||ma.call(pa,{...fa,pendingEvents:Eo.size}).catch(()=>{})},Io=window.setInterval(Po,1e3);return()=>{window.clearInterval(Io),ko==null||ko(),Eo.flush(),Po()}},[]),null}function codexRuntimeBelongsToOtherThread(xo,Eo,ko){return Eo!=null&&Eo.threadId?!!(xo&&Eo.threadId!==xo):!"
+        },
+        {
+          "needle": "router=createRouter",
+          "offset": 3592490,
+          "start": 3592310,
+          "end": 3593229,
+          "text": "ntWeight:600,optionHeight:36,optionPadding:\"7px 10px\",activeOutlineColor:\"transparent\"},Table:{rowSelectedBg:Eo.tableSelectedBg,rowSelectedHoverBg:Eo.tableSelectedHoverBg}}}}const router=createRouter({routeTree}),openComfyUiEvaiX=xo=>router.navigate({to:\"/codex\",search:xo}),getDB=()=>openDB(\"react-query-db\",1,{upgrade(xo){xo.objectStoreNames.contains(\"cache\")||xo.createObjectStore(\"cache\")}}),persister=createAsyncStoragePersister({storage:{getItem:async xo=>await(await getDB()).get(\"cache\",xo)||null,setItem:async(xo,Eo)=>{await(await getDB()).put(\"cache\",Eo,xo)},removeItem:async xo=>{await(await getDB()).delete(\"cache\",xo)}},key:\"react-query-cache\"}),queryClient=new QueryClient({defaultOptions:{queries:{staleTime:5*60*1e3,gcTime:10*60*1e3}}});function App(){const Eo=useThemeStore(ko=>ko.theme)===\"dark\";return jsxRuntimeExports.jsxs(ThemeProvider,{defaultTheme:\"dark\",storageKey:\"vite-ui-theme\",children:[jsx"
+        },
+        {
+          "needle": "react-query-db",
+          "offset": 3592603,
+          "start": 3592423,
+          "end": 3593337,
+          "text": "ableSelectedBg,rowSelectedHoverBg:Eo.tableSelectedHoverBg}}}}const router=createRouter({routeTree}),openComfyUiEvaiX=xo=>router.navigate({to:\"/codex\",search:xo}),getDB=()=>openDB(\"react-query-db\",1,{upgrade(xo){xo.objectStoreNames.contains(\"cache\")||xo.createObjectStore(\"cache\")}}),persister=createAsyncStoragePersister({storage:{getItem:async xo=>await(await getDB()).get(\"cache\",xo)||null,setItem:async(xo,Eo)=>{await(await getDB()).put(\"cache\",Eo,xo)},removeItem:async xo=>{await(await getDB()).delete(\"cache\",xo)}},key:\"react-query-cache\"}),queryClient=new QueryClient({defaultOptions:{queries:{staleTime:5*60*1e3,gcTime:10*60*1e3}}});function App(){const Eo=useThemeStore(ko=>ko.theme)===\"dark\";return jsxRuntimeExports.jsxs(ThemeProvider,{defaultTheme:\"dark\",storageKey:\"vite-ui-theme\",children:[jsxRuntimeExports.jsx(PersistQueryClientProvider,{client:queryClient,persistOptions:{persister},children:jsxRun"
+        },
+        {
+          "needle": "workflowPreprocessingImageUrl",
+          "offset": 3779068,
+          "start": 3778888,
+          "end": 3779817,
+          "text": "sponseBounded(xa)};try{return await(Io>1024*1024?withReferencePreparation(ga,fa.signal):ga())}finally{clearTimeout(ma),ko==null||ko.removeEventListener(\"abort\",pa)}}async function workflowPreprocessingImageUrl(xo,Eo){return active(Eo),/^https?:\\/\\//i.test(xo)?xo:withReferencePreparation(async()=>{var pa,ma;const ko=await imageToDataUrl({dataUrl:xo},{signal:Eo});if(active(Eo),!(ko!=null&&ko.startsWith(\"data:image/\")))throw new Error(\"无法读取执行前处理所需的图片\");const Po=await((ma=(pa=window.electronAPI)==null?void 0:pa.getLocalApiBaseUrl)==null?void 0:ma.call(pa).catch(()=>\"\"))||\"\";active(Eo);const Io=await fetch(`${Po.replace(/\\/+$/,\"\")}/api/comfyui-workflow/preprocessing-images`,{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify({images:[ko]}),signal:Eo});if(active(Eo),!Io.ok){const ga=await readJsonResponseBounded(Io,1048576).catch(ya=>{if(ya instanceof SyntaxError)return null;throw ya});active(Eo"
+        },
+        {
+          "needle": "workflowPreprocessingImageUrl",
+          "offset": 3780922,
+          "start": 3780742,
+          "end": 3781671,
+          "text": "ga=await applyWorkflowPreprocessing(pa.preprocessing,pa.parameterDefinitions,pa.parameters,{signal:ma.signal,request:Eo.request||requestWorkflowPreprocessing,imageUrl:Eo.imageUrl||workflowPreprocessingImageUrl});!Io&&!ma.signal.aborted&&await ko({requestId:pa.requestId,parameters:ga})}catch(ga){!Io&&!ma.signal.aborted&&await ko({requestId:pa.requestId,error:ga instanceof Error?ga.message:String(ga)}).catch(()=>{})}finally{Po.delete(pa.requestId)}});return()=>{if(!Io){Io=!0,fa(),$o();for(const pa of Po.values())pa.abort(new DOMException(\"工作流窗口已重新加载\",\"AbortError\"));Po.clear()}}}const options={api_host:void 0};useAuthStore.getState().hydrate();installConfiguredWorkflowPreprocessingBridge(window.electronAPI);const rootElement=document.getElementById(\"root\");rootElement.innerHTML||ReactDOM$1.createRoot(rootElement).render(jsxRuntimeExports.jsx(reactExports.StrictMode,{children:jsxRuntimeExports.jsx(PostHogProvider,{apiKe"
+        },
+        {
+          "needle": "workflowPreprocessingImageUrl",
+          "offset": 3791607,
+          "start": 3791427,
+          "end": 3792356,
+          "text": "nfirmDialog as gl,buildCodexModelOptions as gm,resolveDefaultCodexModelOption as gn,readCodexAgentModelSelectionKey as go,startCodexAgentThread as gp,archiveCodexAgentThread as gq,workflowPreprocessingImageUrl as gr,requestWorkflowPreprocessing as gs,WorkflowPreprocessingRequestError as gt,useOrientation as gu,PresetColors as gv,genRoundedArrow as gw,initZoomMotion as gx,getArrowToken as gy,useToken$1 as gz,getDefaultExportFromCjs as h,zipPartBytes as h0,genCompactItemStyle as h1,useCompactItemContext as h2,getStatusClassNames as h3,triggerFocus as h4,useSharedStyle as h5,useStyle$2 as h6,useAllowClear$1 as h7,getMergedStatus as h8,Compact$1 as h9,initInputToken as ha,initComponentToken as hb,RefIcon$7 as hc,requireShim as hd,useRouterState as he,encodeJsonChunks as hf,createJsonDecoder as hg,localCollectionSource as hh,collectionSourceKey as hi,resolveDesktopBlobUrl as hj,ImageCardActions as hk,Save as hl,imageStor"
+        },
+        {
+          "needle": "createFileRoute(\"/tool\")",
+          "offset": 3098272,
+          "start": 3098092,
+          "end": 3099016,
+          "text": "motionDialog,{enabled:xo.pathname!==\"/login\"})]})}const $$splitComponentImporter$n=()=>__vitePreload(()=>import(\"./tool-Dlxlw6uJ.js\"),__vite__mapDeps([4,5,6,7,8,9,10,11])),Route$p=createFileRoute(\"/tool\")({validateSearch:xo=>{const Eo={};return typeof xo.scene==\"string\"&&(Eo.scene=xo.scene),typeof xo.mode==\"string\"&&(Eo.mode=xo.mode),Eo},component:lazyRouteComponent($$splitComponentImporter$n,\"component\")}),$$splitComponentImporter$m=()=>__vitePreload(()=>import(\"./realtime-cjOij0_2.js\"),__vite__mapDeps([12,5,6,7,8,13])),Route$o=createFileRoute(\"/realtime\")({component:lazyRouteComponent($$splitComponentImporter$m,\"component\")}),$$splitComponentImporter$l=()=>__vitePreload(()=>import(\"./pro-DmH8ddUp.js\"),[]),Route$n=createFileRoute(\"/pro\")({component:lazyRouteComponent($$splitComponentImporter$l,\"component\")}),$$splitComponentImporter$k=()=>__vitePreload(()=>import(\"./login-BhfokxS7.js\"),__vite__mapDeps([14,15,1"
+        },
+        {
+          "needle": "createFileRoute(\"/infinite-canvas\")",
+          "offset": 3453135,
+          "start": 3452955,
+          "end": 3453890,
+          "text": "o,null,!0),$o})}(zhCn$1)),zhCn$1.exports}requireZhCn();const $$splitComponentImporter$d=()=>__vitePreload(()=>import(\"./route-CumbZCWk.js\"),__vite__mapDeps([37,38,39,36])),Route$e=createFileRoute(\"/infinite-canvas\")({component:lazyRouteComponent($$splitComponentImporter$d,\"component\")}),resolveRootWorkspaceRoute=xo=>xo.projectPath||xo.prompt||xo.threadId?\"/codex\":\"/\",$$splitComponentImporter$c=()=>__vitePreload(()=>import(\"./index-BwsC5MAi.js\"),__vite__mapDeps([40,41,42])),Route$d=createFileRoute(\"/\")({validateSearch:normalizeCodexWorkspaceSearch,beforeLoad:({search:xo})=>{const Eo=resolveRootWorkspaceRoute(xo);if(Eo===\"/codex\")throw redirect({to:Eo,search:xo,replace:!0})},component:lazyRouteComponent($$splitComponentImporter$c,\"component\")}),$$splitComponentImporter$b=()=>__vitePreload(()=>import(\"./index-DnhoPXdy.js\"),[]),Route$c=createFileRoute(\"/pin/\")({component:lazyRouteComponent($$splitComponentImporter$b,\"componen"
+        },
+        {
+          "needle": "getEvaiSigningSecret=",
+          "offset": 297019,
+          "start": 296839,
+          "end": 297760,
+          "text": "(\"/\")?\"\":\"/\"}${Eo}`||Eo;if(/^https?:\\/\\//i.test($o)){const fa=new URL($o),pa=fa.search||(Io?`?${Io}`:\"\");return`${fa.pathname}${pa}`}return $o.includes(\"?\")||!Io?$o:`${$o}?${Io}`},getEvaiSigningSecret=()=>\"[REDACTED STATIC SECRET]\";evaiInstance.interceptors.request.use(async xo=>{if(typeof localStorage<\"u\"){const ya=localStorage.getItem(\"satoken\")||localStorage.getItem(MANAGE_TOKEN_STORAGE_KEY);ya&&!xo.headers.satoken&&(xo.headers.satoken=ya)}const Eo=typeof window<\"u\"?window==null?void 0:window.electronAPI:null;if(Eo!=null&&Eo.getDeviceId){const ya=await Eo.getDeviceId();ya&&(xo.headers[\"X-Evai-Machine-Id\"]=ya)}const ko=getEvaiSigningSecret(),Po=Math.floor(Date.now()/1e3).toString(),Io=typeof crypto.randomUUID==\"function\"?crypto.randomUUID():`${Date.now()}_${Math.random().toString(16).slice(2)}`,$o=String(xo.method||\"GET\").toUpperCase();let fa=\"\";xo.data!==void 0&&xo.data!==null&&(ty"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Program Files\\EvaiCore\\resources\\react\\dist\\assets\\login-BhfokxS7.js",
+      "bytes": 19057,
+      "sha256": "2d2b82771fc89ec5c864dc288fb4b983585b69775284e7e1ac80c14d212bc711",
+      "excerpts": [
+        {
+          "needle": "usage:\"login\"",
+          "offset": 3632,
+          "start": 3452,
+          "end": 4365,
+          "text": ";return d&&m>0?r=setInterval(()=>i(j=>j-1),1e3):m===0&&h(!1),()=>{r&&clearInterval(r)}},[d,m]);const u=async()=>{if(/^1[3-9]\\d{9}$/.test(t)){s(!0),h(!0),i(60);try{await P({phone:t,usage:\"login\"})}catch{}finally{s(!1)}}},a=r=>{r.preventDefault(),!(!t||!l)&&(b(!0),(async()=>{var j,S,C,w;try{const L={phone:t,verifyCode:l};o&&(L.invitationCode=o);const g=await R(L);((j=g==null?void 0:g.error)==null?void 0:j.errorCode)==0&&((S=g==null?void 0:g.data)!=null&&S.userId)?((C=g==null?void 0:g.data)!=null&&C.token&&p(String(g.data.token)),v()):E.error(((w=g==null?void 0:g.error)==null?void 0:w.errorMsg)||\"登录失败\")}catch{E.error(\"登录失败\")}finally{b(!1)}})())};return e.jsxs(\"form\",{onSubmit:a,className:\"mt-4 space-y-8\",children:[e.jsxs(\"div\",{className:\"space-y-6\",children:[e.jsxs(\"div\",{className:\"group relative\",children:[e.jsx(\"div\",{className:\"pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5\""
+        },
+        {
+          "needle": "verifyCode:",
+          "offset": 3759,
+          "start": 3579,
+          "end": 4490,
+          "text": "9}$/.test(t)){s(!0),h(!0),i(60);try{await P({phone:t,usage:\"login\"})}catch{}finally{s(!1)}}},a=r=>{r.preventDefault(),!(!t||!l)&&(b(!0),(async()=>{var j,S,C,w;try{const L={phone:t,verifyCode:l};o&&(L.invitationCode=o);const g=await R(L);((j=g==null?void 0:g.error)==null?void 0:j.errorCode)==0&&((S=g==null?void 0:g.data)!=null&&S.userId)?((C=g==null?void 0:g.data)!=null&&C.token&&p(String(g.data.token)),v()):E.error(((w=g==null?void 0:g.error)==null?void 0:w.errorMsg)||\"登录失败\")}catch{E.error(\"登录失败\")}finally{b(!1)}})())};return e.jsxs(\"form\",{onSubmit:a,className:\"mt-4 space-y-8\",children:[e.jsxs(\"div\",{className:\"space-y-6\",children:[e.jsxs(\"div\",{className:\"group relative\",children:[e.jsx(\"div\",{className:\"pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5\",children:e.jsx(de,{className:\"h-5 w-5 text-[var(--ui-placeholder)] transition-colors group-focus-within:text-[var(--ui-accen"
+        },
+        {
+          "needle": "source:2",
+          "offset": 9247,
+          "start": 9067,
+          "end": 9975,
+          "text": "o})=>{const p=M(i=>i.setToken),[t,c]=n.useState(\"\"),[l,x]=n.useState(\"\"),[d,h]=n.useState(!1),m=i=>{i.preventDefault(),!(!t.trim()||!l)&&(h(!0),(async()=>{var f,b,y,s;try{const u={source:2,accountNo:t.trim(),password:l,...o?{invitationCode:o}:{}},a=await H(u);((f=a==null?void 0:a.error)==null?void 0:f.errorCode)==0&&((b=a==null?void 0:a.data)!=null&&b.userId)?((y=a==null?void 0:a.data)!=null&&y.token&&p(String(a.data.token)),v()):E.error(((s=a==null?void 0:a.error)==null?void 0:s.errorMsg)||\"登录失败\")}catch{E.error(\"登录失败\")}finally{h(!1)}})())};return e.jsxs(\"form\",{onSubmit:m,className:\"mt-4 space-y-8\",children:[e.jsxs(\"div\",{className:\"space-y-6\",children:[e.jsxs(\"div\",{className:\"group relative\",children:[e.jsx(\"div\",{className:\"pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5\",children:e.jsx(A,{className:\"h-5 w-5 text-[var(--ui-placeholder)] transition-colors group-focus-wi"
+        },
+        {
+          "needle": "#EVAI_INVITE_CODE",
+          "offset": 14233,
+          "start": 14053,
+          "end": 14970,
+          "text": "[h,m]=n.useState(!1);n.useEffect(()=>{var u,a;const s=(a=(u=navigator.clipboard)==null?void 0:u.readText)==null?void 0:a.bind(navigator.clipboard);s&&s().then(r=>{const j=r.match(/#EVAI_INVITE_CODE:(\\S+)/);j&&(d(j[1]),m(!0))}).catch(()=>{})},[]);const i=async()=>{await t()&&o({to:p,replace:!0})},f=n.useMemo(()=>[{key:\"qrcode\",icon:ie,text:\"微信扫码登录\"},{key:\"phone\",icon:re,text:\"手机验证码登录\"},{key:\"account\",icon:A,text:\"账号密码登录\"}].filter(u=>u.key!==c),[c]),b=()=>{var s,u;(u=(s=window.electronAPI)==null?void 0:s.windowClose)==null||u.call(s)},y=()=>{var s,u;(u=(s=window.electronAPI)==null?void 0:s.windowMinimize)==null||u.call(s)};return e.jsxs(\"div\",{className:\"relative h-screen w-screen bg-[var(--ui-bg)] text-[var(--ui-text)] transition-colors\",children:[e.jsxs(\"div\",{className:\"pointer-events-none fixed inset-0 overflow-hidden\",children:[e.jsx(\"div\",{className:\"absolute left-[-10%] top-[-20%] h-[50%] w-[50%] ro"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Program Files\\EvaiCore\\resources\\react\\dist\\assets\\use-canvas-store-B7KQOhPa.js",
+      "bytes": 14731,
+      "sha256": "a6449cdda0edd2bdf753e0b32bfe35222bcec3f35a88ced7b9d00795c21f5df2",
+      "excerpts": [
+        {
+          "needle": "CONFLICT",
+          "offset": 7843,
+          "start": 7663,
+          "end": 8571,
+          "text": "gth,preview:Fe(t),status:t.status,error:t.error}):t)})}function M(e,n){h.get(e)===n&&h.delete(e),V()}const E=new Map,G=()=>{},qe=e=>!!(e&&typeof e==\"object\"&&\"code\"in e&&e.code===\"CONFLICT\"),Be=async(e,n)=>{const s=()=>C.save(e,n,L.get(e));try{return await s()}catch(a){if(!qe(a))throw a;const t=await C.read(e);if(t.revision==null)throw a;return L.set(e,t.revision),s()}},ee=(e,n=E.get(e.id)||0)=>{const s=e.id;let a=K.get(s);if(a!=null&&a.accepting&&h.get(s)===a.completion)return a.enqueue(e,n);const t=h.get(s)||Promise.resolve();a=new We(t,async(c,i)=>{try{const d=await Be(s,c);d.revision!=null&&L.set(s,d.revision),(E.get(s)||0)===i&&x.delete(s),b.getState().errorProjectId===s&&b.setState({error:null,errorProjectId:null})}catch(d){throw H(\"save\",d,s),d}}),K.set(s,a);const r=a.completion;h.set(s,r);const o=()=>{var c;((c=K.get(s))==null?void 0:c.completion)===r&&K.delete(s),M(s,r)};return r.then(o"
+        },
+        {
+          "needle": "revision",
+          "offset": 3352,
+          "start": 3172,
+          "end": 4080,
+          "text": "return Me;const l=!!(r.isInitialized||r.initializedStoreOnce)&&p.every(we=>_e(we,r,o)),g=n.lng||r.language,f=u.current,m=P.current;if(m&&m.ready===l&&m.lng===g&&m.keyPrefix===i&&m.revision===f)return m;const W={t:r.getFixedT(g,o.nsMode===\"fallback\"?p:p[0],i,{scopeNs:p}),ready:l,lng:g,keyPrefix:i,revision:f};return P.current=W,W},[r,p,i,o,n.lng]),[z,ve]=w.useState(0),{t:X,ready:A}=ke.useSyncExternalStore(y,S,S);w.useEffect(()=>{if(r&&!A&&!c){const l=()=>ve(g=>g+1);n.lng?oe(r,n.lng,p,l):J(r,p,l)}},[r,n.lng,p,A,c,z]);const D=r||{},U=w.useRef(null),Y=w.useRef(),te=l=>{const g=Object.getOwnPropertyDescriptors(l);g.__original&&delete g.__original;const f=Object.create(Object.getPrototypeOf(l),g);if(!Object.prototype.hasOwnProperty.call(f,\"__original\"))try{Object.defineProperty(f,\"__original\",{value:l,writable:!1,enumerable:!1,configurable:!1})}catch{}return f},me=w.useMemo(()=>{const l=D,g=l==null?voi"
+        },
+        {
+          "needle": "revision",
+          "offset": 3469,
+          "start": 3289,
+          "end": 4197,
+          "text": "t,m=P.current;if(m&&m.ready===l&&m.lng===g&&m.keyPrefix===i&&m.revision===f)return m;const W={t:r.getFixedT(g,o.nsMode===\"fallback\"?p:p[0],i,{scopeNs:p}),ready:l,lng:g,keyPrefix:i,revision:f};return P.current=W,W},[r,p,i,o,n.lng]),[z,ve]=w.useState(0),{t:X,ready:A}=ke.useSyncExternalStore(y,S,S);w.useEffect(()=>{if(r&&!A&&!c){const l=()=>ve(g=>g+1);n.lng?oe(r,n.lng,p,l):J(r,p,l)}},[r,n.lng,p,A,c,z]);const D=r||{},U=w.useRef(null),Y=w.useRef(),te=l=>{const g=Object.getOwnPropertyDescriptors(l);g.__original&&delete g.__original;const f=Object.create(Object.getPrototypeOf(l),g);if(!Object.prototype.hasOwnProperty.call(f,\"__original\"))try{Object.defineProperty(f,\"__original\",{value:l,writable:!1,enumerable:!1,configurable:!1})}catch{}return f},me=w.useMemo(()=>{const l=D,g=l==null?void 0:l.language;let f=l;l&&(U.current&&U.current.__original===l?Y.current!==g?(f=te(l),U.current=f,Y.current=g):f=U.cu"
+        },
+        {
+          "needle": "revision",
+          "offset": 7980,
+          "start": 7800,
+          "end": 8708,
+          "text": "&typeof e==\"object\"&&\"code\"in e&&e.code===\"CONFLICT\"),Be=async(e,n)=>{const s=()=>C.save(e,n,L.get(e));try{return await s()}catch(a){if(!qe(a))throw a;const t=await C.read(e);if(t.revision==null)throw a;return L.set(e,t.revision),s()}},ee=(e,n=E.get(e.id)||0)=>{const s=e.id;let a=K.get(s);if(a!=null&&a.accepting&&h.get(s)===a.completion)return a.enqueue(e,n);const t=h.get(s)||Promise.resolve();a=new We(t,async(c,i)=>{try{const d=await Be(s,c);d.revision!=null&&L.set(s,d.revision),(E.get(s)||0)===i&&x.delete(s),b.getState().errorProjectId===s&&b.setState({error:null,errorProjectId:null})}catch(d){throw H(\"save\",d,s),d}}),K.set(s,a);const r=a.completion;h.set(s,r);const o=()=>{var c;((c=K.get(s))==null?void 0:c.completion)===r&&K.delete(s),M(s,r)};return r.then(o,o),a.enqueue(e,n)},H=(e,n,s=null)=>{console.error(`[CanvasStore.${e}]`,n),b.setState({error:n instanceof Error?n.message:String(n),error"
+        },
+        {
+          "needle": "400",
+          "offset": 9192,
+          "start": 9012,
+          "end": 9915,
+          "text": "(e,s),()=>M(e,s)),s},Qe=e=>{const n=(E.get(e.id)||0)+1;E.set(e.id,n),x.add(e.id);const s=O.get(e.id);s&&clearTimeout(s),O.set(e.id,setTimeout(()=>{O.delete(e.id),ee(e,n).catch(G)},400))},ie=e=>{const n=new Date().toISOString();return{loaded:!0,id:ue(),title:e,createdAt:n,updatedAt:n,nodes:[],connections:[],chatSessions:[],activeChatId:null,backgroundMode:\"blank\",showImageInfo:!0,viewport:ge}},Ge=e=>e&&{...e,imageUrl:e.imageUrl&&e.imageUrl.length<=8192&&!/^(data:|blob:)/i.test(e.imageUrl)?e.imageUrl:void 0},he=e=>({id:e.id,title:e.title,createdAt:e.createdAt,updatedAt:e.updatedAt,loaded:!1,nodeCount:e.nodeCount,preview:Ge(e.preview),nodes:[],connections:[],chatSessions:[],activeChatId:null,backgroundMode:\"blank\",showImageInfo:!0,viewport:ge,status:e.status||\"ready\",...e.error?{error:e.error}:{}}),ce=(e,n)=>{N.add(e.id);const s=C.create({title:e.title,document:e}).then(a=>{N.delete(e.id),a.re"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Program Files\\EvaiCore\\resources\\react\\dist\\assets\\agent_studio-B-WZsghV.js",
+      "bytes": 179356,
+      "sha256": "1f4c1a0d97cc369f8b213642fde02bcc731913dd2aaa101fd7a877a8397731d1",
+      "excerpts": [
+        {
+          "needle": "agent-studio-graph",
+          "offset": 177283,
+          "start": 177103,
+          "end": 178021,
+          "text": "{className:\"size-4\"}),N.jsx(\"span\",{children:\"Handoffs\"})]}),N.jsxs(dn,{variant:\"outline\",className:\"w-full\",children:[N.jsx(hn,{className:\"size-4\"}),\"Add Handoff\"]})]})}const Ji=\"agent-studio-graph\",uo=[{id:\"1\",type:\"agent\",position:{x:0,y:0},data:{label:\"1\"}},{id:\"2\",type:\"agent\",position:{x:100,y:100},data:{label:\"2\"}}],fo=[],og=()=>{try{const e=localStorage.getItem(Ji);if(e){const t=JSON.parse(e);return[t.nodes||uo,t.edges||fo]}}catch(e){console.warn(\"Failed to load saved graph\",e)}return[uo,fo]};function ig(){const[e,t]=og(),[n,r,o]=$h(e),[i,s,a]=Ih(t),[c,f]=I.useState(null),u=I.useRef(ia((m,p)=>{console.log(\"Saving graph\",m,p),localStorage.setItem(Ji,JSON.stringify({nodes:m,edges:p}))},500)).current;I.useEffect(()=>{u(n,i)},[n,i,u]);const d=I.useCallback((m,p)=>{console.log(\"onNodeClick\",p),f(p)},[]),l=I.useCallback(m=>s(p=>si(m,p)),[s]),h={agent:rg};return N.jsxs(\"div\",{className:\"h-full bg-[color:"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Program Files\\EvaiCore\\resources\\react\\dist\\assets\\tool-Dlxlw6uJ.js",
+      "bytes": 202927,
+      "sha256": "a1f3bb314f96369b560adfe4eaa1a8cfe129536b8c538aaab6b9df93dbca119a",
+      "excerpts": [
+        {
+          "needle": "fetch(\"/api/llm/chat\"",
+          "offset": 184215,
+          "start": 184035,
+          "end": 184956,
+          "text": ",r=typeof i.llmConfig.buildPrompt==\"function\"?i.llmConfig.buildPrompt({baseImageUrl:i.baseImageUrl,option:i.option,language:i.language,customQuestion:i.customQuestion}):\"\",a=await fetch(\"/api/llm/chat\",{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify({text_model:t,prompt:r||\"\",system_prompt:e||\"\",input_images:n,temperature:0})}),s=await a.json(),o=String((s==null?void 0:s.content)??\"\").trim();if(!a.ok||!(s!=null&&s.success)||!o){const l=String((s==null?void 0:s.detail)||(s==null?void 0:s.message)||\"大模型请求失败\");throw new Error(l)}const c=typeof i.llmConfig.buildResultPath==\"function\"?i.llmConfig.buildResultPath({baseImageUrl:i.baseImageUrl,content:o}):`/evai_result?base=${encodeURIComponent(i.baseImageUrl||\"\")}&prompt=${encodeURIComponent(o)}`;return{content:o,resultPath:c}}const _m=()=>typeof window>\"u\"?{search:\"\"}:{search:window.location.search||\"\"},Cm=[{value:\"detail\",label:\"详细描"
+        },
+        {
+          "needle": "fetch(\"/api/llm/chat\"",
+          "offset": 191063,
+          "start": 190883,
+          "end": 191804,
+          "text": "ll?void 0:ee.systemPrompt)==\"function\"?ee.systemPrompt({inputValue:Ce,baseImageUrl:D.baseImageUrl,refImageUrl:D.refImageUrl,scene:Fe,fineRenderEnv:F}):ee.systemPrompt||\"\",Je=await fetch(\"/api/llm/chat\",{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify({text_model:Be,prompt:(Ce||\"\").trim()||(Ne.length>0?\"请基于输入图片生成适合图像生成的中文提示词\":\"\"),system_prompt:Gt,input_images:Ne,temperature:0})}),He=await Je.json(),Qt=String((He==null?void 0:He.content)??\"\").trim();if(Je.ok&&(He!=null&&He.success)&&Qt.length>=10)return{prompt:Qt,source:\"llm\"};Je.ok||Me.error(String((He==null?void 0:He.detail)||(He==null?void 0:He.message)||\"大模型生成提示词失败，已使用默认提示词\"))}catch(Ne){Me.error(\"大模型生成提示词失败，已使用默认提示词\"),console.warn(\"LLM prompt generation failed, fallback to default prompt:\",Ne)}return{prompt:se,source:\"fallback\"}},Nt=async D=>{if(!tt)return!1;try{at(tt.progressText||\"AI正在分析...\");const{resultPath:te}=await Sm({l"
+        },
+        {
+          "needle": "fetch(\"/api/list_models\"",
+          "offset": 190015,
+          "start": 189835,
+          "end": 190759,
+          "text": "a:\")||D.startsWith(\"http://\")||D.startsWith(\"https://\")?D:`https://${D}`:\"\",nt=async()=>{if(p!=null&&p.provider&&(p!=null&&p.model)&&(p!=null&&p.url))return p;const te=await(await fetch(\"/api/list_models\")).json(),se=Array.isArray(te)?te.find(Be=>(Be==null?void 0:Be.type)===\"model\"):null;if(!(se!=null&&se.provider)||!(se!=null&&se.model)||!(se!=null&&se.url))throw new Error(\"未找到可用的大模型配置，请先在设置里配置 provider（如 Qwen / OpenAI 等）\");return{provider:se.provider,model:se.model,url:se.url}},jt=async D=>{var Qe;const te=ee.fluxParamsApi===!0,se=((Qe=ee.fluxDefaultPrompt)==null?void 0:Qe.call(ee,Ce))??Ce;if(!te)return{prompt:Ce||se,source:\"disabled\"};let Be;try{Be=await nt()}catch(Ne){return Me.error(String((Ne==null?void 0:Ne.message)||Ne||\"大模型未配置，已使用默认提示词\")),{prompt:se,source:\"fallback\"}}try{at(\"AI正在生成提示词...\");const Ne=[];if(D.baseImageUrl&&Ne.push(D.baseImageUrl),Vt&&D.refImageUrl&&Ne.push(D.refImageUrl),Be.provider===\"o"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Program Files\\EvaiCore\\resources\\react\\dist\\assets\\realtime-cjOij0_2.js",
+      "bytes": 16654,
+      "sha256": "57668682814017781239df7ad4386e3c6061e68d2b31de780787ed80220d2bcd",
+      "excerpts": [
+        {
+          "needle": "getDesktopSources",
+          "offset": 1517,
+          "start": 1337,
+          "end": 2254,
+          "text": "s://${e}`:\"\",Ue=async()=>{var e,t;if(c){c.getTracks().forEach(r=>r.stop()),$(null),U.current=null,z.current&&(z.current.innerHTML=\"\");return}try{if((e=window.electronAPI)!=null&&e.getDesktopSources){const i=await window.electronAPI.getDesktopSources();if(Array.isArray(i)){He(i),K(!0);return}}if(!((t=navigator.mediaDevices)!=null&&t.getDisplayMedia)){v.error(\"当前环境不支持屏幕共享\");return}const r=await navigator.mediaDevices.getDisplayMedia({video:!0,audio:!1});$(r)}catch(r){console.error(\"screen capture failed:\",r),v.error(\"屏幕连接失败，请重试\")}},oe=a.useCallback(()=>{const e=_.current;if(!e||!e.videoWidth||!e.videoHeight)return null;const t=document.createElement(\"canvas\");t.width=e.videoWidth,t.height=e.videoHeight;const r=t.getContext(\"2d\");return r?(r.drawImage(e,0,0,t.width,t.height),t.toDataURL(\"image/png\",.92)):null},[]),ce=a.useCallback(()=>{const e=_.current;if(!e||!e.videoWidth||!e.videoHeight)return null;const"
+        },
+        {
+          "needle": "getDesktopSources",
+          "offset": 1569,
+          "start": 1389,
+          "end": 2306,
+          "text": ").forEach(r=>r.stop()),$(null),U.current=null,z.current&&(z.current.innerHTML=\"\");return}try{if((e=window.electronAPI)!=null&&e.getDesktopSources){const i=await window.electronAPI.getDesktopSources();if(Array.isArray(i)){He(i),K(!0);return}}if(!((t=navigator.mediaDevices)!=null&&t.getDisplayMedia)){v.error(\"当前环境不支持屏幕共享\");return}const r=await navigator.mediaDevices.getDisplayMedia({video:!0,audio:!1});$(r)}catch(r){console.error(\"screen capture failed:\",r),v.error(\"屏幕连接失败，请重试\")}},oe=a.useCallback(()=>{const e=_.current;if(!e||!e.videoWidth||!e.videoHeight)return null;const t=document.createElement(\"canvas\");t.width=e.videoWidth,t.height=e.videoHeight;const r=t.getContext(\"2d\");return r?(r.drawImage(e,0,0,t.width,t.height),t.toDataURL(\"image/png\",.92)):null},[]),ce=a.useCallback(()=>{const e=_.current;if(!e||!e.videoWidth||!e.videoHeight)return null;const t=U.current,r=(t==null?void 0:t.x)??0,i=(t==null?vo"
+        },
+        {
+          "needle": "fetch(\"/api/llm/chat\"",
+          "offset": 3718,
+          "start": 3538,
+          "end": 4459,
+          "text": "ImageUrl&&r.push(e.baseImageUrl),e.refImageUrl&&r.push(e.refImageUrl),t.provider===\"ollama\"&&r.length>0)return v.error(\"当前选择的 Ollama 不支持图片提示词生成，已使用默认提示词\"),e.fallback;const i=await fetch(\"/api/llm/chat\",{method:\"POST\",headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify({text_model:t,prompt:(S||\"\").trim()||(r.length>0?\"请基于输入图片生成适合图像生成的中文提示词\":\"\"),system_prompt:me({baseImageUrl:e.baseImageUrl,refImageUrl:e.refImageUrl}),input_images:r,temperature:0})}),n=await i.json(),d=String((n==null?void 0:n.content)??\"\").trim();if(i.ok&&(n!=null&&n.success)&&d.length>=10)return d;i.ok||v.error(String((n==null?void 0:n.detail)||(n==null?void 0:n.message)||\"大模型生成提示词失败，已使用默认提示词\"))}catch(r){v.error(\"大模型生成提示词失败，已使用默认提示词\"),console.warn(\"LLM prompt generation failed, fallback to default prompt:\",r)}return e.fallback},[S,me,ue]),Pe=a.useCallback(async()=>{var r,i,n,d,u,o;if(!c){v.info(\"请先连接屏幕\");return}if(L.current||(l=="
+        },
+        {
+          "needle": "_mixlab_share_screen",
+          "offset": 7477,
+          "start": 7297,
+          "end": 8217,
+          "text": "dth*b,W=r.height*j;m.strokeRect(p,I,R,W),m.fillRect(p,I,R,W),g.style.width=\"100%\",g.style.height=\"100%\",t.appendChild(g)},[]),F=a.useCallback(e=>{U.current=e,localStorage.setItem(\"_mixlab_share_screen\",JSON.stringify(e)),H()},[H]),B=a.useCallback(()=>{try{const e=JSON.parse(localStorage.getItem(\"_mixlab_share_screen\")||\"{}\");return!e||!e.width||!e.height?null:e}catch{return null}},[]),fe=a.useCallback(e=>{const t=new Image;return new Promise((r,i)=>{t.onload=()=>r(t),t.onerror=i,t.src=e})},[]),Oe=a.useCallback(async()=>{if(!c){v.info(\"请先连接屏幕\");return}const e=oe();if(!e){v.error(\"获取屏幕画面失败\");return}const t=Math.round(window.screen.availHeight*.6),r=document.createElement(\"div\");r.innerHTML=`\n      <div id=\"ml_overlay\" style=\"position: fixed; inset: 0; background: rgba(0,0,0,0.65); z-index: 999999;\">\n        <img id=\"ml_video\" style=\"position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); he"
+        },
+        {
+          "needle": "_mixlab_share_screen",
+          "offset": 7594,
+          "start": 7414,
+          "end": 8334,
+          "text": "(g)},[]),F=a.useCallback(e=>{U.current=e,localStorage.setItem(\"_mixlab_share_screen\",JSON.stringify(e)),H()},[H]),B=a.useCallback(()=>{try{const e=JSON.parse(localStorage.getItem(\"_mixlab_share_screen\")||\"{}\");return!e||!e.width||!e.height?null:e}catch{return null}},[]),fe=a.useCallback(e=>{const t=new Image;return new Promise((r,i)=>{t.onload=()=>r(t),t.onerror=i,t.src=e})},[]),Oe=a.useCallback(async()=>{if(!c){v.info(\"请先连接屏幕\");return}const e=oe();if(!e){v.error(\"获取屏幕画面失败\");return}const t=Math.round(window.screen.availHeight*.6),r=document.createElement(\"div\");r.innerHTML=`\n      <div id=\"ml_overlay\" style=\"position: fixed; inset: 0; background: rgba(0,0,0,0.65); z-index: 999999;\">\n        <img id=\"ml_video\" style=\"position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); height: ${t}px; user-select: none; -webkit-user-drag: none; outline: 2px solid #eaeaea; box-shadow: 8px 9px 17px #57575"
+        },
+        {
+          "needle": "chromeMediaSourceId",
+          "offset": 15459,
+          "start": 15279,
+          "end": 15892,
+          "text": "gator.mediaDevices)!=null&&t.getUserMedia)){v.error(\"当前环境不支持屏幕共享\");return}const r=await navigator.mediaDevices.getUserMedia({audio:!1,video:{mandatory:{chromeMediaSource:\"desktop\",chromeMediaSourceId:e.id}}});$(r)}catch(r){console.error(\"screen capture failed:\",r),v.error(\"屏幕连接失败，请重试\")}},children:[e.thumbnail?s.jsx(\"img\",{src:e.thumbnail,alt:e.name,className:\"w-full h-[120px] object-cover rounded\"}):s.jsx(\"div\",{className:\"h-[120px] w-full rounded bg-[var(--ui-surface-3)]\"}),s.jsx(\"div\",{className:\"mt-2 truncate text-xs text-[var(--ui-muted)]\",children:e.name})]},e.id))})]})})]})};export{lt as component};\n"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Program Files\\EvaiCore\\resources\\react\\dist\\assets\\route-CumbZCWk.js",
+      "bytes": 25187,
+      "sha256": "5b08f465b6d35aad5b45560a9b3fdc7f0430f2b715d1373d355b180f12689371",
+      "excerpts": [
+        {
+          "needle": "ANALYTICS_GA4_ID",
+          "offset": 21631,
+          "start": 21451,
+          "end": 22367,
+          "text": ":v,onClose:()=>o(!1)})]})}const dn=typeof window<\"u\"&&window.__RUNTIME_CONFIG__||{};function tt(t,n,e=\"\"){const a=dn[t];return typeof a==\"string\"&&a.trim()?a.trim():e}const Ge=tt(\"ANALYTICS_GA4_ID\"),Ue=tt(\"ANALYTICS_BAIDU_ID\");let We=!1;const ge={ga4:!1,baidu:!1};function nt(t,n={}){const e=document.createElement(\"script\");e.async=!0,e.src=t;for(const[a,o]of Object.entries(n))e.setAttribute(a,o);return document.head.appendChild(e),e}function mn(t){window.dataLayer=window.dataLayer||[];const n=(...e)=>{window.dataLayer.push(e)};window.gtag=n,nt(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(t)}`),n(\"js\",new Date),n(\"config\",t,{send_page_view:!1}),ge.ga4=!0}function fn(t){window._hmt=window._hmt||[],nt(`https://hm.baidu.com/hm.js?${encodeURIComponent(t)}`),ge.baidu=!0}function gn(){if(!(We||typeof window>\"u\")){if(We=!0,Ge)try{mn(Ge)}catch{}if(Ue)try{fn(Ue)}catch{}}}function pn(t){try{ge"
+        },
+        {
+          "needle": "ANALYTICS_BAIDU_ID",
+          "offset": 21657,
+          "start": 21477,
+          "end": 22395,
+          "text": "const dn=typeof window<\"u\"&&window.__RUNTIME_CONFIG__||{};function tt(t,n,e=\"\"){const a=dn[t];return typeof a==\"string\"&&a.trim()?a.trim():e}const Ge=tt(\"ANALYTICS_GA4_ID\"),Ue=tt(\"ANALYTICS_BAIDU_ID\");let We=!1;const ge={ga4:!1,baidu:!1};function nt(t,n={}){const e=document.createElement(\"script\");e.async=!0,e.src=t;for(const[a,o]of Object.entries(n))e.setAttribute(a,o);return document.head.appendChild(e),e}function mn(t){window.dataLayer=window.dataLayer||[];const n=(...e)=>{window.dataLayer.push(e)};window.gtag=n,nt(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(t)}`),n(\"js\",new Date),n(\"config\",t,{send_page_view:!1}),ge.ga4=!0}function fn(t){window._hmt=window._hmt||[],nt(`https://hm.baidu.com/hm.js?${encodeURIComponent(t)}`),ge.baidu=!0}function gn(){if(!(We||typeof window>\"u\")){if(We=!0,Ge)try{mn(Ge)}catch{}if(Ue)try{fn(Ue)}catch{}}}function pn(t){try{ge.ga4&&window.gtag&&window.gt"
+        }
+      ]
+    },
+    {
+      "path": "C:\\Program Files\\EvaiCore\\resources\\react\\dist\\assets\\collection-service-C-0fIkoc.js",
+      "bytes": 2364,
+      "sha256": "6ddca1976c88a4a21790bfee8f63d7df68fcb40829bf1d59e5acb7a493e7f7ff",
+      "excerpts": [
+        {
+          "needle": "collectAssetAsync",
+          "offset": 1136,
+          "start": 956,
+          "end": 1873,
+          "text": "d.useMemo(()=>h(t),[t]),i=d.useCallback(()=>n.getState().retryHydration(),[]);return{items:o,localLoading:!e,localError:a,refresh:i}}function m(t){const e=l(t);return n.getState().collectAssetAsync(t,a=>l(a)===e)}async function v(t){if(t.origin===\"local\"){const e=l(t.asset);await n.getState().cancelCollectionAsync(a=>l(a)===e)}else t.origin===\"gallery\"?await s({origin:\"gallery\",image:t.image},!1):t.origin===\"case\"?await s({origin:\"case\",caseItem:t.caseItem},!1):await s({origin:\"case-image\",caseImage:t.caseImage},!1)}async function S(t){if(t.origin===\"case\")throw new Error(\"请打开案例详情，选择其中的图片\");const e=t.asset;if(!e)throw new Error(\"本机收藏文件不可用，请重新收藏\");if(e.kind===\"text\")return{kind:\"text\",title:e.title,content:e.data.content};const a=e.data.storageKey,i=(e.kind===\"image\"?e.data.dataUrl:e.data.url)||(a?await f(a):\"\");if(!i)throw new Error(\"收藏文件暂不可用，请重试\");return e.kind===\"image\"?{kind:\"image\",title:e.title,data"
+        }
+      ]
+    }
+  ]
+}

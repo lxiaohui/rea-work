@@ -1,0 +1,38 @@
+{
+  "name": "evai",
+  "version": "3.2.6",
+  "description": "AI design agent local desktop app",
+  "author": "Evai",
+  "repository": {
+    "type": "git",
+    "url": "https://example.com/evai.git"
+  },
+  "main": "electron/main.js",
+  "evsign": {
+    "cliPath": "tools/evsign/evsign-client-cli-win_v1.0.1.exe",
+    "license": "B2B2B9F4-0F14-495C-ABC8-74901736950C"
+  },
+  "dependencies": {
+    "@iarna/toml": "2.2.5",
+    "@noble/hashes": "1.8.0",
+    "@streamparser/json": "0.0.26",
+    "7zip-min": "^2.1.0",
+    "cos-js-sdk-v5": "^1.10.1",
+    "electron-is-dev": "^3.0.1",
+    "electron-log": "^5.4.1",
+    "electron-store": "^10.0.0",
+    "electron-updater": "^6.6.2",
+    "got": "11.8.6",
+    "node-machine-id": "^1.1.12",
+    "os-proxy-config": "^1.1.2",
+    "playwright": "^1.52.0",
+    "playwright-extra": "^4.3.6",
+    "playwright-extra-plugin-stealth": "^0.0.1",
+    "proxy-agent": "6.5.0",
+    "react-compare-slider": "^3.1.0",
+    "react-zoom-pan-pinch": "^3.7.0",
+    "sharp": "^0.34.5",
+    "uuid": "^11.1.0",
+    "yauzl": "^2.10.0"
+  }
+}

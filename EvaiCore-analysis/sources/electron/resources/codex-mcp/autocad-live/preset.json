@@ -1,0 +1,16 @@
+{
+  "name": "autocad-live",
+  "displayName": "AutoCAD Live MCP",
+  "description": "Control local AutoCAD through Windows COM and stream drawing operations from AI conversations.",
+  "setupHint": "无需 Python 或额外 MCP 运行时；需要本机安装 AutoCAD。启用后，工具会通过 Windows COM 连接或启动 AutoCAD。",
+  "transport": "stdio",
+  "enabledByDefault": true,
+  "command": "{electronExecPath}",
+  "args": ["{presetDir}/server.js"],
+  "cwd": "{presetDir}",
+  "requiredFiles": ["{presetDir}/server.js"],
+  "env": {
+    "ELECTRON_RUN_AS_NODE": "1"
+  },
+  "disabledTools": []
+}

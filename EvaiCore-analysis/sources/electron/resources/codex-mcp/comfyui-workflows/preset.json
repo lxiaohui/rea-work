@@ -1,0 +1,92 @@
+{
+  "name": "comfyui-workflows",
+  "aliases": ["comfyui_workflows"],
+  "displayName": "ComfyUI 本地工作流",
+  "description": "Internal MCP bridge for Evai's supported local ComfyUI workflows. Checks runtime health and only exposes the approved workflows.",
+  "visibility": "internal",
+  "transport": "stdio",
+  "enabledByDefault": true,
+  "command": "{electronExecPath}",
+  "args": ["{presetDir}/server.js"],
+  "cwd": "{presetDir}",
+  "requiredFiles": ["{presetDir}/server.js"],
+  "env": {
+    "ELECTRON_RUN_AS_NODE": "1",
+    "EVAI_API_BASEURL": "{evaiApiBaseUrl}"
+  },
+  "envVars": ["EVAI_LOCAL_API_TOKEN"],
+  "disabledTools": [],
+  "dynamicTools": [
+    {
+      "type": "function",
+      "name": "evai_check_comfyui",
+      "mcpTool": "evai_check_comfyui",
+      "description": "Check whether Evai's local ComfyUI service is configured, running, and has the supported built-in workflows loaded. Call before every local ComfyUI generation or edit.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "evai_run_comfyui_workflow",
+      "mcpTool": "evai_run_comfyui_workflow",
+      "description": "Run one approved Evai local ComfyUI workflow after evai_check_comfyui confirms it is running. Supports the built-in image workflows and manifest-backed local media models.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workflow_name": {
+            "type": "string",
+            "enum": ["文生图", "单图编辑", "双图编辑", "抠图", "图像高清放大"],
+            "description": "The approved ComfyUI workflow to run."
+          },
+          "prompt": {
+            "type": "string",
+            "description": "Required for text-to-image and image editing. Omit for background removal and upscale."
+          },
+          "input_images": {
+            "type": "array",
+            "items": { "type": "string" },
+            "maxItems": 2,
+            "description": "Ordered local image paths, /api/file URLs, data URLs, or remote image URLs."
+          },
+          "width": {
+            "type": "integer",
+            "minimum": 256,
+            "maximum": 4096,
+            "description": "Text-to-image width only. Must be divisible by 8; defaults to 1024."
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 256,
+            "maximum": 4096,
+            "description": "Text-to-image height only. Must be divisible by 8; defaults to 1024."
+          }
+        },
+        "required": ["workflow_name"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "evai_run_comfyui_media_model",
+      "mcpTool": "evai_run_comfyui_media_model",
+      "description": "Run a manifest-backed local ComfyUI media model. The manifest selects the workflow by mode and image count; MiniMax H3 supports 首尾帧 with 1-2 images and 全能参考 with 1-3 images.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "media_model_id": { "type": "string", "description": "Registered media model id, for MiniMax H3 use minimax-h3-local." },
+          "prompt": { "type": "string", "description": "Motion and scene prompt." },
+          "input_images": { "type": "array", "items": { "type": "string" }, "maxItems": 3, "description": "Ordered image paths or references." },
+          "reference_mode": { "type": "string", "enum": ["frame", "reference"], "description": "首尾帧 or 全能参考." },
+          "aspect_ratio": { "type": "string", "enum": ["1:1", "2:3", "3:2", "3:4", "4:3", "9:16", "16:9", "21:9"] },
+          "resolution": { "type": "string", "enum": ["480p", "720p"] },
+          "duration": { "type": "integer", "enum": [4, 6, 8, 10], "description": "Video duration in seconds." }
+        },
+        "required": ["media_model_id", "prompt", "input_images", "reference_mode"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

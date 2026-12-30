@@ -1,0 +1,6 @@
+Yoyu/
+Yoyu-admin/
+
+# GitHub rejects files >100MB; keep local REA evidence dumps out of git
+EvaiCore-analysis/rea-evidence.json
+EvaiCore-analysis/agent-storage-evidence.json

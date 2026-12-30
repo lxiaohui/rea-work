@@ -1,0 +1,240 @@
+{
+  "name": "evai-imagegen",
+  "aliases": [
+    "evai_imagegen"
+  ],
+  "displayName": "Evai 媒体生成工具",
+  "description": "Internal MCP bridge for Evai official image and video generation through the local media generation API.",
+  "visibility": "internal",
+  "transport": "stdio",
+  "enabledByDefault": true,
+  "command": "{electronExecPath}",
+  "args": [
+    "{presetDir}/server.js"
+  ],
+  "cwd": "{presetDir}",
+  "requiredFiles": [
+    "{presetDir}/server.js"
+  ],
+  "env": {
+    "ELECTRON_RUN_AS_NODE": "1",
+    "EVAI_API_BASEURL": "{evaiApiBaseUrl}"
+  },
+  "envVars": [
+    "EVAI_LOCAL_API_TOKEN",
+    "CODEX_HOME"
+  ],
+  "disabledTools": [],
+  "dynamicTools": [
+    {
+      "type": "function",
+      "name": "evai_generate_image",
+      "mcpTool": "evai_generate_image",
+      "description": "Generate or edit images through Evai official image models using the local Evai media generation API. Models with exact-size capability support dynamic WIDTHxHEIGHT dimensions, including ratios outside their aspect_ratio presets. Banana-compatible models, including seedream-5.0-pro and jimeng-5.5-nofree, use aspect_ratio/resolution only.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "description": "Required visual prompt for image generation or editing."
+          },
+          "model": {
+            "type": "string",
+            "description": "Evai official image model. Defaults to gpt-image-2."
+          },
+          "aspect_ratio": {
+            "type": "string",
+            "description": "Required image aspect ratio returned by evai_request_image_model. Models with exact-size also accept dynamic WIDTH:HEIGHT ratios up to 3:1; the bridge converts them to compliant size."
+          },
+          "resolution": {
+            "type": "string",
+            "enum": [
+              "1k",
+              "2k",
+              "4k"
+            ],
+            "description": "Optional 1k/2k/4k resolution tier. Defaults to 1k when omitted; do not use auto."
+          },
+          "size": {
+            "type": "string",
+            "description": "Optional dynamic WIDTHxHEIGHT for models with exact-size capability. Each edge must be a multiple of 16, max edge 3840px, long/short ratio <=3, total pixels 655360..8294400. Respect the selected resolution tier: 1k <1440000 pixels, 2k <4194304, 4k <=8294400. Keep returned aspect_ratio/resolution and defaults.size unchanged; invalid sizes are rejected before generation."
+          },
+          "input_images": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Optional local paths, Evai file_id values, /api/file URLs, remote URLs, or data URLs."
+          },
+          "output_path": {
+            "type": "string",
+            "description": "Optional local file path or directory for saving generated assets without overwriting existing files."
+          },
+          "task_id": {
+            "type": "string",
+            "description": "Stable media_ UUID for this intentional generation. Preserve for recovery. New generation requires a new ID."
+          },
+          "canvas_id": {
+            "type": "string",
+            "description": "Canvas identity bound by the host; empty for standalone EvaiX."
+          }
+        },
+        "required": [
+          "prompt"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "evai_generate_video",
+      "mcpTool": "evai_generate_video",
+      "description": "Generate videos through durable async relay tasks. Supports model-dependent image, video, audio and start/end-frame references. Preserve task_id and use evai_recover_media_task after interruptions; never resubmit a known remote task.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "description": "Required motion and scene prompt for video generation."
+          },
+          "model": {
+            "type": "string",
+            "description": "Required Evai video model returned by evai_request_video_model."
+          },
+          "aspect_ratio": {
+            "type": "string",
+            "enum": [
+              "16:9",
+              "9:16",
+              "1:1",
+              "4:3",
+              "3:4",
+              "21:9",
+              "4:5",
+              "5:4",
+              "9:21",
+              "2:3",
+              "3:2"
+            ],
+            "description": "Model-compatible video aspect ratio."
+          },
+          "resolution": {
+            "type": "string",
+            "enum": [
+              "480p",
+              "720p",
+              "1080p",
+              "2k",
+              "4k",
+              "native1080p",
+              "native4k"
+            ],
+            "description": "Model-compatible video resolution."
+          },
+          "duration": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 60,
+            "description": "Model-compatible video duration in seconds."
+          },
+          "reference_mode": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "frame",
+              "reference"
+            ],
+            "description": "Use frame for ordered first/end images and reference for multi-modal material."
+          },
+          "input_images": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Optional image references as local paths, Evai file IDs, or public URLs."
+          },
+          "input_videos": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Optional video references as local paths, Evai file IDs, or public URLs."
+          },
+          "input_audios": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Optional audio references as local paths, Evai file IDs, or public URLs."
+          },
+          "generate_audio": {
+            "type": "boolean",
+            "description": "Seedance only: generate audio."
+          },
+          "real_person_mode": {
+            "type": "boolean",
+            "description": "Seedance only: real-person mode."
+          },
+          "return_last_frame": {
+            "type": "boolean",
+            "description": "Seedance only: return last frame."
+          },
+          "output_path": {
+            "type": "string",
+            "description": "Optional local .mp4 file path or directory for saving the generated video without overwriting existing files."
+          },
+          "task_id": {
+            "type": "string",
+            "description": "Stable media_ UUID for this intentional generation. Preserve for recovery. New generation requires a new ID."
+          },
+          "canvas_id": {
+            "type": "string",
+            "description": "Canvas identity bound by the host; empty for standalone EvaiX."
+          }
+        },
+        "required": [
+          "prompt",
+          "model"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "evai_recover_media_task",
+      "mcpTool": "evai_recover_media_task",
+      "description": "Query an existing image/video task after network loss or restart. Continue with the same ID while pending, without a total waiting deadline. Only a never-acknowledged local submission confirmed missing can replay its identical saved request. Never creates another generation.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "task_id": {
+            "type": "string"
+          },
+          "output_path": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "task_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "evai_list_media_tasks",
+      "mcpTool": "evai_list_media_tasks",
+      "description": "Find persisted generation tasks after interruption. Recover the same task instead of starting a new paid generation.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "canvas_id": {
+            "type": "string"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

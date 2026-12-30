@@ -1,0 +1,133 @@
+{
+  "method": "Read-only filesystem metadata, SHA-256 and Windows VersionInfo; no target execution",
+  "target": "C:\\Program Files\\EvaiCore",
+  "collectedAt": "2026-12-03T12:04:44.6249086+08:00",
+  "identities": [
+    {
+      "path": "EvaiCore.exe",
+      "bytes": 201245280,
+      "sha256": "138185943aa547178340b5fbe105e0a01cfd83e4b764a4f82872d03ec034686e",
+      "productName": "Evai 算界",
+      "productVersion": "3.2.6.0",
+      "fileVersion": "3.2.6"
+    },
+    {
+      "path": "Evai.exe",
+      "bytes": 529256,
+      "sha256": "5d77dfd1f663abd648b2acd8579f9c5518ee51ae7fb353237c6b07f8c1f124fb",
+      "productName": "Evai 算界",
+      "productVersion": "0.1.0",
+      "fileVersion": "0.1.0"
+    },
+    {
+      "path": "resources\\launcher\\EvaiLauncher.exe",
+      "bytes": 529256,
+      "sha256": "5d77dfd1f663abd648b2acd8579f9c5518ee51ae7fb353237c6b07f8c1f124fb",
+      "productName": "Evai 算界",
+      "productVersion": "0.1.0",
+      "fileVersion": "0.1.0"
+    },
+    {
+      "path": "resources\\app.asar",
+      "bytes": 44686224,
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "productName": null,
+      "productVersion": null,
+      "fileVersion": null
+    },
+    {
+      "path": "resources\\server\\dist\\main\\main.exe",
+      "bytes": 17550856,
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "productName": null,
+      "productVersion": null,
+      "fileVersion": null
+    }
+  ],
+  "resources": [
+    {
+      "name": "agent-toolchain",
+      "kind": "directory",
+      "files": 3685,
+      "bytes": 157084735.0
+    },
+    {
+      "name": "app.asar.unpacked",
+      "kind": "directory",
+      "files": 71,
+      "bytes": 31354601.0
+    },
+    {
+      "name": "codex",
+      "kind": "directory",
+      "files": 7,
+      "bytes": 395721952.0
+    },
+    {
+      "name": "codex-mcp",
+      "kind": "directory",
+      "files": 96,
+      "bytes": 1646206.0
+    },
+    {
+      "name": "codex-skills",
+      "kind": "directory",
+      "files": 35,
+      "bytes": 254945.0
+    },
+    {
+      "name": "common",
+      "kind": "directory",
+      "files": 23,
+      "bytes": 50414.0
+    },
+    {
+      "name": "cua-node",
+      "kind": "directory",
+      "files": 4682,
+      "bytes": 337646481.0
+    },
+    {
+      "name": "launcher",
+      "kind": "directory",
+      "files": 1,
+      "bytes": 529256.0
+    },
+    {
+      "name": "react",
+      "kind": "directory",
+      "files": 358,
+      "bytes": 38719584.0
+    },
+    {
+      "name": "server",
+      "kind": "directory",
+      "files": 225,
+      "bytes": 85632574.0
+    },
+    {
+      "name": "app.asar",
+      "kind": "file",
+      "bytes": 44686224
+    },
+    {
+      "name": "elevate.exe",
+      "kind": "file",
+      "bytes": 107520
+    },
+    {
+      "name": "runtime-update-public.pem",
+      "kind": "file",
+      "bytes": 116
+    },
+    {
+      "name": "update-channel.json",
+      "kind": "file",
+      "bytes": 43
+    }
+  ],
+  "updateChannel": {
+    "schemaVersion": 1,
+    "channel": "production"
+  }
+}

@@ -1,0 +1,138 @@
+[
+  {
+    "id": "nano-banana-2",
+    "displayName": "Banana 2",
+    "description": "快速生成与简单编辑",
+    "capabilities": [
+      "text-to-image",
+      "image-edit",
+      "reference-image"
+    ],
+    "aspectRatios": [
+      "auto",
+      "1:1",
+      "16:9",
+      "9:16",
+      "4:3",
+      "3:4",
+      "3:2",
+      "2:3",
+      "5:4",
+      "4:5",
+      "21:9",
+      "1:4",
+      "4:1",
+      "1:8",
+      "8:1"
+    ],
+    "resolutions": [
+      "1k",
+      "2k",
+      "4k"
+    ],
+    "pricing": {
+      "oneK": 75000,
+      "twoK": 100000,
+      "fourK": 150000,
+      "unit": "quota_per_image"
+    }
+  },
+  {
+    "id": "nano-banana-pro",
+    "displayName": "Banana Pro",
+    "description": "精细编辑与准确性要求高的图片",
+    "capabilities": [
+      "text-to-image",
+      "image-edit",
+      "reference-image"
+    ],
+    "aspectRatios": [
+      "auto",
+      "1:1",
+      "16:9",
+      "9:16",
+      "4:3",
+      "3:4",
+      "3:2",
+      "2:3",
+      "5:4",
+      "4:5",
+      "21:9"
+    ],
+    "resolutions": [
+      "1k",
+      "2k",
+      "4k"
+    ],
+    "pricing": {
+      "oneK": 100000,
+      "twoK": 125000,
+      "fourK": 175000,
+      "unit": "quota_per_image"
+    }
+  },
+  {
+    "id": "seedream-5.0-pro",
+    "displayName": "即梦 5.0 Pro",
+    "description": "高质量图像生成与精细编辑",
+    "capabilities": [
+      "text-to-image",
+      "image-edit",
+      "reference-image"
+    ],
+    "aspectRatios": [
+      "1:1",
+      "16:9",
+      "9:16",
+      "4:3",
+      "3:4",
+      "3:2",
+      "2:3",
+      "21:9"
+    ],
+    "resolutions": [
+      "1k",
+      "2k"
+    ],
+    "pricing": {
+      "oneK": 100000,
+      "twoK": 125000,
+      "unit": "quota_per_image"
+    }
+  },
+  {
+    "id": "gpt-image-2",
+    "displayName": "GPT Image 2",
+    "description": "中文文字、海报与精确像素尺寸",
+    "capabilities": [
+      "text-to-image",
+      "image-edit",
+      "reference-image",
+      "exact-size"
+    ],
+    "aspectRatios": [
+      "auto",
+      "1:1",
+      "16:9",
+      "9:16",
+      "4:3",
+      "3:4",
+      "3:2",
+      "2:3",
+      "5:4",
+      "4:5",
+      "21:9"
+    ],
+    "resolutions": [
+      "1k",
+      "2k",
+      "4k"
+    ],
+    "pricing": {
+      "oneK": 75000,
+      "twoK": 125000,
+      "fourK": 175000,
+      "unit": "quota_per_image"
+    }
+  }
+]

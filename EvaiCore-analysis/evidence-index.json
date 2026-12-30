@@ -1,0 +1,1670 @@
+{
+  "description": "Index of successfully retained REA evidence records; source references are static, not runtime observations.",
+  "recordCount": 208,
+  "records": [
+    {
+      "evidence_id": "ev_01a50363ee9ea9cdb93f4d8914854a809b1606000cd77cfb8985a604cdc43c09",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/tool_service.pyc",
+      "sha256": "e0fe5e881ab038c708234e068dd63838554be09631316e457d5e824022c582ca",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_01aa4d2d3e501b90e480cbadaae2a9664d6a95e68e0ecb9088f388cf9a6e25e1",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/text_model_factory.pyc",
+      "sha256": "e69ff285d673f730fd3fd52a46d6913f8f193d834589ff2b2fa4b4ad49579b7a",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_02663d96aaa0d00ec6e9885015464ff3deb51ba03135036434e725787dfe273c",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/service.pyc",
+      "sha256": "e3e993b2a41d32d91a2bb2b548914bc67c5a51d52c2a32a4023ce3bd37d419f3",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_03eedd99698986cd79e10cfc517dcaa2c18358d87b4f975d9c86467baa4ef7f9",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/legacy_canvas.pyc",
+      "sha256": "23186ba93f87645d14d948670df552c0b3f9fbd032c0efdcf7d0a102048468a9",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_040ff27d4c020e1eb188b6eea9aeefb4946ca6bf9d8bf05a61d96471b0d068ed",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/evai_render.pyc",
+      "sha256": "04e90ca3c1c872ccd1a67c22d5822023ff106b2c67a624f5dff8c384ce17f227",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_04f88acfbe59d279a0e095eb8b2a1cb2a7a219aa480b0a06d68684ca4fe5752a",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\react\\dist",
+      "sha256": "238df4b9d2a0334ab4bbb256925e320a45c5772b0e7466f86e23b62df83b3674",
+      "retention": "complete-record",
+      "limitations": 20
+    },
+    {
+      "evidence_id": "ev_0be02f54ac3a64f02a8c2f888087a40e59d459c7054e7a66526d88b34113b71d",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/openai_responses.pyc",
+      "sha256": "a1d5c074aedd7f60655ca18df1ff3e1549ecd0c442a29c1eb2d89002d592e21f",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_0e6715e3608547d95df9a96adabe3fd7c6557c942f6e09b6a832839654d9bd7e",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/volcengine_video.pyc",
+      "sha256": "cac41e2271fc53ef2f94f1ecfeec3de91637965896eb6bb4d96c781d6899ed74",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_0e8d4a2c82b889a0d1057297fad38eb2444fdcef09f18dd916d7a395cf6c0a54",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/websocket_router.pyc",
+      "sha256": "8b2c9de910c2247a59c31da1fe9aa4a0c5feb5a00247ccb4e96e2c790511a6b3",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_0f963609f8985115cd93c3bfac6824345f1319f382105d96c009b05d60b6b5a9",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_0fb68f525a4fa3e53b4b1b1a617f3f3760ca18c92ccf1f86af6deaf8c1a93709",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/websocket_router.pyc",
+      "sha256": "8b2c9de910c2247a59c31da1fe9aa4a0c5feb5a00247ccb4e96e2c790511a6b3",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_0fdac899d4c60543740e28a7223af45358f08f14583c10a7bcda768866f24d4a",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/local_auth.pyc",
+      "sha256": "0de3fd80ac910b4c704cc94722c90e5d748ba7432f53024f7631fffb67ec7edd",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_11334ec30260696c4cac50087ebc0a28a71f3c351b9f8eeb46dba4d3478a856c",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\utils/evai_client_header.pyc",
+      "sha256": "1f8bfcb875f63081d8c25d3b39639a13570379601b07dd833daa0a9c114a12f1",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_115f78a230c2be21ddc50f5a19ea9558d9548e0fd87dc741c1c354ba019a9be4",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\utils/http_client.pyc",
+      "sha256": "876ad2c6dc440269aedea8eb45f70110ec709cf48a54d22415485fdd65c358e3",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_1203faa4bda1791ecadfa45ba86a8ceae370eff662d4f535a360002abf7ea444",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/websocket_service.pyc",
+      "sha256": "0e821c952fbee9dd457011844ba352cc66377b3f1d12faf1c4c3d56a87023ddc",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_148b11333e0917224c7c1c9c43bd696c0036faca990a15bc4c2cb3967faa3d12",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 3
+    },
+    {
+      "evidence_id": "ev_1546b5a8073f11e62b6c8da4fd9d7be98da104d91374cdaa1aa0f00e0d5c34f8",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/websocket_state.pyc",
+      "sha256": "7ec128df608c6c8db55cc71bd271711c81390cd7fbf5da7844287cd6324090d8",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_160d57766a2043e0643fb09b7507c0bf0d055dde99de96490c3f09b516fc2adb",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\models/config_model.pyc",
+      "sha256": "828afcee56c33779705ad974be3da8403ba283a503c1b8ae72ca38e0a464b993",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_164924983401351f8adb74dbfa604a3fe81c267380a02aa12f84a0d0a2e8d1da",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/comfyui_runtime.pyc",
+      "sha256": "178c786802dc99dad12975502ec1c36fc783bd0db836a6b53ece1ef441f6f919",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_16671468b0fafc82f3030ddf7026101e694027e44442aba6f70ecb1316000612",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/evai_official_llm_config.pyc",
+      "sha256": "a7eaf144bcaa6c8222f6822a991f58428071d14ea51475586f2b2e6e39612623",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_16a2f7458b03c885bac05ea4afc5163f32b05c47bfb47e2908559915ca262e6b",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\react\\dist",
+      "sha256": "238df4b9d2a0334ab4bbb256925e320a45c5772b0e7466f86e23b62df83b3674",
+      "retention": "complete-record",
+      "limitations": 12
+    },
+    {
+      "evidence_id": "ev_17b6e1c6b2d22f318e5cee051d5416e93894818ac57b8872c3453ccd45e5ef6a",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/service.pyc",
+      "sha256": "e3e993b2a41d32d91a2bb2b548914bc67c5a51d52c2a32a4023ce3bd37d419f3",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_1cd7f859e2d70ca1adff1e32f6607bf1271381e99bdced04f49131aec986a67e",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\react\\dist",
+      "sha256": "238df4b9d2a0334ab4bbb256925e320a45c5772b0e7466f86e23b62df83b3674",
+      "retention": "complete-record",
+      "limitations": 19
+    },
+    {
+      "evidence_id": "ev_1de911d5ab43971a83d680d9b3d18be1fab4e3eefee2002247ad830d0f6ade8a",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/manager.pyc",
+      "sha256": "6b82d774076ce67344303f30c8fdb07920f8458f08e88475b51bd5f1d12fc29f",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_1e18181ec4a0767265aaa0e3199a289c39b3fabc947587801ca0234e2114144c",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/provider_runtime_service.pyc",
+      "sha256": "aa19301fdaae4539c06e5d5d6fed733845c49030dbd4301c84f2dc733de95856",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_1e34c6abc79ff27666d2b0c15615c6e96a8779fb73517237a2a4b72834c7a962",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\models/tool_model.pyc",
+      "sha256": "281d0b672954a8021df6480d2776e875a5d8747d14357ff623fb4d7e8f9ccc5c",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_1e8982b1ffb35ced7226479ee424cccbb6873da201dfe3980d210312adc456b6",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/db_service.pyc",
+      "sha256": "2baf1814bfd7335e5ac5790c9c313d76efb6b02bf83816f063fad8469b1b01cd",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_1e9f55e6580bcbc99ca5e9e4fc6f7902fa748120d7f5105e1faeb3e8d075c1d2",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\_internal",
+      "sha256": "641020cf0a8f7ebb7bce7b8fae33ca95ccfaf64cfa59c59019d24d674a19ef5f",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_1ebd411e1da14c25d0e36f0f44ab61e5011ca75c9ccf12c44269e6267e9bc72b",
+      "operation": "inspect_pe_imports",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 2
+    },
+    {
+      "evidence_id": "ev_20194d7aa008233c8fb5862aa61e0ec12336f17097dc7849b3a2a8dab603f24c",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\models/config_model.pyc",
+      "sha256": "828afcee56c33779705ad974be3da8403ba283a503c1b8ae72ca38e0a464b993",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_214c88bf8f3bbdbaa973b9009109478c7881eed5978118beb97097f0f25e5fdf",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\react\\dist",
+      "sha256": "238df4b9d2a0334ab4bbb256925e320a45c5772b0e7466f86e23b62df83b3674",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_296e634d89e9d3ee6a20c4a6213e58ee126871cc4ff8748a39c528ad357c6fc9",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 25
+    },
+    {
+      "evidence_id": "ev_2998e0eafa974d33c5caf871fd065e01e6d52448b91e5301706950017e4b0fa1",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/evai_render.pyc",
+      "sha256": "04e90ca3c1c872ccd1a67c22d5822023ff106b2c67a624f5dff8c384ce17f227",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_2d9b0d55537f120c1f44aa142f6bfe55b93fced416bc741e2f20303fbefc2b68",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/v1_initial_schema.pyc",
+      "sha256": "b1b6b1111b6fc4bb54d4446c818878eabf6fe988c709a095c89b7ed99aea2fda",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_2e3498ba466630578ded4add9895938cca6b48a318f0551bc759c5d1c7da02b0",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/config_service.pyc",
+      "sha256": "97b4913548faa9430e8fa940f99dda7d18fed48f79d2f34104948b05248dc5fe",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_2ecbfd976dc2b229d861e048a4e4e08b98b32437ecd43e6bf13023432f0fced4",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/openai_images.pyc",
+      "sha256": "e3626de3f4088a9e410b66b652f249637377013fc0dd777f95a8f38b94f34bbd",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_30d3cacddd032c2f59cd898b72cff4dd3d607248957fbcb1f3e471d0b183154b",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/text_model_factory.pyc",
+      "sha256": "e69ff285d673f730fd3fd52a46d6913f8f193d834589ff2b2fa4b4ad49579b7a",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_31fc9b63fe0503927af65caaf50448ef63e799e8b196520522cfa0682bc824cd",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/comfyui_workflow_publisher.pyc",
+      "sha256": "a0ed5c72a013fbf4a8cf1b3dab0883dceeee5cbaa78b9d37571a233079ddce47",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_33657487fd9e3bdbdb7edb7d5a1ea13e671eaa12c46db9b14448bb56ba46cb24",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/legacy_canvas.pyc",
+      "sha256": "23186ba93f87645d14d948670df552c0b3f9fbd032c0efdcf7d0a102048468a9",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_33f370fd3f88406fb48ba4f1e20f55ff33831adb37988bfd78086c11fd7151ba",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/comfyui/environment.pyc",
+      "sha256": "2a22e5b90968517844073d66373fca197eac7c58515fea935dbb8612d6f47a5c",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_350969c48d2eeda79a4365278c923ddf4165739e0c75e4e8cde8e759a8cdf38a",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/dashscope.pyc",
+      "sha256": "f59aa948e93e62c807736180c440514e6cbc9bc09fb534c23ee118b826cbc85c",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_377eb58f34fd534e70fc4e4cae352a893a2212911e0330140802a0913dbf7184",
+      "operation": "inventory_artifact",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 0
+    },
+    {
+      "evidence_id": "ev_3821d292ec8b7b3fb91dca8d7e357640b1bd1c7402d93fd4676389598f4cf226",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/llm_router.pyc",
+      "sha256": "35b283d845aad282af11b74dc44f4b4b70ed7e9a9efaeae4ddde0fe4b7e92278",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_394f9a0e214cbd28b00697dc240486db0dc11b1ab59d2483867dc36ad3677c42",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/openai_videos.pyc",
+      "sha256": "181d35db61156a9b5298b0d4043dc2627fb2e56b412cdb4b04054944c28e18d7",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_39cb532c6c48a73f5ab6dd4f9c087ad2090e15f922eccc488ce893b47ea9fa8e",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/config_router.pyc",
+      "sha256": "b526f221b8578f7307a8ac464df929a95ccd3b7730e7657dc5a65e8a6046f27b",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_3cf82db0a9453ae7b8d4e1594b32e11a74680095b3ce579e388aff853d1f3fe5",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/manager.pyc",
+      "sha256": "6b82d774076ce67344303f30c8fdb07920f8458f08e88475b51bd5f1d12fc29f",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_3ee9a4ab1aa0cea7f93a7caaf425fced2b90c95c0efb4e839eb49badeec8df39",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/websocket_state.pyc",
+      "sha256": "7ec128df608c6c8db55cc71bd271711c81390cd7fbf5da7844287cd6324090d8",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_402a789b574d91cb83d18e3e3b7715b2dcfef95af5d15bd4c5e596daca342c59",
+      "operation": "inventory_artifact",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\react\\dist",
+      "sha256": "238df4b9d2a0334ab4bbb256925e320a45c5772b0e7466f86e23b62df83b3674",
+      "retention": "complete-record",
+      "limitations": 0
+    },
+    {
+      "evidence_id": "ev_406da60dfb8dd93be76e3b5b98570f80651330537d72dc48db1bef9fb6b3e709",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\utils/http_client.pyc",
+      "sha256": "876ad2c6dc440269aedea8eb45f70110ec709cf48a54d22415485fdd65c358e3",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_4608345140b4cf666166f49012df2e619198070925cd93b5ed1e4fa85bc5a347",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_4620da16abd4d56b17c385053141219144500baa8b0c4d00eec6e2601876f435",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_4be9fe9cf6226fbf045c8218d0e003c9d3d9192d7cb0817cc1ae3ea0aaeb4216",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/async_relay.pyc",
+      "sha256": "922c031beaa84b72073bd61fcd85278cbc761d9f05f7001669d61b1591678b91",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_4d0c744c622fdeaeb954fdb7e10b32c922caa9267fcbd931f6af1d0662850d24",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\models/tool_model.pyc",
+      "sha256": "281d0b672954a8021df6480d2776e875a5d8747d14357ff623fb4d7e8f9ccc5c",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_4da289e2a419910ad4c9aa59a469162595cc7694a51306ac439e4c20185e2722",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/settings_service.pyc",
+      "sha256": "e6dae2765f76b963965114dba24dadf2fddead2121c0bde531b79a5f7ff3947c",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_4e96216dc4b2eab99e757c0d4df5610ba5b7e247bb6ee72845dc8f04b6a06187",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 3
+    },
+    {
+      "evidence_id": "ev_4f5929ffcd87c93469c458990d92440946e659c9915273e9c6e634865732e0be",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/media_generation.pyc",
+      "sha256": "ade944f3b1784e5675d0c911d5a79182b7b406c4cdb9e1c83541fb914f70142e",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_4fd0d336e4159cbe53f4286a6111b63dd0a64f45b1d23586718489f7396a987e",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/provider_runtime_service.pyc",
+      "sha256": "aa19301fdaae4539c06e5d5d6fed733845c49030dbd4301c84f2dc733de95856",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_52b39b9c297c51470605fbba78ded5afbf6fc3cec396acaef2d7872d94021b2a",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/provider_runtime_service.pyc",
+      "sha256": "aa19301fdaae4539c06e5d5d6fed733845c49030dbd4301c84f2dc733de95856",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_5358c0166573b0eb236df184b2df13ec2022c7404f472992d43a78c429c37fce",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/v2_add_canvases.pyc",
+      "sha256": "3439eb0a6486493b118fcd823990f4ecc82b826bda522112666954b31c7b1be9",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_5459fde2ae10866941bca635cdcddc3c15036961164f2108756293beaed81385",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/settings_service.pyc",
+      "sha256": "e6dae2765f76b963965114dba24dadf2fddead2121c0bde531b79a5f7ff3947c",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_549702544e56c5d5a6be35d15033f1570794bba08c4e2187e56b45fdc5063b24",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/evai_official_inputs.pyc",
+      "sha256": "0018533b626cbccbdec3d59c03d929fe6961fddbbc0fda1db6efd0c93010ee28",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_561c5e362617403abb3e656c73dfea02fd74f2273142090c8b4e391479366e8d",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_568f8d045c4f7bf23a7063ec6dc98152df7979ed397a3c4aaedb99c6de1a1680",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/evai_official_llm_config.pyc",
+      "sha256": "a7eaf144bcaa6c8222f6822a991f58428071d14ea51475586f2b2e6e39612623",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_594d3459ca1ee7e1b9fb944f3bc97ee3d9fdef0a89cdd4bd2e047a84d73b8afe",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/assets_path_service.pyc",
+      "sha256": "c82fd6c5f9b29074f82e916e62960d4872e5b60d94ce11d5a223a447c9312c5b",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_5976252240bd86f1dfad22afa98a5697977b7ad3fe92c77cf845a192dd73ee88",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/text_model_config_service.pyc",
+      "sha256": "befd905488c54b0164b0bfb62490a7802587b2b633c8b4a70f8e4ef4976ee9e8",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_59e4a3e4ba32a2a5a07af6bd3b16cf81a8e6e8d6bb272d7a7904960e106db733",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/workspace.pyc",
+      "sha256": "63297540b57d468af7564f24c4565060c88611830395b4d03318df731906fed8",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_5ed99b38714df2f5c7089f166a78584a53d7481453e054b3fab693806d971bd4",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/tool_confirmation.pyc",
+      "sha256": "d914e042fa172d0ee40df3e0d8472e70064d3bfdd42cc091b22fd86da851f993",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_5f95741270745a04d7bfdbda3c79aea00b8498b30d98bb3cd272c7650eca275d",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/v1_initial_schema.pyc",
+      "sha256": "b1b6b1111b6fc4bb54d4446c818878eabf6fe988c709a095c89b7ed99aea2fda",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_60b8773eddb2d74fbd81e57d392d76f070440f9fc5a1e3f29b36b02d3961047e",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/manager.pyc",
+      "sha256": "6b82d774076ce67344303f30c8fdb07920f8458f08e88475b51bd5f1d12fc29f",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_6173e423716775a0594f23a85e055d445010c0c28847a2012837c5988688ae66",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\utils/evai_client_header.pyc",
+      "sha256": "1f8bfcb875f63081d8c25d3b39639a13570379601b07dd833daa0a9c114a12f1",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_622b11f541c13108cb489f8b0327118849ce83c8be0992422be7d10899c7541c",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_62a0a6914f950a69e9ddabd8edd0d01461e6ed8c39e25a4746e7371684182064",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/comfyui/environment.pyc",
+      "sha256": "2a22e5b90968517844073d66373fca197eac7c58515fea935dbb8612d6f47a5c",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_634614c229083bc2a5b4ce47e9399221c311214421aee4f5ef6cbe9d5d146fce",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/reasoning_service.pyc",
+      "sha256": "e1bd56c6b7e300a415283f333d7bfac8b045367c57276d0e6a6410c8377fc043",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_639458bfdf12613179aa6e636b5c23f4d2109533253c656a5c92d3888278fc81",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/local_auth.pyc",
+      "sha256": "0de3fd80ac910b4c704cc94722c90e5d748ba7432f53024f7631fffb67ec7edd",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_63d45646c83f890d7811e4e038ba1e5b602121537cd6daf31f6797d42f5b4cd3",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/assets_path_service.pyc",
+      "sha256": "c82fd6c5f9b29074f82e916e62960d4872e5b60d94ce11d5a223a447c9312c5b",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_64c0d7297ff9c32120069c771e4046515629454471b703a40ddea23ad25e67db",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/openai_images.pyc",
+      "sha256": "e3626de3f4088a9e410b66b652f249637377013fc0dd777f95a8f38b94f34bbd",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_6537c57d24708c3d7160b8765f79986bd2a7524e4aef51496ee026bf741a2bb0",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/service.pyc",
+      "sha256": "e3e993b2a41d32d91a2bb2b548914bc67c5a51d52c2a32a4023ce3bd37d419f3",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_6752d8413b308afb0f1596a9271988f8d1edb49bdfde68e2e7b903066abdd6af",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/assets_path_service.pyc",
+      "sha256": "c82fd6c5f9b29074f82e916e62960d4872e5b60d94ce11d5a223a447c9312c5b",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_69064b174b501564722d482179a5b7203db714fa5c3eb67f0bdc9cdbe091f8fb",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/tasks.pyc",
+      "sha256": "0023baffdfffcf7edb49e380e3822680ae51943f1a5a69d22b6a145d98af1302",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_6a7803d0769cbe415d66003d9fb1c363b53ffa8a08047945756dbb7e2244fb41",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/workflow_cloud.pyc",
+      "sha256": "01af8907bb1c271d8bb4a3a3284ecb21432e4a1fe5c6b7157d2f9286fd25851d",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_6ba075fb3995243b152cddacd59e3fd13d13ae37126307890ac90a905e4550b6",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/volcengine_video.pyc",
+      "sha256": "cac41e2271fc53ef2f94f1ecfeec3de91637965896eb6bb4d96c781d6899ed74",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_6f78d296f8ff9bde8623a01e1c935341cfca9ae8780ea749d46c4d870a494413",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\react\\dist",
+      "sha256": "238df4b9d2a0334ab4bbb256925e320a45c5772b0e7466f86e23b62df83b3674",
+      "retention": "complete-record",
+      "limitations": 13
+    },
+    {
+      "evidence_id": "ev_70459c7bca17133260d7bf8f4627d88f8b0b962e5919388f85f05f1f3e70833b",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\_internal",
+      "sha256": "641020cf0a8f7ebb7bce7b8fae33ca95ccfaf64cfa59c59019d24d674a19ef5f",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_7092f269249a80b297066fd08df6355992c33498ce355047c5d892af3fb528cd",
+      "operation": "analyze_javascript_application",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\react\\dist",
+      "sha256": "238df4b9d2a0334ab4bbb256925e320a45c5772b0e7466f86e23b62df83b3674",
+      "retention": "complete-record",
+      "limitations": 8
+    },
+    {
+      "evidence_id": "ev_71c67ff6bed7a8d209e349f1fd89515c1372c4dc285fd7b028ab3cf03d25f4e8",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/openai_images.pyc",
+      "sha256": "e3626de3f4088a9e410b66b652f249637377013fc0dd777f95a8f38b94f34bbd",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_724a07657c262d7d4e58f6ff2ddaf4aff9c95e52e16fd75dd766b6adac68c03a",
+      "operation": "extract_artifact",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 3
+    },
+    {
+      "evidence_id": "ev_735df11820c334ec4c782f4b8883f29f538e814188ca86ec9aa8391325a5eecc",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/workflow_cloud.pyc",
+      "sha256": "01af8907bb1c271d8bb4a3a3284ecb21432e4a1fe5c6b7157d2f9286fd25851d",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_739f228c18e01485a08b574e30faa7405dacf6b2a666f05088d24a6db874af85",
+      "operation": "analyze_javascript_application",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 9
+    },
+    {
+      "evidence_id": "ev_73d31809ec31e5088a13d3ccc0b10db2556a8574bde0af0b248d6af1150df277",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_741831a0a39236da8898476bec8b139954d3c8de5e98367b45da5f08ea78ae7f",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/config_router.pyc",
+      "sha256": "b526f221b8578f7307a8ac464df929a95ccd3b7730e7657dc5a65e8a6046f27b",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_7421d091713d1994f286fd2ef2155be65cb78c3b74cc1151aa906c3f9d3afdc0",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/workspace.pyc",
+      "sha256": "63297540b57d468af7564f24c4565060c88611830395b4d03318df731906fed8",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_748978465a264613988abb7d485f89a040977beaa6b450c5a666d4ce94f9bd64",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/reasoning_service.pyc",
+      "sha256": "e1bd56c6b7e300a415283f333d7bfac8b045367c57276d0e6a6410c8377fc043",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_74cf9c00cf64930ef97f625e6574c2c96887582422a7412d536ace805861e45c",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/evai_official_inputs.pyc",
+      "sha256": "0018533b626cbccbdec3d59c03d929fe6961fddbbc0fda1db6efd0c93010ee28",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_753bc33364398e68c97dcc293eeb2b196011b4a41e98f165f22c14d976ac230b",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_7834eca6afac64420fc812bc357f7cf33e0b2b3ac1983bb188194ccd77a0aae5",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/dashscope.pyc",
+      "sha256": "f59aa948e93e62c807736180c440514e6cbc9bc09fb534c23ee118b826cbc85c",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_78dd9ed69c7c2abfb6ac5f4d63ee3b077fd1bfd0d4e717b95ba1822d2a636586",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/v3_add_comfy_workflow.pyc",
+      "sha256": "5e2183552a09f23a2dcf16197ce8fe75eb545d6e9b8da2a6680e7aab2c18872d",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_7a02240d9837a19447882017a1fc749215900303f90fad673a5de581edcacba6",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/media_generation.pyc",
+      "sha256": "ade944f3b1784e5675d0c911d5a79182b7b406c4cdb9e1c83541fb914f70142e",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_7ae68ebf1d7080703419313952395fc7bb176c6eed2235053946c009c11b64af",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/websocket_service.pyc",
+      "sha256": "0e821c952fbee9dd457011844ba352cc66377b3f1d12faf1c4c3d56a87023ddc",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_7baacd2c3d6f75216a7c8fcb5a1bc93aec2eda180741605e0d57b100a4f37f48",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_7cdcfdf64e67f43dafd9c2f818ea22bbcb6f81b69b44ba2be5945ec050756bc6",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_7da4993477c8a6ee98ed5eae4c0e6125c4c5792ff68126363992afa751a6ad03",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 20
+    },
+    {
+      "evidence_id": "ev_7e778f1858244e6ef63c0180d0da57ae999498b3bec76dd3c5cb34b6c1c385fb",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 3
+    },
+    {
+      "evidence_id": "ev_80b437ab011951eaee1da67be66d5957f3d767ed7aad5964d474d64fcbba1e94",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 19
+    },
+    {
+      "evidence_id": "ev_818f1b88c5eadaef5cf109408fd7571270733ddde40f72217587779a5edfee5a",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/db_service.pyc",
+      "sha256": "2baf1814bfd7335e5ac5790c9c313d76efb6b02bf83816f063fad8469b1b01cd",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_81f9bac5ba61c01848ea9351750291cfa8c3b029c1a4e43d6e1a3c5c7d987285",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/comfyui_runtime.pyc",
+      "sha256": "178c786802dc99dad12975502ec1c36fc783bd0db836a6b53ece1ef441f6f919",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_823fd8b7a9171feb2a6711fb16bf8eb69987ccefb12264b28697793873f2dde3",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/comfyui_workflow_publisher.pyc",
+      "sha256": "a0ed5c72a013fbf4a8cf1b3dab0883dceeee5cbaa78b9d37571a233079ddce47",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_82c3920ff99a50614937641eb5ee9071b75f0e048119bf9243d1eace63e2220b",
+      "operation": "inventory_artifact",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 0
+    },
+    {
+      "evidence_id": "ev_84da5a64b639e08e248b4fa2398ad864d55e97422015d2d4d708b65f2a822690",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/comfyui_workflow_publisher.pyc",
+      "sha256": "a0ed5c72a013fbf4a8cf1b3dab0883dceeee5cbaa78b9d37571a233079ddce47",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_8537c07f075bd867b8726f84bb1c017f93b88d6e82ecfdfd691ccd9e99408bc2",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/async_relay.pyc",
+      "sha256": "922c031beaa84b72073bd61fcd85278cbc761d9f05f7001669d61b1591678b91",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_8642308e1511773242f13bb840c6f17791283692d671015e2e1b54c1150daa2f",
+      "operation": "trace_application_feature",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 2
+    },
+    {
+      "evidence_id": "ev_86594c010e1b45becf2b2375331867e7c05d6693360ede450f1810a5379c88ba",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_87a9d6f54503073ac4410252f79341288291bff9469fb779e3dbe907c9999b74",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/llm_router.pyc",
+      "sha256": "35b283d845aad282af11b74dc44f4b4b70ed7e9a9efaeae4ddde0fe4b7e92278",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_87e4fad740c75c1bcbdd6361642c8f96f0967539fe9e5041bdfb00911ea6befb",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_87fce4c8f765aba93ba57eaa143168d4dca70724d78f7d6a3305b95b5628a9cc",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/root_router.pyc",
+      "sha256": "8f1d77d2b65252236ce29828225a60a69833907083d6c22977b5982c1a3377f6",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_8a00efdfdee683472d569175cb55a2e621f295d04aa1648bf3fc941b5e1f2c8c",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/async_relay.pyc",
+      "sha256": "922c031beaa84b72073bd61fcd85278cbc761d9f05f7001669d61b1591678b91",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_8c5d828407bd60bd8f8fd1153697b4abfd313b4790c4607f9e01f9826226fe7e",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/config_router.pyc",
+      "sha256": "b526f221b8578f7307a8ac464df929a95ccd3b7730e7657dc5a65e8a6046f27b",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_8d8d0c2642f7e2404e27a6edbca761ba30c64e166deeab2c9c786f3d0bf33e26",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_8fecda5f196c878495b6ce198846f06fd9c3e49164b27c7e424155713e4537e4",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/settings_service.pyc",
+      "sha256": "e6dae2765f76b963965114dba24dadf2fddead2121c0bde531b79a5f7ff3947c",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_91cde01c9670ac42a5efe232b29d1d11f5584673a3f04f3e98eb34dafff1d04b",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_923e55251e987510f505e39f60c2bd3bad4970e0d21568fc2783d0aecea8bb1e",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/websocket_state.pyc",
+      "sha256": "7ec128df608c6c8db55cc71bd271711c81390cd7fbf5da7844287cd6324090d8",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_927d2da4594277fd95b685ae0b4e92a226fa80e706b2fcb08b17ff0d1daa2636",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/websocket_router.pyc",
+      "sha256": "8b2c9de910c2247a59c31da1fe9aa4a0c5feb5a00247ccb4e96e2c790511a6b3",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_93f6faf6666fc674a16bd379ac39f27232df271a8329bac5b8b8f77bf037f441",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 2
+    },
+    {
+      "evidence_id": "ev_940218c3327cc77f7a351a1f85ea76447a265c5521353862169dba2a86cb7f7f",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_9511b0eb8ba592780043bef06f11e51193574e2b659335be539f70da71c4c9d5",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/evai_official_inputs.pyc",
+      "sha256": "0018533b626cbccbdec3d59c03d929fe6961fddbbc0fda1db6efd0c93010ee28",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_9564755cd07b983b62060db4a39a3e506a585372d27a85e7c2024fa6afe7f40c",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/dashscope.pyc",
+      "sha256": "f59aa948e93e62c807736180c440514e6cbc9bc09fb534c23ee118b826cbc85c",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_97416411d6dffaf3e9c2c3927a6706fe283d7200a67150c2bc93276d297599e0",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/llm_router.pyc",
+      "sha256": "35b283d845aad282af11b74dc44f4b4b70ed7e9a9efaeae4ddde0fe4b7e92278",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_97881d1c5de0f13a6ac360f540646ff2442cd4b0fcd15f6a2ecd9fccb202a7e4",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_986e32d678fcb156d95be9e0c03a1b907926b5e1a9ebd6f28d2cd8fa87e6155e",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/image_router.pyc",
+      "sha256": "a003329b526a810099c3ead52c17606ff054f215093e95e31402d3321a4ced16",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_98da2002b5daf428130acbf268c9f6da6438b4ad09ca98d52a69540fda88937e",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/config_service.pyc",
+      "sha256": "97b4913548faa9430e8fa940f99dda7d18fed48f79d2f34104948b05248dc5fe",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_9bd6c8d6b42fe2fdfa36e94a34303a75fb696c3ee04ed04c6f12faae72d89865",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/image_router.pyc",
+      "sha256": "a003329b526a810099c3ead52c17606ff054f215093e95e31402d3321a4ced16",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_9d42800d13a63332b8b86d42139b7fdfdeafcb88e478c2d8e239da7682813a6e",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/v7_add_comfy_media_models.pyc",
+      "sha256": "09fd24b94c3165429382ed3cd9784c87c644fbf9d1a824ab57b1e5aa7f384143",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_9f0e6b092d98d7bfeef65e34ad352636d95ef202258164b27cfa53cd7ee906ec",
+      "operation": "inventory_artifact",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\_internal",
+      "sha256": "641020cf0a8f7ebb7bce7b8fae33ca95ccfaf64cfa59c59019d24d674a19ef5f",
+      "retention": "complete-record",
+      "limitations": 0
+    },
+    {
+      "evidence_id": "ev_9f5fa0b01fc07200c6f86af1373b82ddb6ff7a55f6dfa9158cb803ff98533ff5",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/official_route_fallback.pyc",
+      "sha256": "fdea4fda8b4df0b5c14a95216e0dce5efb8cd374ba54b6db7898798592689024",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_a03b4aea59a1867bccadb87fd4ba25b935cf23dbd4161d41433d33884eba3c7b",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/volcengine_video.pyc",
+      "sha256": "cac41e2271fc53ef2f94f1ecfeec3de91637965896eb6bb4d96c781d6899ed74",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_a2d0c9b602a38e25ab50845ff0c5a748d2ee98b7f3b258d096b40ba0a12ec639",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 25
+    },
+    {
+      "evidence_id": "ev_a657ea7601099ef9b42e6041782b880d867009c7afa43fdd7c918991ac63afe6",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/v3_add_comfy_workflow.pyc",
+      "sha256": "5e2183552a09f23a2dcf16197ce8fe75eb545d6e9b8da2a6680e7aab2c18872d",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_a82f8dfc80f975ccd02a9cc147f5b534a3df7fa9db261e63a0beb70f344fffd5",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/evai_render.pyc",
+      "sha256": "04e90ca3c1c872ccd1a67c22d5822023ff106b2c67a624f5dff8c384ce17f227",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_aae37a696d55dff04fda60bac42a23dc48037b2b05e06593b08e81eb020ed00b",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/openai_responses.pyc",
+      "sha256": "a1d5c074aedd7f60655ca18df1ff3e1549ecd0c442a29c1eb2d89002d592e21f",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_acdaeb930046ee1c10ba3ef59bceaf235da56efd279009f035c77d97fd86f263",
+      "operation": "inspect_artifact",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_b0646dc85e6bfabbbc0cc6109cb2af671d1620788caf9b9cc179d2de938c21b1",
+      "operation": "analyze_javascript_application",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\react\\dist",
+      "sha256": "238df4b9d2a0334ab4bbb256925e320a45c5772b0e7466f86e23b62df83b3674",
+      "retention": "complete-record",
+      "limitations": 9
+    },
+    {
+      "evidence_id": "ev_b0b85d59cc867bf5e0f8b340f8daf2dab8e5ee7667033eb79bc3442642454ff3",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/settings.pyc",
+      "sha256": "8bddf28744b15037dec5c72b63500abf5c721987aad9830fc48f90d958d572b7",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_b1c73d99f9c1f1d9b0cb0b04cf4c5a1eb36c6786cd048aae9f531a7ce53ba06a",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_b241c482f6cb2921847e7b283633d67323cfbf874afcda8081c49517a2989bc9",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/v3_add_comfy_workflow.pyc",
+      "sha256": "5e2183552a09f23a2dcf16197ce8fe75eb545d6e9b8da2a6680e7aab2c18872d",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_b28ffbf68f8a091ea3b96d5ed5067c80f28c4c33ff3481430b4f7d3fcb95c940",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/v2_add_canvases.pyc",
+      "sha256": "3439eb0a6486493b118fcd823990f4ecc82b826bda522112666954b31c7b1be9",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_b4230bb15b06109af55b937cc144f6df11d708ba0db85b2193fa2d0a3642c806",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\react\\dist",
+      "sha256": "238df4b9d2a0334ab4bbb256925e320a45c5772b0e7466f86e23b62df83b3674",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_b45c626a7f699e44edc7282d25297f9088045ab4e743f020e1ab88046aaf7ec1",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/root_router.pyc",
+      "sha256": "8f1d77d2b65252236ce29828225a60a69833907083d6c22977b5982c1a3377f6",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_b48cd02b07157e4ed185eb85c3fca4df8ad1f06127a20f49c0a097fd53276471",
+      "operation": "inspect_artifact",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\react\\dist",
+      "sha256": "238df4b9d2a0334ab4bbb256925e320a45c5772b0e7466f86e23b62df83b3674",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_b994f0f8c80b4f510c78a988abb5609fac9c35707e8a84fc9f426aabd598466d",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\models/tool_model.pyc",
+      "sha256": "281d0b672954a8021df6480d2776e875a5d8747d14357ff623fb4d7e8f9ccc5c",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_b9a23073974ef65817cbab54702b3437c48cfcf8506d76107caffac27958e014",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\utils/evai_client_header.pyc",
+      "sha256": "1f8bfcb875f63081d8c25d3b39639a13570379601b07dd833daa0a9c114a12f1",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_baf4e602f917d70fcd7dbfc114df2d681200eb10aefea7ce3ebf45c059d50cbe",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\main",
+      "sha256": "a064e4a51fe3c0c7324f33b3d8c43cd7c677a31410a0833c81aa2dd4a3b9cccb",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_bafa9a934fc9b26c658b821d6811f5e9ce26b63eb657de07bbcac00de2b49349",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\utils/http_client.pyc",
+      "sha256": "876ad2c6dc440269aedea8eb45f70110ec709cf48a54d22415485fdd65c358e3",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_bb09fffec531a6e19ef709882b158de4a397a0e7693502da151f03152756981e",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/openai_videos.pyc",
+      "sha256": "181d35db61156a9b5298b0d4043dc2627fb2e56b412cdb4b04054944c28e18d7",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_bb15517756408ef498ac63ed36732a411511903cddb34c5c686913856fb5f03e",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/v7_add_comfy_media_models.pyc",
+      "sha256": "09fd24b94c3165429382ed3cd9784c87c644fbf9d1a824ab57b1e5aa7f384143",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_bc75c6344b0d4a43e11ad08fb373c44a9bdfd8bea3077e9a6c08940cef16dafa",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/openai_responses.pyc",
+      "sha256": "a1d5c074aedd7f60655ca18df1ff3e1549ecd0c442a29c1eb2d89002d592e21f",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_c082a3576d06bbd900711ae988914018ef29bc8dc964f8765077799321e113d2",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/v1_initial_schema.pyc",
+      "sha256": "b1b6b1111b6fc4bb54d4446c818878eabf6fe988c709a095c89b7ed99aea2fda",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_c242daf4a5ef63caefaf5ad8e4437660ff194058b1aafc7cef4bfb18946ce942",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/official_route_fallback.pyc",
+      "sha256": "fdea4fda8b4df0b5c14a95216e0dce5efb8cd374ba54b6db7898798592689024",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_c286f9c8efd55da7cdeb9c536d52d013a9977eb8c606cfac80213b7bde6d5386",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\main",
+      "sha256": "a064e4a51fe3c0c7324f33b3d8c43cd7c677a31410a0833c81aa2dd4a3b9cccb",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_c2fcdec1b26b63e733d428b487f2ac0c4658aa5843c5e7c315642b79dcf505c1",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_c3cd9f10a132e7f26bc44033b573fa18b70925fab189f5be7594318c6e7c8b45",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/v7_add_comfy_media_models.pyc",
+      "sha256": "09fd24b94c3165429382ed3cd9784c87c644fbf9d1a824ab57b1e5aa7f384143",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_c7b1c3938179000155e0d434be2bba7f8c2fc4c3c36eb3c21fb57118f2086fd7",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/db_service.pyc",
+      "sha256": "2baf1814bfd7335e5ac5790c9c313d76efb6b02bf83816f063fad8469b1b01cd",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_c95333f997494882be19ae1bd3e667ec1eb6340bf94163eac1a77aa42cb0782d",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/tool_service.pyc",
+      "sha256": "e0fe5e881ab038c708234e068dd63838554be09631316e457d5e824022c582ca",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_cb1e90161505a4f8dadb1c4e6881b10b5ff9d2780e96f360c5b5bb713c194eb4",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_cd860341f01ce56a232bd398cfc973947219fa2fd0e500c4dc99ce7905169719",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/text_model_config_service.pyc",
+      "sha256": "befd905488c54b0164b0bfb62490a7802587b2b633c8b4a70f8e4ef4976ee9e8",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_ce353f1ccfe73fad4a4a26200a50eb486fd1b9b7e88573a27aabfc2bd04bc2ef",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/comfyui_execution.pyc",
+      "sha256": "f90cd198570f98830e8749a149ff806e3e4b1e9c1edf694a695450fa6953bb8f",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_ceb09b3c34fe05c3eb96fad2eec49deed578bc7178aa91056bcb617f3990f134",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/evai_official_llm_config.pyc",
+      "sha256": "a7eaf144bcaa6c8222f6822a991f58428071d14ea51475586f2b2e6e39612623",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_d04f5fd43bf497877bb49e40c3dd8c80435fcca269aa7a4a1e2578bb6be3f182",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\react\\dist",
+      "sha256": "238df4b9d2a0334ab4bbb256925e320a45c5772b0e7466f86e23b62df83b3674",
+      "retention": "complete-record",
+      "limitations": 19
+    },
+    {
+      "evidence_id": "ev_d0e3a8cd52eeea9e828eeea1f5a62539f0e668758d3b8b614f6667e965378f16",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/workflow_cloud.pyc",
+      "sha256": "01af8907bb1c271d8bb4a3a3284ecb21432e4a1fe5c6b7157d2f9286fd25851d",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_d2371886d3aeb86082b5879a952315b2c61f63a2caa6826a6975642d926a46cf",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/tool_service.pyc",
+      "sha256": "e0fe5e881ab038c708234e068dd63838554be09631316e457d5e824022c582ca",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_d2753bd5dbd2c57fe33296c2c980eebab70024ec3bf4257dab7ccb0cc49cab82",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/comfyui_runtime.pyc",
+      "sha256": "178c786802dc99dad12975502ec1c36fc783bd0db836a6b53ece1ef441f6f919",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_d2d5b622fc8423d926c0b8ecf29ca6dd61dd86a26d70c236e52c50938ebbc60d",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/official_route_fallback.pyc",
+      "sha256": "fdea4fda8b4df0b5c14a95216e0dce5efb8cd374ba54b6db7898798592689024",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_d4528e313f949f53c5630ad8932ec38b618fb63f5152f047bf0d2969a04bc578",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/image_router.pyc",
+      "sha256": "a003329b526a810099c3ead52c17606ff054f215093e95e31402d3321a4ced16",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_d703688d5e57b700c95f4baf0d8c8e160db04ce14b70b6e4e945cd424dedca1f",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_d75a729c991af17071d446db0df20715ae282ef46c1db1def4b82217931d7a3a",
+      "operation": "extract_artifact",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 3
+    },
+    {
+      "evidence_id": "ev_d90e4fc2a3062eb52971d9050b6b8da1051238854c26a4f8f84d0d8069ec44f1",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/comfyui_execution.pyc",
+      "sha256": "f90cd198570f98830e8749a149ff806e3e4b1e9c1edf694a695450fa6953bb8f",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_d9580a05062d2f1ba15a469d0953eec48ce7fc0f79791f7b12e7304bb2393786",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 20
+    },
+    {
+      "evidence_id": "ev_d9d0133f646ba4d0dee0387900fe2537d0bf6649ca3fd49c2065fedccfc97756",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/websocket_service.pyc",
+      "sha256": "0e821c952fbee9dd457011844ba352cc66377b3f1d12faf1c4c3d56a87023ddc",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_da0a74040c7e64b9a787d40b0d010e3fae2b07f792fd52e68e03b7247674cbea",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_de196f165287ac7acb7394dce68c8e45c590f809b7d946ae99904e2c45b329d8",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/root_router.pyc",
+      "sha256": "8f1d77d2b65252236ce29828225a60a69833907083d6c22977b5982c1a3377f6",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_de22ae43f0c1220fa9c9016840bdd85a89bfeb82dbbccf6b0363a58bf00b190a",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_df9988d63712d6f513a21fb4177fd2a110aa02360ffaf55b708123a5068ba689",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/settings.pyc",
+      "sha256": "8bddf28744b15037dec5c72b63500abf5c721987aad9830fc48f90d958d572b7",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_e07384dcb61dd4babd81ab1fe3fc0117af756fdbe2a375b7bb7168b6b6d0a7c6",
+      "operation": "inspect_artifact",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_e19d201e2f6c2e3c50d4571b1b85b45dca9962ff16260f3821192a3fc8d8b091",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/tasks.pyc",
+      "sha256": "0023baffdfffcf7edb49e380e3822680ae51943f1a5a69d22b6a145d98af1302",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_e1b22c4a924b0163b0a41362d1dc467e70d45de6ec25d8f495b64dcbb53dfca9",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/reasoning_service.pyc",
+      "sha256": "e1bd56c6b7e300a415283f333d7bfac8b045367c57276d0e6a6410c8377fc043",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_e3d79c8bf78186a674792600b6fa1eb580ef1bb2e83b12a56accb51f400e25d4",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/tool_confirmation.pyc",
+      "sha256": "d914e042fa172d0ee40df3e0d8472e70064d3bfdd42cc091b22fd86da851f993",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_e50d394826342f5fdc2b66edf904459182f1bb5633bb53c01928d2522c17f3e1",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/text_model_factory.pyc",
+      "sha256": "e69ff285d673f730fd3fd52a46d6913f8f193d834589ff2b2fa4b4ad49579b7a",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_e79a27091b3f9a9cc5db2ea5bdc0712e33e3c65b3a4f49301d71e4650b8ae943",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\models/config_model.pyc",
+      "sha256": "828afcee56c33779705ad974be3da8403ba283a503c1b8ae72ca38e0a464b993",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_eb418217a5298649dbf62bb437e66acd9efae5b775cd12c5cdecc9241072e725",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/media_generation.pyc",
+      "sha256": "ade944f3b1784e5675d0c911d5a79182b7b406c4cdb9e1c83541fb914f70142e",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_eb73f89d150542db77b6e16c8fdda01c4352cc49833a11b0194b3a6779faf479",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/local_auth.pyc",
+      "sha256": "0de3fd80ac910b4c704cc94722c90e5d748ba7432f53024f7631fffb67ec7edd",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_ebad90aff70a13fd8dcf68689db80886a3f1802a8674fc3d2716c5743306064c",
+      "operation": "inspect_electron_fuses",
+      "target": "C:\\Program Files\\EvaiCore\\EvaiCore.exe",
+      "sha256": "138185943aa547178340b5fbe105e0a01cfd83e4b764a4f82872d03ec034686e",
+      "retention": "complete-record",
+      "limitations": 3
+    },
+    {
+      "evidence_id": "ev_ec4613bef3726d71c26245de255d06e663aff1ad214144f16b14ddee74394d43",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/workspace.pyc",
+      "sha256": "63297540b57d468af7564f24c4565060c88611830395b4d03318df731906fed8",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_ec99300fd6d0369739218488764397b00bd95de5b16f225e61d4309bef8b3124",
+      "operation": "inspect_pe_resources",
+      "target": "C:\\Program Files\\EvaiCore\\EvaiCore.exe",
+      "sha256": "138185943aa547178340b5fbe105e0a01cfd83e4b764a4f82872d03ec034686e",
+      "retention": "complete-record",
+      "limitations": 3
+    },
+    {
+      "evidence_id": "ev_ed596c4da7c30561d9f786628b0902988242cb5d556f33e82777106da2a5587b",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_eefc8bfcd28d8910a1e486894a981a57aa49074bd83ec406a05e206338ad7f6f",
+      "operation": "inspect_artifact",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\_internal",
+      "sha256": "641020cf0a8f7ebb7bce7b8fae33ca95ccfaf64cfa59c59019d24d674a19ef5f",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_f23f4477f0e142ff7f8335c7612c238719c59866077c3918f3dcf9ffb28a1f8b",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/comfyui/environment.pyc",
+      "sha256": "2a22e5b90968517844073d66373fca197eac7c58515fea935dbb8612d6f47a5c",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_f354dd1e2a47d6dd9e8a7aa234a02432bf673080c7b987c86efc30ed126dc725",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/migrations/v2_add_canvases.pyc",
+      "sha256": "3439eb0a6486493b118fcd823990f4ecc82b826bda522112666954b31c7b1be9",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_f376bf3b84d7b49859b4d25cae7f81ba53d100c7b078172192e02169489f2e29",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/config_service.pyc",
+      "sha256": "97b4913548faa9430e8fa940f99dda7d18fed48f79d2f34104948b05248dc5fe",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_f479b3b17e93d334607b0a3f2776e9df5f46ea2556daef1330b31f2d656d4cbe",
+      "operation": "analyze_javascript_application",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 8
+    },
+    {
+      "evidence_id": "ev_f70bbb7006ff4e3e0d7cd66f86a496a555b7844892ee245c0cc639fe462cf70b",
+      "operation": "extract_artifact",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 3
+    },
+    {
+      "evidence_id": "ev_f767821e4598e6f6d2278251d8435a698951e61e4b8c4ae350c8c59e22c46dea",
+      "operation": "inspect_python_pyc",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/tasks.pyc",
+      "sha256": "0023baffdfffcf7edb49e380e3822680ae51943f1a5a69d22b6a145d98af1302",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_f92da89e96a9d96bb704c3027c13cb5986e8098f8db6893807c65df3c2626fb9",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/legacy_canvas.pyc",
+      "sha256": "23186ba93f87645d14d948670df552c0b3f9fbd032c0efdcf7d0a102048468a9",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_faa8b81949c1c788b142e6ef42b3f2515dea80b8a5f37a9b5f650854e4337133",
+      "operation": "analyze_javascript_application",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\app.asar",
+      "sha256": "f84f6e0f5d871acca702261f2eaec1337f86635f6a282239f8a52d6f446000a3",
+      "retention": "complete-record",
+      "limitations": 14
+    },
+    {
+      "evidence_id": "ev_fb799cb355fdabf4c47dc7ce4e231ab24a530c2907261973b8a2403652a7de79",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/tool_confirmation.pyc",
+      "sha256": "d914e042fa172d0ee40df3e0d8472e70064d3bfdd42cc091b22fd86da851f993",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_fb8f9ba1fe3338b1a8ca0f1dfd68c4d797c337cf767a1b828da835d9132e27e3",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/text_model_config_service.pyc",
+      "sha256": "befd905488c54b0164b0bfb62490a7802587b2b633c8b4a70f8e4ef4976ee9e8",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_fbc1d9320eb1fe70a921925ca1bbe38d5bb15837b11680d4e7b358111fa1e749",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/comfyui_execution.pyc",
+      "sha256": "f90cd198570f98830e8749a149ff806e3e4b1e9c1edf694a695450fa6953bb8f",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_fd7a4e366ad18326a626e5fb846f4320d00a52b3edaf177bc5d700ed07514fed",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\routers/settings.pyc",
+      "sha256": "8bddf28744b15037dec5c72b63500abf5c721987aad9830fc48f90d958d572b7",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_fdd75a7675abea7c6482c7452ebd07d7094c8f32e840ff84ab80ea7344d66afb",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Program Files\\EvaiCore\\resources\\server\\dist\\main\\main.exe",
+      "sha256": "8cc21d271817cbd86baf55d26568a599abd9c470d22019890e43d67cca7d4a96",
+      "retention": "complete-record",
+      "limitations": 1
+    },
+    {
+      "evidence_id": "ev_fe625329962da24c52d38400365bc0f3a80bc4e0a4052367a997081ef3912a91",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\PYZ.pyz\\services/media_generation/openai_videos.pyc",
+      "sha256": "181d35db61156a9b5298b0d4043dc2627fb2e56b412cdb4b04054944c28e18d7",
+      "retention": "complete-record",
+      "limitations": 4
+    },
+    {
+      "evidence_id": "ev_ffab09bae02cbfd3903815c5f8ae1d56dabdb1f1958142989912618b5e30b9f1",
+      "operation": "inspect_analysis_view",
+      "target": "C:\\Users\\host\\Desktop\\rea-work\\EvaiCore-analysis\\backend-pyc\\main",
+      "sha256": "a064e4a51fe3c0c7324f33b3d8c43cd7c677a31410a0833c81aa2dd4a3b9cccb",
+      "retention": "complete-record",
+      "limitations": 4
+    }
+  ]
+}

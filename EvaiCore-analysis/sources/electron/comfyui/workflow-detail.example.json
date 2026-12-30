@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "workflowId": "example-image-refine",
+  "version": "1.0.0",
+  "name": "Example image refinement",
+  "description": "A complete release detail file. The index contains no executable graph or model inventory.",
+  "environmentId": "comfyui-base",
+  "environmentVersion": "1309c0a7b4af6a20706e9dbad083686177256e8a",
+  "uiWorkflow": { "url": "https://modelscope.cn/models/example/workflows/resolve/master/example-image-refine/1.0.0/ui.json", "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" },
+  "apiWorkflow": { "url": "https://modelscope.cn/models/example/workflows/resolve/master/example-image-refine/1.0.0/api.json", "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb" },
+  "updatedAt": "2026-09-01T00:00:00.000Z",
+  "parameters": [
+    { "id": "sourceImage", "label": "Source image", "type": "image", "required": true, "validation": { "minLength": 1, "maxLength": 255 }, "mappings": [{ "nodeId": "28", "inputName": "image", "valueType": "image" }] },
+    { "id": "prompt", "label": "Prompt", "type": "prompt", "required": true, "default": "Preserve composition and improve detail.", "validation": { "minLength": 1, "maxLength": 2000 }, "mappings": [{ "nodeId": "61", "inputName": "prompt", "valueType": "prompt" }] },
+    { "id": "seed", "label": "Seed", "type": "seed", "default": 42, "validation": { "minimum": 0, "maximum": 1125899906842624, "step": 1 }, "mappings": [{ "nodeId": "53", "inputName": "seed", "valueType": "seed" }] },
+    { "id": "checkpoint", "label": "Checkpoint", "type": "model", "required": true, "default": "example.safetensors", "validation": { "minLength": 1, "maxLength": 255 }, "mappings": [{ "nodeId": "44", "inputName": "unet_name", "valueType": "model" }] }
+  ],
+  "models": [
+    { "modelId": "example-checkpoint", "source": { "provider": "modelscope", "repoType": "model", "repoId": "example/workflow-models", "revision": "master", "filePath": "diffusion_models/example.safetensors" }, "targetDirectory": "diffusion_models", "filename": "example.safetensors", "sizeBytes": 1024, "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc" }
+  ],
+  "outputs": [{ "nodeId": "94", "label": "Image", "kind": "image" }]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "2026.09.01-example",
+  "updatedAt": "2026-09-01T00:00:00.000Z",
+  "workflows": [
+    {
+      "workflowId": "example-image-refine",
+      "version": "1.0.0",
+      "name": "Example image refinement",
+      "description": "Index entry for a version-bound ComfyUI workflow release.",
+      "environmentId": "comfyui-base",
+      "environmentVersion": "1309c0a7b4af6a20706e9dbad083686177256e8a",
+      "detail": {
+        "url": "https://modelscope.cn/models/example/workflows/resolve/master/example-image-refine/1.0.0/manifest.json",
+        "sha256": "be50fcf0aaaf5e1a8b7b4e7625669a6defbd2765c321fb2b169de7874ec1f014"
+      },
+      "coverImage": "https://modelscope.cn/models/example/workflows/resolve/master/example-image-refine/1.0.0/cover.webp",
+      "published": true,
+      "updatedAt": "2026-09-01T00:00:00.000Z"
+    }
+  ]
+}

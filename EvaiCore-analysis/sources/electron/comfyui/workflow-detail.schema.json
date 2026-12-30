@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://evai.example/schemas/comfyui-workflow-detail.schema.json",
+  "title": "Evai ComfyUI Workflow Release Detail",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "workflowId", "version", "name", "description", "environmentId", "environmentVersion", "uiWorkflow", "apiWorkflow", "updatedAt", "parameters", "models", "outputs"],
+  "dependentRequired": { "groupId": ["groupName", "variantName"], "groupName": ["groupId", "variantName"], "variantName": ["groupId", "groupName"], "recommendedVramGb": ["groupId", "groupName", "variantName"], "isDefaultVariant": ["groupId", "groupName", "variantName"] },
+  "properties": {
+    "agent": { "$ref": "#/$defs/agent" }, "imageToolbar": { "$ref": "#/$defs/imageToolbar" }, "quickAccess": { "type": "boolean" }, "displayOrder": { "type": "integer", "minimum": 1 },
+    "groupId": { "$ref": "#/$defs/identifier" }, "groupName": { "type": "string", "minLength": 1, "pattern": "\\S" }, "variantName": { "type": "string", "minLength": 1, "pattern": "\\S" }, "recommendedVramGb": { "type": "number", "exclusiveMinimum": 0 }, "isDefaultVariant": { "type": "boolean" }, "cloudScheme": { "$ref": "#/$defs/cloudScheme" },
+    "schemaVersion": { "const": 1 }, "workflowId": { "$ref": "#/$defs/identifier" }, "version": { "$ref": "#/$defs/identifier" },
+    "name": { "type": "string", "minLength": 1 }, "description": { "type": "string", "minLength": 1 }, "environmentId": { "$ref": "#/$defs/identifier" }, "environmentVersion": { "$ref": "#/$defs/identifier" },
+    "uiWorkflow": { "$ref": "#/$defs/remote" }, "apiWorkflow": { "$ref": "#/$defs/remote" }, "updatedAt": { "type": "string", "format": "date-time" },
+    "preprocessing": {"type": "object", "additionalProperties": false, "required": ["url", "inputs", "outputs"], "properties": {"url": {"anyOf": [{"type": "string", "minLength": 1, "pattern": "^(?:https://(?![^/?#]*@)[^/?#\\s\\\\]+(?:[/?][^\\s#\\\\]*)?|/(?:image|evai-api)/[^\\s#\\\\]*)$"}, {"const": ""}]}, "selector": {"type": "object", "additionalProperties": false, "required": ["parameterId", "routes"], "properties": {"parameterId": {"$ref": "#/$defs/identifier"}, "routes": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["value", "url"], "properties": {"value": {"type": ["string", "number"]}, "url": {"type": "string", "minLength": 1, "pattern": "^(?:https://(?![^/?#]*@)[^/?#\\s\\\\]+(?:[/?][^\\s#\\\\]*)?|/(?:image|evai-api)/[^\\s#\\\\]*)$"}}}}}}, "inputs": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["name", "source"], "properties": {"name": {"type": "string", "pattern": "^(?!(?:__proto__|prototype|constructor)$)[A-Za-z_][A-Za-z0-9_]*$"}, "source": {"enum": ["parameter", "fixed"]}, "parameterId": {"$ref": "#/$defs/identifier"}, "value": {"type": ["string", "number", "boolean"]}, "templateValue": {"enum": ["image", "prompt"], "description": "Required when parameterId references a template parameter; forbidden for other parameter types."}}, "oneOf": [{"properties": {"source": {"const": "parameter"}}, "required": ["parameterId"], "not": {"required": ["value"]}}, {"properties": {"source": {"const": "fixed"}}, "required": ["value"], "not": {"anyOf": [{"required": ["parameterId"]}, {"required": ["templateValue"]}]}}]}}, "outputs": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["path", "parameterId"], "properties": {"path": {"type": "string", "pattern": "^(?!(?:.*\\.)?(?:__proto__|prototype|constructor)(?:\\.|$))(?:[A-Za-z_][A-Za-z0-9_]*|0|[1-9][0-9]*)(?:\\.(?:[A-Za-z_][A-Za-z0-9_]*|0|[1-9][0-9]*))*$"}, "parameterId": {"$ref": "#/$defs/identifier"}}}}}, "allOf": [{"if": {"not": {"required": ["selector"]}}, "then": {"properties": {"url": {"type": "string", "minLength": 1, "pattern": "^(?:https://(?![^/?#]*@)[^/?#\\s\\\\]+(?:[/?][^\\s#\\\\]*)?|/(?:image|evai-api)/[^\\s#\\\\]*)$"}}}}]},
+    "parameters": { "type": "array", "items": { "$ref": "#/$defs/parameter" } }, "models": { "type": "array", "items": { "$ref": "#/$defs/model" } }, "outputs": { "type": "array", "items": { "$ref": "#/$defs/output" } }
+  },
+  "$defs": {
+    "imageToolbar": {"type":"object","additionalProperties":false,"required":["enabled"],"properties":{"enabled":{"type":"boolean"},"label":{"type":"string","maxLength":20},"position":{"enum":["before:delete","after:delete","before:download","after:download","before:replace","after:replace","before:paint","after:paint","before:washWorkflow","after:washWorkflow","before:crop","after:crop","before:split","after:split","before:compare","after:compare","before:copyPrompt","after:copyPrompt","before:saveAsset","after:saveAsset","before:referenceToConversation","after:referenceToConversation"]},"imageParameterId":{"type":"string","pattern":"^(?!(?:__proto__|prototype|constructor)$)[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"}}},
+    "agent": {"type": "object", "additionalProperties": false, "required": ["enabled", "outputType", "capabilities", "parameterRoles"], "properties": {"enabled": {"type": "boolean"}, "outputType": {"enum": ["image", "video"]}, "capabilities": {"type": "array", "uniqueItems": true, "items": {"enum": ["text-to-image", "image-edit", "upscale", "cutout", "text-to-video", "image-to-video", "start-end-frame"]}}, "parameterRoles": {"type": "object", "propertyNames": {"pattern": "^(?!(?:__proto__|prototype|constructor)$)[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"}, "additionalProperties": {"enum": ["prompt", "negative_prompt", "reference_image", "first_frame", "last_frame", "mask", "width", "height", "duration", "seed", "aspect_ratio", "resolution", "reference_video", "reference_audio"]}}}, "allOf": [{"if": {"properties": {"enabled": {"const": true}}}, "then": {"properties": {"capabilities": {"minItems": 1}}}}, {"if": {"properties": {"outputType": {"const": "image"}}}, "then": {"properties": {"capabilities": {"items": {"enum": ["text-to-image", "image-edit", "upscale", "cutout"]}}}}, "else": {"properties": {"capabilities": {"items": {"enum": ["text-to-video", "image-to-video", "start-end-frame"]}}}}}]},
+    "preprocessing": {"type": "object", "additionalProperties": false, "required": ["url", "inputs", "outputs"], "properties": {"url": {"anyOf": [{"type": "string", "minLength": 1, "pattern": "^(?:https://(?![^/?#]*@)[^/?#\\s\\\\]+(?:[/?][^\\s#\\\\]*)?|/(?:image|evai-api)/[^\\s#\\\\]*)$"}, {"const": ""}]}, "selector": {"type": "object", "additionalProperties": false, "required": ["parameterId", "routes"], "properties": {"parameterId": {"$ref": "#/$defs/identifier"}, "routes": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["value", "url"], "properties": {"value": {"type": ["string", "number"]}, "url": {"type": "string", "minLength": 1, "pattern": "^(?:https://(?![^/?#]*@)[^/?#\\s\\\\]+(?:[/?][^\\s#\\\\]*)?|/(?:image|evai-api)/[^\\s#\\\\]*)$"}}}}}}, "inputs": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["name", "source"], "properties": {"name": {"type": "string", "pattern": "^(?!(?:__proto__|prototype|constructor)$)[A-Za-z_][A-Za-z0-9_]*$"}, "source": {"enum": ["parameter", "fixed"]}, "parameterId": {"$ref": "#/$defs/identifier"}, "value": {"type": ["string", "number", "boolean"]}}, "oneOf": [{"properties": {"source": {"const": "parameter"}}, "required": ["parameterId"], "not": {"required": ["value"]}}, {"properties": {"source": {"const": "fixed"}}, "required": ["value"], "not": {"required": ["parameterId"]}}]}}, "outputs": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["path", "parameterId"], "properties": {"path": {"type": "string", "pattern": "^(?!(?:.*\\.)?(?:__proto__|prototype|constructor)(?:\\.|$))(?:[A-Za-z_][A-Za-z0-9_]*|0|[1-9][0-9]*)(?:\\.(?:[A-Za-z_][A-Za-z0-9_]*|0|[1-9][0-9]*))*$"}, "parameterId": {"$ref": "#/$defs/identifier"}}}}}, "allOf": [{"if": {"not": {"required": ["selector"]}}, "then": {"properties": {"url": {"type": "string", "minLength": 1, "pattern": "^(?:https://(?![^/?#]*@)[^/?#\\s\\\\]+(?:[/?][^\\s#\\\\]*)?|/(?:image|evai-api)/[^\\s#\\\\]*)$"}}}}]},
+    "cloudScheme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "modelId"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "computeCost"
+          ]
+        },
+        {
+          "required": [
+            "resolution"
+          ]
+        }
+      ],
+      "properties": {
+        "modelId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "\\S"
+        },
+        "computeCost": {
+          "type": "number",
+          "minimum": 0
+        },
+        "instanceType": {
+          "enum": [
+            "default",
+            "plus",
+            "ultra"
+          ]
+        },
+        "resolution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "parameterId",
+            "options"
+          ],
+          "properties": {
+            "parameterId": {
+              "$ref": "#/$defs/identifier"
+            },
+            "options": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "value",
+                  "resolution",
+                  "computeCost"
+                ],
+                "properties": {
+                  "value": {
+                    "type": [
+                      "string",
+                      "number"
+                    ]
+                  },
+                  "resolution": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "\\S"
+                  },
+                  "computeCost": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "identifier": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$" }, "nodeId": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,255}$" }, "sha256": { "type": "string", "pattern": "^(?:sha256:)?[A-Fa-f0-9]{64}$" },
+    "remote": { "type": "object", "additionalProperties": false, "required": ["url", "sha256"], "properties": { "url": { "type": "string", "format": "uri", "pattern": "^https?://" }, "sha256": { "$ref": "#/$defs/sha256" } } },
+    "parameterType": {"enum": ["string", "integer", "number", "boolean", "enum", "seed", "prompt", "image", "model", "template"]},
+    "validation": { "type": "object", "additionalProperties": false, "properties": { "minimum": { "type": "number" }, "maximum": { "type": "number" }, "step": { "type": "number", "exclusiveMinimum": 0 }, "minLength": { "type": "integer", "minimum": 0 }, "maxLength": { "type": "integer", "minimum": 0 }, "pattern": { "type": "string", "minLength": 1 }, "values": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": ["string", "number"] } } } },
+    "mapping": { "type": "object", "additionalProperties": false, "required": ["nodeId", "inputName", "valueType"], "properties": { "nodeId": { "$ref": "#/$defs/nodeId" }, "inputName": { "type": "string", "minLength": 1 }, "valueType": { "$ref": "#/$defs/parameterType" } } },
+    "inputRules": { "type": "array", "minItems": 1, "items": { "type": "object", "additionalProperties": false, "required": ["parameterId", "values"], "properties": { "parameterId": { "$ref": "#/$defs/identifier" }, "values": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": ["string", "number"] } }, "required": { "type": "boolean" }, "anyOf": { "type": "array", "minItems": 2, "uniqueItems": true, "items": { "$ref": "#/$defs/identifier" } } } } },
+    "parameter": {"type": "object", "additionalProperties": false, "required": ["id", "type", "mappings"], "properties": {"id": {"$ref": "#/$defs/identifier"}, "label": {"type": "string"}, "description": {"type": "string"}, "type": {"$ref": "#/$defs/parameterType"}, "upload": {"enum": ["image", "video", "audio"]}, "required": {"type": "boolean"}, "requiredWhen": {"$ref": "#/$defs/inputRules"}, "requiresMask": {"type": "boolean"}, "frontendOnly": {"type": "boolean"}, "gallery": {"type": "boolean"}, "promptMode": {"const": "append"}, "default": {"type": ["string", "number", "boolean"]}, "validation": {"$ref": "#/$defs/validation"}, "options": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["value", "label"], "properties": {"value": {"type": ["string", "number"]}, "label": {"type": "string", "minLength": 1, "pattern": "\\S"}}}}, "mappings": {"type": "array", "items": {"$ref": "#/$defs/mapping"}}, "templateSources": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["architecture", "landscape", "interior", "commercial", "aerial", "plan"]}}}, "allOf": [{"if": {"required": ["upload"]}, "then": {"properties": {"type": {"enum": ["string", "image"]}}, "allOf": [{"if": {"properties": {"type": {"const": "image"}}}, "then": {"properties": {"upload": {"const": "image"}}}}]}}, {"if": {"required": ["promptMode"]}, "then": {"properties": {"type": {"enum": ["prompt", "string"]}, "frontendOnly": {"const": false}}}}, {"if": {"required": ["frontendOnly"], "properties": {"frontendOnly": {"const": true}}}, "then": {"properties": {"mappings": {"maxItems": 0}, "type": {"enum": ["string", "prompt", "integer", "number", "boolean", "enum", "image", "template"]}}}, "else": {"properties": {"mappings": {"minItems": 1}}}}, {"if": {"required": ["gallery"], "properties": {"gallery": {"const": true}}}, "then": {"properties": {"type": {"const": "image"}}}}, {"if": {"properties": {"type": {"const": "template"}}, "required": ["type"]}, "then": {"required": ["frontendOnly", "templateSources"], "properties": {"frontendOnly": {"const": true}, "default": {"type": "string"}, "mappings": {"maxItems": 0}}, "not": {"anyOf": [{"required": ["gallery"]}, {"required": ["promptMode"]}]}}, "else": {"not": {"required": ["templateSources"]}}}]},
+    "source": { "type": "object", "additionalProperties": false, "required": ["provider", "repoType", "repoId", "revision", "filePath"], "properties": { "provider": { "const": "modelscope" }, "repoType": { "enum": ["model", "dataset", "aigc"] }, "repoId": { "type": "string", "minLength": 3 }, "revision": { "type": "string", "minLength": 1 }, "filePath": { "type": "string", "minLength": 1 } } },
+    "model": { "type": "object", "additionalProperties": false, "required": ["modelId", "source", "targetDirectory", "filename", "sizeBytes", "sha256"], "properties": { "modelId": { "$ref": "#/$defs/identifier" }, "source": { "$ref": "#/$defs/source" }, "targetDirectory": { "type": "string", "minLength": 1 }, "filename": { "type": "string", "minLength": 1 }, "sizeBytes": { "type": "integer", "minimum": 1 }, "sha256": { "$ref": "#/$defs/sha256" } } },
+    "output": { "type": "object", "additionalProperties": false, "required": ["nodeId"], "properties": { "nodeId": { "$ref": "#/$defs/nodeId" }, "label": { "type": "string" }, "kind": { "enum": ["image", "video", "audio", "text"] } } }
+  }
+}
